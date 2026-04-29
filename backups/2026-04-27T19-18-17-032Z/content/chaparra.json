@@ -1,0 +1,164 @@
+{
+  "theme": "chaparra",
+  "title": "About Our Team",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "A multidisciplinary operating model across finance, strategy, structuring and investor communication.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "body": "Planta de procesamiento de oro de tres fases con capacidad de escalado desde 40 TPD hasta 250 TPD. El proyecto utiliza tecnología de lixiviación con carbón activado y extracción con solvente para maximizar la recuperación de oro. La inversión total de US$ 7.77 millones genera un VAN de US$ 17.82 millones con una TIR anual del 89.9%, demostrando la viabilidad excepcional del proyecto. El modelo financiero contempla un horizonte de 48 meses con recuperación de inversión en 24 meses durante la fase de producción a 250 TPD.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Flujo de Caja Mensual (48 Meses)",
+      "image": "/images/web/portfolio-management-D3gVUAEv.webp",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Periodo",
+        "Capacidad",
+        "Meses",
+        "TM Totales",
+        "Ingresos",
+        "Costos",
+        "Utilidad Neta",
+        "P1 (40 TPD)",
+        "40 TPD",
+        "1 - 8",
+        "7,980",
+        "US$ 19,775,120",
+        "US$ 19,092,228",
+        "US$ 352,827"
+      ],
+      "heading": "Plan de Producción",
+      "rows": [
+        [
+          "P1 (40 TPD)",
+          "40 TPD",
+          "1 - 8",
+          "7,980",
+          "US$ 19,775,120",
+          "US$ 19,092,228",
+          "US$ 352,827"
+        ],
+        [
+          "P2 (150 TPD)",
+          "150 TPD",
+          "9 - 20",
+          "51,300",
+          "US$ 124,786,388",
+          "US$ 115,761,493",
+          "US$ 5,979,548"
+        ],
+        [
+          "P3 (250 TPD)",
+          "250 TPD",
+          "21 - 48",
+          "199,500",
+          "US$ 487,863,044",
+          "US$ 445,269,793",
+          "US$ 28,614,879"
+        ],
+        [
+          "Total",
+          "—",
+          "48 meses",
+          "258,780",
+          "US$ 632,424,551",
+          "US$ 580,126,514",
+          "US$ 34,947,254"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Concepto",
+        "P1 (40 TPD)",
+        "P2 (150 TPD)",
+        "P3 (250 TPD)",
+        "Total"
+      ],
+      "heading": "Estado de Resultados por Fase",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Categoría CAPEX",
+        "Monto (US$)",
+        "Porcentaje"
+      ],
+      "heading": "Estructura de Inversión",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "columns": 3,
+      "heading": "Key Features",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "heading": "",
+      "rawHTML": "",
+      "type": "gdlr-wrapper",
+      "wrapperClass": "",
+      "wrapperId": ""
+    },
+    {
+      "heading": "What Our Partners Say",
+      "items": [
+        {
+          "author": "John Smith",
+          "quote": "An outstanding opportunity with a solid team behind it.",
+          "role": "CEO, Acme Capital"
+        },
+        {
+          "author": "María Rodríguez",
+          "quote": "The due diligence and financial modeling gave us confidence.",
+          "role": "CFO, Inversiones Andinas"
+        }
+      ],
+      "type": "testimonial"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

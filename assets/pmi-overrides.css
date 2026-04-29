@@ -1,0 +1,557 @@
+/* ============================================================
+   PMI OVERRIDES — loaded AFTER home-jBzFAZR4.css
+   ============================================================ */
+
+/* FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* 1. TOP BAR: white (transparent rules commented out) */
+/* .pmi-home-body .pmi-top-bar { background: transparent !important; } */
+/* .pmi-home-body .pmi-top-bar, .pmi-home-body .pmi-top-bar-link ... { color: #fff !important; } */
+
+/* 2. MIDDLE BAR: transparent on home + pushed down from top bar */
+.pmi-home-body .pmi-middle-bar {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding-top: 29px !important;       /* space below top bar */
+  padding-bottom: 0 !important;
+  height: 150px;
+  min-height: 150px;
+  padding-left: 16px;
+  padding-right: 16px;
+  align-items: flex-start;
+}
+
+/* Gap between middle bar and main nav bar */
+.pmi-home-body .pmi-header-main {
+  margin-top: 14px !important;        /* breathing room above the nav bar */
+}
+
+/* Stat boxes — Open Sans, sans-serif */
+.pmi-home-body .pmi-stat-boxes,
+.pmi-home-body .pmi-stat-box,
+.pmi-home-body .pmi-stat-number,
+.pmi-home-body .pmi-stat-label {
+  font-family: 'Open Sans', sans-serif !important;
+}
+
+/* Stat numbers + labels over the hero */
+.pmi-home-body .pmi-stat-number {
+  color: #ffffff !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4) !important;
+}
+.pmi-home-body .pmi-stat-label {
+  color: rgba(255, 255, 255, 0.85) !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35) !important;
+}
+.pmi-home-body .pmi-stat-box {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: transparent !important;
+  border: transparent !important;
+}
+
+
+/* Logo drop-shadow on hero */
+.pmi-home-body .pmi-logo img {
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4)) !important;
+}
+
+/* 3. HERO: renders behind the transparent header */
+.pmi-home-hero {
+  position: relative;
+  margin-top: calc(-1 * var(--pmi-header-offset, 320px));
+  padding-top: calc(var(--pmi-header-offset, 320px) + 72px);
+  height: 940px !important;
+  min-height: 940px !important;
+  max-height: 940px !important;
+  overflow: hidden;
+  z-index: 1;
+}
+.pmi-home-hero-slide,
+.pmi-home-hero-slides,
+.pmi-home-hero-media {
+  position: absolute;
+  inset: 0;
+}
+.pmi-home-hero-content {
+  min-height: auto;
+  position: relative;
+  z-index: 3;
+}
+
+/* 4. LANG SWITCHER */
+.pmi-lang-flag {
+  border-radius: 50%;
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  object-fit: cover;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+.pmi-lang-current-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 20px;
+  padding: 3px 8px 3px 4px;
+  cursor: pointer;
+  color: inherit;
+}
+.pmi-lang-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+.pmi-lang-option:hover {
+  background: #f5f5f5;
+}
+
+/* 5. MOBILE */
+@media (max-width: 767px) {
+  .pmi-home-hero {
+    margin-top: 0;
+    padding-top: calc(var(--pmi-header-offset, 120px) + 72px);
+    height: 500px;
+    min-height: 500px;
+  }
+}
+
+/* ============================================================
+   6. STICKY MAIN NAV BAR — position:fixed when scrolled
+   JS adds .pmi-header-scrolled to .pmi-header-main once the
+   user scrolls past the bottom of .pmi-middle-bar.
+   Switch from sticky to fixed so the dark nav bar stays
+   pinned at the top of the viewport on ALL pages.
+   JS also toggles .pmi-nav-is-fixed on <body> to prevent
+   content jump when the nav leaves the flow.
+   ============================================================ */
+.pmi-header-main.pmi-header-scrolled {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  z-index: 9999 !important;
+  background: #0d1738 !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35) !important;
+  /* Ensure it's always on top and properly positioned */
+  transform: translateZ(0) !important;
+  will-change: transform !important;
+  backface-visibility: hidden !important;
+  -webkit-backface-visibility: hidden !important;
+  /* Force positioning relative to viewport */
+  contain: layout style paint !important;
+}
+
+/* Prevent layout jump: body gets padding when nav goes fixed */
+body.pmi-nav-is-fixed {
+  padding-top: var(--pmi-main-height, 72px);
+}
+
+/* Home exception: hero already handles its own offset via
+   margin-top negative, so no extra padding needed */
+body.pmi-home-body.pmi-nav-is-fixed {
+  padding-top: 0;
+}
+
+/* Ensure fixed navigation is always on top, especially on home page */
+body.pmi-nav-is-fixed .pmi-header-main.pmi-header-scrolled {
+  z-index: 2147483647 !important; /* Maximum z-index */
+}
+
+/* When navigation is fixed, ensure hero content doesn't cover it */
+body.pmi-nav-is-fixed .pmi-home-hero {
+  z-index: auto !important;
+}
+
+/* When navigation is fixed, remove will-change: transform from header
+   to ensure fixed positioning works relative to viewport, not header */
+body.pmi-nav-is-fixed .pmi-header {
+  will-change: auto !important;
+}
+
+
+/* ============================================================
+   7. HERO CONTENT WIDTH + LEFT ALIGNMENT
+   Amplía el bloque de contenido del hero para que los títulos
+   quepan en una sola línea, y lo ancla al extremo izquierdo
+   del container (sin centrado automático).
+   ============================================================ */
+
+/* Container dentro del hero: alinea el contenido a la izquierda */
+.pmi-home-hero .pmi-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: clamp(1.5rem, 4vw, 3.5rem) !important;
+}
+
+/* Ampliar el bloque de contenido */
+.pmi-home-hero-content {
+  max-width: min(900px, 72vw) !important;
+  width: 100% !important;
+  margin-right: auto !important;
+  top: 30px;
+  margin-top: 200px;
+  padding-left: 0 !important;
+}
+
+
+
+/* Título: escala fluida para caber en 1 línea */
+.pmi-home-hero-title {
+  font-size: clamp(2.4rem, 4.2vw, 3.6rem) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 100% !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.1 !important;
+}
+
+/* Subtítulo: más ancho también */
+.pmi-home-hero-subtitle {
+  max-width: 720px !important;
+}
+
+/* ============================================================
+   8. EFECTO DINÁMICO PREMIUM — Shimmer Reveal en el título
+   Reemplaza el simple slide-from-left por un reveal de clip-path
+   combinado con un barrido luminoso (shimmer line) sobre el texto.
+   Se activa cada vez que el JS añade la clase .is-animating.
+   ============================================================ */
+
+/* Override de la animación del título */
+.pmi-home-hero-title.is-animating {
+  animation:
+    pmi-hero-title-reveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) both,
+    pmi-hero-title-shimmer 1.4s ease 0.1s both !important;
+}
+
+/* Clip-path reveal: el texto se descubre de izquierda a derecha */
+@keyframes pmi-hero-title-reveal {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  30% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    clip-path: inset(0 0% 0 0);
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Shimmer luminoso: barrido de brillo sobre el texto del título */
+.pmi-home-hero-title.is-animating {
+  position: relative !important;
+}
+.pmi-home-hero-title.is-animating::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.55) 45%,
+    rgba(255, 255, 255, 0.7) 50%,
+    rgba(255, 255, 255, 0.55) 55%,
+    transparent 80%
+  );
+  background-size: 200% 100%;
+  animation: pmi-hero-shimmer-sweep 1.1s ease 0.55s both;
+  pointer-events: none;
+  border-radius: 2px;
+}
+@keyframes pmi-hero-shimmer-sweep {
+  0% { background-position: 200% center; opacity: 1; }
+  80% { background-position: -30% center; opacity: 1; }
+  100% { background-position: -30% center; opacity: 0; }
+}
+
+/* Kicker: reveal más rápido desde izquierda con fade */
+.pmi-home-hero-kicker.is-animating {
+  animation: pmi-hero-kicker-reveal 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both !important;
+}
+@keyframes pmi-hero-kicker-reveal {
+  0% {
+    opacity: 0;
+    transform: translateX(-18px);
+    letter-spacing: 0.2em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    letter-spacing: 0.08em;
+  }
+}
+
+/* Subtítulo: fade-in suave con ligero upward drift */
+.pmi-home-hero-subtitle.is-animating {
+  animation: pmi-hero-subtitle-drift 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both !important;
+}
+@keyframes pmi-hero-subtitle-drift {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* Botones: stagger rise + scale-in más pronunciado */
+.pmi-home-hero-actions.is-animating {
+  animation: pmi-hero-actions-popIn 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both !important;
+}
+@keyframes pmi-hero-actions-popIn {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ============================================================
+   9. MOBILE ADJUSTMENTS
+   ============================================================ */
+@media (max-width: 767px) {
+  .pmi-home-body .pmi-middle-bar {
+    padding-top: 10px !important;
+  }
+  .pmi-home-body .pmi-header-main {
+    margin-top: 8px !important;
+  }
+  .pmi-home-hero .pmi-container {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+  .pmi-home-hero-content {
+    max-width: 100% !important;
+  }
+  .pmi-home-hero-title {
+    font-size: clamp(1.7rem, 6.5vw, 2.4rem) !important;
+    white-space: normal !important;
+  }
+}
+
+/* ============================================================
+   10. HERO CONTENT — centrado vertical en el espacio libre
+   El hero ocupa: padding-top (= header total height) + el resto
+   hasta min-height 671px. El contenido debe quedar centrado
+   verticalmente en ese "resto" (espacio debajo del header-main).
+
+   Técnica: convertir .pmi-home-hero en flex column, usar
+   padding-top para empujar debajo del header, luego flex:1
+   en el container para llenar el espacio restante y centrar
+   el contenido dentro de él.
+   ============================================================ */
+.pmi-home-hero {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* El container ocupa TODO el espacio restante debajo del header */
+.pmi-home-hero .pmi-container {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;   /* centra verticalmente entre nav y footer del hero */
+  align-items: flex-start !important;
+  padding-bottom: 3rem !important;      /* margen inferior respecto al borde del hero */
+  padding-left: clamp(1.5rem, 4vw, 3.5rem) !important;
+}
+
+/* ============================================================
+   11. HERO CONTROLS — flechas a los costados del hero-content
+
+   El hero-content ocupa la zona central del hero (debajo del
+   padding-top del header). Las flechas deben quedar al centro
+   vertical de esa zona, NO del hero completo.
+
+   La zona visible del hero (sin el header) empieza en:
+     padding-top = var(--pmi-header-offset, 320px)
+   y termina en la parte inferior del hero.
+
+   top de la flecha = padding-top  +  (altura_restante / 2)
+                    = --pmi-header-offset + (100% - --pmi-header-offset) / 2
+                    = (100% + --pmi-header-offset) / 2
+
+   Expresado en CSS calc() con la variable ya definida por el JS:
+     top: calc( (100% + var(--pmi-header-offset, 216px)) / 2 )
+
+   Las flechas se posicionan relativas al .pmi-home-hero
+   (que ya tiene position:relative en home-jBzFAZR4.css).
+   El wrapper .pmi-home-hero-controls se mantiene intacto:
+   no cambia su estructura ni interfiere con los event listeners.
+   ============================================================ */
+
+/* Corregir typo 'absoclute' del CSS base y anclar controls al hero */
+.pmi-home-hero-controls {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  pointer-events: none !important;
+  display: block !important;
+  z-index: 4 !important;
+}
+
+/* Flecha PREV — costado izquierdo, centrada en la zona visible */
+.pmi-home-hero-arrow-prev {
+  position: absolute !important;
+  left: clamp(12px, 2vw, 28px) !important;
+  top: calc( (100% + var(--pmi-header-offset, 320px)) / 2 ) !important;
+  transform: translateY(-50%) translateX(0) !important;
+  pointer-events: auto !important;
+}
+.pmi-home-hero-arrow-prev:hover {
+  transform: translateY(-50%) scale(1.1) !important;
+  background: #0d163a7a !important;
+  border-color: #ffffff8c !important;
+}
+
+/* Flecha NEXT — costado derecho, centrada en la zona visible */
+.pmi-home-hero-arrow-next {
+  position: absolute !important;
+  right: clamp(12px, 2vw, 28px) !important;
+  left: unset !important;
+  top: calc( (100% + var(--pmi-header-offset, 320px)) / 2 ) !important;
+  transform: translateY(-50%) translateX(0) !important;
+  pointer-events: auto !important;
+}
+.pmi-home-hero-arrow-next:hover {
+  transform: translateY(-50%) scale(1.1) !important;
+  background: #0d163a7a !important;
+  border-color: #ffffff8c !important;
+}
+
+/* Dots — centrados al fondo del hero, por encima del borde */
+.pmi-home-hero-dots {
+  position: absolute !important;
+  bottom: 22px !important;
+  left: 50% !important;
+  top: unset !important;
+  transform: translateX(-50%) !important;
+  pointer-events: auto !important;
+  display: inline-flex !important;
+  gap: 0.75rem !important;
+  align-items: center !important;
+}
+
+/* Mobile: flechas más cerca del borde */
+@media (max-width: 767px) {
+  .pmi-home-hero-arrow-prev { left: 8px !important; }
+  .pmi-home-hero-arrow-next { right: 8px !important; }
+}
+
+/* ============================================================
+   12. NAV LINKS — sin bordes inferiores, hover + active en dorado
+   El borde inferior que genera el CSS base (main-TS7Elbo6.css)
+   se elimina neutralizando ::after y border-bottom en todas
+   las variantes de .pmi-nav-link.
+
+   Hover:  color #caa646 (dorado PMI) con transición 0.2s
+   Active: color #caa646 + punto decorativo debajo del texto
+           (posición relative + ::after dot, sin underline)
+   ============================================================ */
+
+/* --- Eliminar bordes inferiores del CSS base --- */
+.pmi-nav-link::after,
+.pmi-nav-link::before,
+.pmi-nav-item::after,
+.pmi-nav-item::before {
+  display: none !important;
+  content: none !important;
+  border: none !important;
+  background: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.pmi-nav-link {
+  border-bottom: none !important;
+  text-decoration: none !important;
+  outline-offset: 3px !important;
+  /* Base de la transición de color */
+  transition: color 0.2s ease !important;
+  position: relative !important;
+}
+
+/* --- Hover: dorado suave --- */
+.pmi-nav-link:hover,
+.pmi-nav-link:focus-visible {
+  color: #ffffff !important;
+  border-bottom: none !important;
+  text-decoration: none !important;
+}
+
+/* --- Active / página actual: dorado + dot indicator --- */
+.pmi-nav-link.active,
+.pmi-nav-link[aria-current="page"] {
+  color: #ffffff !important;
+  border-bottom: none !important;
+  font-weight: 600 !important;
+}
+
+/* Dot indicator bajo el link activo */
+.pmi-nav-link.active::after,
+.pmi-nav-link[aria-current="page"]::after {
+  content: '' !important;
+  display: block !important;
+  width: 24px !important;
+  height: 4px !important;
+  border-radius: 50% !important;
+  background: #caa646 !important;
+  position: absolute !important;
+  bottom: 0px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  border: none !important;
+  /* Fade-in del dot al cargar */
+  animation: pmi-dot-in 0.3s ease both !important;
+}
+@keyframes pmi-dot-in {
+  from { opacity: 0; transform: translateX(-50%) scale(0); }
+  to   { opacity: 1; transform: translateX(-50%) scale(1); }
+}
+
+/* Dropdown arrow: hereda el dorado del padre en hover/active */
+.pmi-nav-link:hover .pmi-dropdown-arrow,
+.pmi-nav-link.active .pmi-dropdown-arrow {
+  color: #caa646 !important;
+}
+
+/* Submenú links: hover en dorado también */
+.pmi-submenu a:hover,
+.pmi-submenu a.active {
+  color: #3d40c7 !important;
+  text-decoration: none !important;
+}

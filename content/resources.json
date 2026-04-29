@@ -1,0 +1,155 @@
+{
+  "theme": "resources",
+  "title": "Resources",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-book-open-reader",
+    "label": "Resources"
+  },
+  "intro": "Resources turns presentation content into a public knowledge layer. It gives PMI a place to publish insight-led content before visitors engage directly.",
+  "description": "Resources organize market-facing knowledge into public pages instead of leaving it embedded inside presentation slides.",
+  "glanceTitle": "Resource pillars",
+  "glance": [
+    "Why capital readiness should start before the pitch deck is shared.",
+    "How better process design improves issuer and investor outcomes.",
+    "Where technology and reporting make advisory more scalable and trustworthy.",
+    "A stronger editorial base for guides, reports and public thought leadership."
+  ],
+  "spotlight": {
+    "title": "Context first, commercial routing second",
+    "badge": "Editorial Layer",
+    "text": "The resources hub works as a knowledge surface for market briefings and insight-led qualification rather than a leftover slide appendix.",
+    "tiles": [
+      {
+        "icon": "fa-clipboard-list",
+        "label": "Preparation themes",
+        "value": "Readiness"
+      },
+      {
+        "icon": "fa-chart-simple",
+        "label": "Context and signals",
+        "value": "Market"
+      },
+      {
+        "icon": "fa-compass",
+        "label": "Guided next steps",
+        "value": "Routing"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "href": "/resources/insights/",
+      "label": "Insights",
+      "secondary": false
+    },
+    {
+      "href": "/resources/peruvian-market/",
+      "label": "Market",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Resource Routes",
+      "cards": [
+        {
+          "title": "Peruvian Market",
+          "href": "/resources/peruvian-market/",
+          "linkLabel": "Explore",
+          "text": "Macro and business context on financing gaps, growth opportunity and expansion conditions in Peru."
+        },
+        {
+          "title": "Insights",
+          "href": "/resources/insights/",
+          "linkLabel": "Explore",
+          "text": "Content on readiness, capital structuring, execution quality and scaling themes."
+        },
+        {
+          "title": "Prototype PRD",
+          "href": "/resources/prd/",
+          "linkLabel": "Explore",
+          "text": "Requirements summary for the static prototype architecture, route model and build workflow."
+        }
+      ]
+    },
+    {
+      "title": "Editorial Directions",
+      "cards": [
+        {
+          "title": "Readiness insights",
+          "icon": "fa-clipboard-list",
+          "text": "Explain why diagnostics, reporting quality and disciplined preparation materially improve capital outcomes."
+        },
+        {
+          "title": "Platform and technology insights",
+          "icon": "fa-robot",
+          "text": "Explore how workflow design, data visibility and digital coordination support a scalable investment platform."
+        },
+        {
+          "title": "Execution insights",
+          "icon": "fa-wave-square",
+          "text": "Publish practical takes on accountability, mandate management and what keeps deals from stalling."
+        }
+      ]
+    },
+    {
+      "title": "High-Value Tracks",
+      "proofs": [
+        {
+          "label": "Investor readiness",
+          "text": "Content that helps founders and operators understand what investors expect before deeper engagement.",
+          "value": "01"
+        },
+        {
+          "label": "Capital process design",
+          "text": "Articles on sequencing, information flow and why many raises fail operationally rather than strategically.",
+          "value": "02"
+        },
+        {
+          "label": "Peru opportunity signals",
+          "text": "Insight that helps external audiences understand where PMI sees traction, friction and near-term growth potential.",
+          "value": "03"
+        }
+      ]
+    }
+  ],
+  "conversion": {
+    "title": "From Insight to Dialogue",
+    "form": {
+      "title": "Request a market briefing",
+      "buttonLabel": "Request Briefing",
+      "text": "Leave a short note on the topic you want to discuss and PMI can suggest the best next page or conversation path.",
+      "type": "Resource inquiry"
+    },
+    "signals": [
+      {
+        "title": "Market briefing",
+        "icon": "fa-chart-simple",
+        "text": "For visitors who want a more directed explanation of the market context."
+      },
+      {
+        "title": "Content-led qualification",
+        "icon": "fa-pen-ruler",
+        "text": "Useful when readers are not ready for a service sale but are ready for a guided conversation."
+      },
+      {
+        "title": "Next-step guidance",
+        "icon": "fa-compass",
+        "text": "Helps route readers into services, sectors or investor pages based on what they read."
+      }
+    ],
+    "text": "Resources work best when they help visitors move from orientation to action. This block converts readers who need more than self-serve context."
+  },
+  "cta": {
+    "title": "Build Thought Leadership",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "The resources section gives PMI a place to publish context, analysis and practical guidance without overloading service or investor pages."
+  }
+}

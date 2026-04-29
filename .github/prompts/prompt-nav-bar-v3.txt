@@ -1,0 +1,537 @@
+---
+description: 'Refactor PMI header into a two-level floating navigation system'
+mode: 'agent'
+tools: ['codebase']
+---
+
+# Task: Refactor PMI Header — Two-Level Floating Navigation System
+# Target tool: GitHub Copilot (VS Code)
+# Project type: Multi-page static site — Vite build
+
+---
+
+## Context
+
+You are working inside the PMI Investment static site (Vite multi-page setup).
+The current header contains ONLY a main navigation bar.
+Your task is to refactor it into a two-level system:
+  - Level 1: A new full-width top bar (does not exist yet — build from scratch)
+  - Level 2: The existing main nav, converted to a floating/sticky glassmorphism bar
+
+Do NOT use any external CSS or JS frameworks.
+All class names must follow the existing pmi-* BEM-style convention.
+
+---
+
+## Current Header Code (do not delete — refactor it)
+
+```html
+<header class="pmi-header pmi-sticky-navigation" data-sticky-navigation>
+  <div class="pmi-container">
+    <div class="pmi-header-wrap">
+
+      <div class="pmi-logo">
+        <a href="/" aria-label="PMI Investment home">
+          <img src="__PMI_LOGO_URL__" alt="PMI Investment">
+        </a>
+      </div>
+
+      <nav class="pmi-navigation">
+
+        <button class="pmi-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="pmi-nav-menu">
+
+          <li class="pmi-nav-item">
+            <a href="/" class="pmi-nav-link">Home</a>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/company/" class="pmi-nav-link">Our Company</a>
+            <ul class="pmi-submenu">
+              <li><a href="/company/profile/">Company Profile</a></li>
+              <li><a href="/company/team/">About Our Team</a></li>
+              <li><a href="/company/mission-vision/">Mission and Vision</a></li>
+              <li><a href="/company/value-proposition/">Value Proposition</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/services/" class="pmi-nav-link">Our Services</a>
+            <ul class="pmi-submenu">
+              <li><a href="/services/opening-markets/">Opening Markets</a></li>
+              <li><a href="/services/capital-raising/">Capital Raising</a></li>
+              <li><a href="/services/strategy-development/">Strategy Development</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/memberships/" class="pmi-nav-link">Memberships</a>
+            <ul class="pmi-submenu">
+              <li><a href="/memberships/how-it-works/">How does it work</a></li>
+              <li><a href="/memberships/gold/">Gold Services</a></li>
+              <li><a href="/memberships/silver/">Silver Services</a></li>
+              <li><a href="/memberships/copper/">Copper Services</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/investors/" class="pmi-nav-link">Investors</a>
+            <ul class="pmi-submenu">
+              <li><a href="/investors/information/">Information for Investors</a></li>
+              <li><a href="/investors/support/">Investor Support</a></li>
+              <li><a href="/investors/mining-opportunities/">Mining Business Opportunities</a></li>
+              <li><a href="/investors/agro/">Agro Business Opportunities</a></li>
+              <li><a href="/investors/manufacturing/">Manufacturing Business Opportunities</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/sectors/" class="pmi-nav-link">Sectors</a>
+            <ul class="pmi-submenu">
+              <li><a href="/sectors/mining/">Mining</a></li>
+              <li><a href="/sectors/agro/">Agriculture</a></li>
+              <li><a href="/sectors/manufacturing/">Manufacturing</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/events/" class="pmi-nav-link">Events</a>
+            <ul class="pmi-submenu">
+              <li><a href="/events/international/">International</a></li>
+              <li><a href="/events/financial/">Financial</a></li>
+              <li><a href="/events/mining/">Mining</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/resources/" class="pmi-nav-link">Resources</a>
+            <ul class="pmi-submenu">
+              <li><a href="/resources/peruvian-market/">Peruvian Market</a></li>
+              <li><a href="/resources/insights/">Insights</a></li>
+              <li><a href="/resources/prd/">Prototype PRD</a></li>
+            </ul>
+          </li>
+
+          <li class="pmi-nav-item">
+            <a href="/contact/" class="pmi-nav-link">Contact</a>
+          </li>
+
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+</header>
+```
+
+---
+
+## CHANGE 1 — Create a new top bar (.pmi-top-bar)
+
+Build a full-width strip placed ABOVE the main header.
+This element does not exist yet. Create it from scratch.
+
+### Structure
+
+```
+[ LEFT ]                                   [ RIGHT ]
+ 📍 Address  |  📞 Phone          Email  |  Social Icons  |  Portfolio  |  Contact  |  ES / EN / DE
+```
+
+### LEFT side — `.pmi-top-bar-left`
+
+Render left-to-right, vertically centered, gap between items:
+
+1. Address:
+   ```html
+   <span class="pmi-top-bar-item">
+     <i class="fa fa-map-marker pmi-top-bar-icon"></i>
+     Jr. Calle 22 San Borja | Lima - Perú
+   </span>
+   ```
+2. Vertical divider: `<span class="pmi-top-bar-divider"></span>`
+3. Phone:
+   ```html
+   <span class="pmi-top-bar-item">
+     <i class="fa fa-phone pmi-top-bar-icon"></i>
+     +51 XXX XXX XXX
+   </span>
+   ```
+
+### RIGHT side — `.pmi-top-bar-right`
+
+Render left-to-right in EXACTLY this order, with a `.pmi-top-bar-divider` between each group:
+
+1. **Email**
+   ```html
+   <span class="pmi-top-bar-item">
+     <i class="fa fa-envelope-o pmi-top-bar-icon"></i>
+     <a href="mailto:alxmalaga@hispeed.ch" class="pmi-top-bar-link">alxmalaga@hispeed.ch</a>
+   </span>
+   ```
+
+2. **Divider** `<span class="pmi-top-bar-divider"></span>`
+
+3. **Social icons** — `.pmi-top-bar-social`
+   Four icons, each opens in `_blank`, uses Font Awesome 4.x:
+   ```html
+   <div class="pmi-top-bar-social">
+     <a href="#" target="_blank" rel="noopener" class="pmi-top-bar-social-icon" title="Facebook">
+       <i class="fa fa-facebook"></i>
+     </a>
+     <a href="#" target="_blank" rel="noopener" class="pmi-top-bar-social-icon" title="LinkedIn">
+       <i class="fa fa-linkedin"></i>
+     </a>
+     <a href="#" target="_blank" rel="noopener" class="pmi-top-bar-social-icon" title="Twitter">
+       <i class="fa fa-twitter"></i>
+     </a>
+     <a href="#" target="_blank" rel="noopener" class="pmi-top-bar-social-icon" title="Instagram">
+       <i class="fa fa-instagram"></i>
+     </a>
+   </div>
+   ```
+
+4. **Divider** `<span class="pmi-top-bar-divider"></span>`
+
+5. **Portfolio link**
+   ```html
+   <a href="/portfolio/" class="pmi-top-bar-link pmi-top-bar-nav-link">Portfolio</a>
+   ```
+
+6. **Divider** `<span class="pmi-top-bar-divider"></span>`
+
+7. **Contact link**
+   ```html
+   <a href="/contact/" class="pmi-top-bar-link pmi-top-bar-nav-link">Contact</a>
+   ```
+
+8. **Divider** `<span class="pmi-top-bar-divider"></span>`
+
+9. **Language switcher** — `.pmi-lang-switcher`
+   ```html
+   <div class="pmi-lang-switcher">
+     <button class="pmi-lang-btn" data-lang="es">ES</button>
+     <span class="pmi-lang-sep">/</span>
+     <button class="pmi-lang-btn" data-lang="en">EN</button>
+     <span class="pmi-lang-sep">/</span>
+     <button class="pmi-lang-btn" data-lang="de">DE</button>
+   </div>
+   ```
+   The active language button gets class `.pmi-lang-btn--active`.
+
+### Top bar visual rules (CSS)
+
+```
+.pmi-top-bar
+  background:    #0d1b2a
+  color:         rgba(255, 255, 255, 0.72)
+  font-size:     12px
+  padding:       6px 0
+  width:         100%
+  border-radius: 0
+  z-index:       200
+
+.pmi-top-bar-icon
+  color:         #3a50d9
+  font-size:     13px
+  margin-right:  6px
+
+.pmi-top-bar-divider
+  display:       inline-block
+  width:         1px
+  height:        14px
+  background:    rgba(255, 255, 255, 0.2)
+  margin:        0 10px
+  vertical-align: middle
+
+.pmi-top-bar-link
+  color:         rgba(255, 255, 255, 0.72)
+  text-decoration: none
+  transition:    color 0.2s
+  &:hover        color: #ffffff
+
+.pmi-top-bar-social-icon
+  color:         rgba(255, 255, 255, 0.6)
+  margin:        0 4px
+  font-size:     13px
+  transition:    color 0.2s
+  &:hover        color: #3a50d9
+
+.pmi-lang-btn
+  background:    none
+  border:        none
+  color:         rgba(255, 255, 255, 0.6)
+  font-size:     11px
+  cursor:        pointer
+  padding:       0 2px
+  transition:    color 0.2s
+  &:hover,
+  &.pmi-lang-btn--active
+    color:       #ffffff
+    font-weight: 600
+
+Hidden on mobile: @media (max-width: 767px) { .pmi-top-bar { display: none; } }
+```
+
+---
+
+## CHANGE 2 — Wrap existing header into .pmi-header-main
+
+Wrap `.pmi-logo` + `.pmi-navigation` inside:
+```html
+<div class="pmi-header-main">
+  <!-- logo + nav go here -->
+</div>
+```
+
+### Navigation changes inside .pmi-header-main
+
+- **REMOVE** the `<li>` for "Contact" from `.pmi-nav-menu`.
+  Contact has been moved to the top bar (see Change 1, item 7).
+
+- **ADD** a CTA button after the closing `</ul>` tag, still inside `<nav>`:
+  ```html
+  <a href="/contact/" class="pmi-nav-cta">Contact Us</a>
+  ```
+  Style `.pmi-nav-cta` as a filled accent button:
+  ```
+  background:    #3a50d9
+  color:         #ffffff
+  padding:       8px 20px
+  border-radius: 6px
+  font-weight:   600
+  font-size:     14px
+  white-space:   nowrap
+  transition:    background 0.2s, transform 0.15s
+  &:hover        background: #2c3fb8, transform: translateY(-1px)
+  ```
+
+- Keep ALL other nav items and dropdown submenus exactly as-is.
+
+---
+
+## CHANGE 3 — Floating glassmorphism style for .pmi-header-main
+
+### On page load (before scroll) — floating state
+
+```
+.pmi-header-main
+  position:          absolute
+  top:               52px          /* clears the top bar (~36px) + 16px gap */
+  left:              50%
+  transform:         translateX(-50%)
+  width:             calc(100% - 48px)
+  max-width:         1200px
+  z-index:           100
+  background:        rgba(10, 20, 40, 0.55)
+  backdrop-filter:   blur(14px)
+  -webkit-backdrop-filter: blur(14px)
+  border-radius:     12px
+  box-shadow:        0 8px 32px rgba(0, 0, 0, 0.28)
+  padding:           14px 28px
+  border:            1px solid rgba(255, 255, 255, 0.08)
+  transition:        all 0.3s ease
+```
+
+### On scroll — sticky state (class .pmi-header-scrolled added by JS)
+
+```
+.pmi-header-main.pmi-header-scrolled
+  position:          fixed
+  top:               0
+  left:              0
+  right:             0
+  transform:         none
+  width:             100%
+  max-width:         100%
+  border-radius:     0
+  background:        rgba(10, 20, 40, 0.92)
+  padding:           8px 28px
+  box-shadow:        0 4px 20px rgba(0, 0, 0, 0.4)
+```
+
+When `.pmi-header-scrolled` is active, also hide `.pmi-top-bar`:
+```
+.pmi-header-scrolled ~ .pmi-top-bar,    /* if top bar is a sibling */
+body.pmi-scrolled .pmi-top-bar           /* or via body class */
+  transform: translateY(-100%)
+  transition: transform 0.3s ease
+```
+
+---
+
+## CHANGE 4 — Dropdown improvements
+
+For every `.pmi-nav-dropdown > .pmi-nav-link`:
+- Append a chevron after the link text:
+  ```html
+  <i class="fa fa-angle-down pmi-dropdown-arrow" aria-hidden="true"></i>
+  ```
+- On parent hover, rotate arrow: `transform: rotate(180deg); transition: transform 0.25s ease`
+
+For `.pmi-submenu`:
+```
+Default (hidden):
+  opacity:         0
+  transform:       translateY(-6px)
+  visibility:      hidden
+  pointer-events:  none
+  transition:      opacity 0.25s ease, transform 0.25s ease, visibility 0.25s
+
+On .pmi-nav-dropdown:hover .pmi-submenu (visible):
+  opacity:         1
+  transform:       translateY(0)
+  visibility:      visible
+  pointer-events:  auto
+
+Submenu container:
+  background:      rgba(10, 20, 40, 0.96)
+  backdrop-filter: blur(10px)
+  border-radius:   8px
+  box-shadow:      0 12px 36px rgba(0, 0, 0, 0.3)
+  min-width:       220px
+  padding:         8px 0
+
+Submenu items:
+  padding:         10px 18px
+  color:           rgba(255, 255, 255, 0.82)
+  font-size:       13.5px
+  transition:      background 0.15s, color 0.15s
+  &:hover
+    background:    rgba(58, 80, 217, 0.15)
+    color:         #ffffff
+    border-left:   3px solid #3a50d9
+    padding-left:  15px
+```
+
+---
+
+## CHANGE 5 — JavaScript: /src/js/header.js
+
+Create this file with the following responsibilities:
+
+### 5a — Sticky scroll behavior
+
+```js
+// Threshold = height of .pmi-top-bar (read dynamically or default 36px)
+// On scroll > threshold:
+//   - add class 'pmi-header-scrolled' to .pmi-header-main
+//   - add class 'pmi-scrolled' to document.body
+// On scroll <= threshold:
+//   - remove both classes
+// Use passive scroll listener for performance
+```
+
+### 5b — Mobile menu toggle
+
+```js
+// .pmi-menu-toggle click → toggle class 'pmi-nav-open' on .pmi-navigation
+// Also toggle aria-expanded on the button
+// Close menu when clicking outside the nav
+```
+
+### 5c — Mobile dropdown accordion
+
+```js
+// On mobile (window.innerWidth < 768):
+//   - .pmi-nav-dropdown > .pmi-nav-link click → toggle class 'pmi-dropdown-open'
+//     on the parent <li>, which expands the .pmi-submenu inline
+//   - On desktop: dropdowns are CSS hover-only (no JS needed)
+```
+
+Export all init functions and call them in `main.js` on `DOMContentLoaded`.
+
+---
+
+## CHANGE 6 — JavaScript: /src/js/i18n.js
+
+Create this file with the following logic:
+
+### Language detection (priority order)
+
+1. `localStorage.getItem('pmi-lang')`
+2. `navigator.languages[0]` or `navigator.language` — extract first 2 chars, lowercase
+3. Fallback: `'es'`
+
+Supported languages: `['es', 'en', 'de']`
+
+### detectAndRedirect()
+
+```js
+// 1. Detect language using priority order above
+// 2. Check if current pathname starts with /es/, /en/, or /de/
+// 3. If not → redirect to /{detectedLang}/ + rest of pathname
+// 4. If yes → do nothing (user is already on the correct language path)
+```
+
+### switchLanguage(lang)
+
+```js
+// 1. Validate lang is in ['es', 'en', 'de']
+// 2. Save to localStorage: localStorage.setItem('pmi-lang', lang)
+// 3. Replace current language segment in pathname with the new one
+//    e.g. /en/company/ → /es/company/
+//    e.g. /company/ (no prefix) → /es/company/
+// 4. Navigate: window.location.href = newPath
+```
+
+### Bind switcher buttons
+
+```js
+// On DOMContentLoaded:
+//   - Query all [data-lang] buttons in .pmi-lang-switcher
+//   - Add click listener → call switchLanguage(btn.dataset.lang)
+//   - Mark the active button with class 'pmi-lang-btn--active'
+```
+
+Export: `detectAndRedirect`, `switchLanguage`
+
+---
+
+## CHANGE 7 — Mobile behavior (CSS, < 768px)
+
+```
+.pmi-top-bar              → display: none
+.pmi-menu-toggle          → display: flex  (show hamburger)
+.pmi-nav-menu             → hidden by default; slides down when .pmi-nav-open is set
+.pmi-nav-menu (open)      → display: flex; flex-direction: column; width: 100%
+.pmi-submenu              → collapsed by default; expands with .pmi-dropdown-open (height/opacity)
+.pmi-nav-cta              → display: block; margin: 16px; text-align: center
+.pmi-lang-switcher        → show at bottom of mobile menu panel
+```
+
+---
+
+## Output expected
+
+Generate the following four files, clean and production-ready with inline comments:
+
+| # | File                  | Contents                                              |
+|---|-----------------------|-------------------------------------------------------|
+| 1 | `header.html`         | Complete refactored HTML: top bar + main nav header   |
+| 2 | `header.css`          | All scoped CSS for `.pmi-top-bar` + `.pmi-header-main`|
+| 3 | `src/js/header.js`    | Sticky scroll, mobile toggle, accordion dropdowns     |
+| 4 | `src/js/i18n.js`      | Language detection, redirect, switcher binding        |
+
+Rules for output:
+- No inline styles in final HTML (CSS goes in header.css only)
+- No `!important` unless strictly necessary
+- No external libraries or CDN scripts beyond Font Awesome 4.x
+- All JS must be vanilla ES6+ modules (use `export` / `import`)
+- Font Awesome 4.x is loaded via `<link>` in the page `<head>` — do not re-import it in JS
+
+---
+
+## Design goal
+
+A fintech-grade two-level header for an investment platform:
+- **Top bar**: compact utility strip — address, phone, email, social icons,
+  Portfolio link, Contact link, language switcher
+- **Main nav**: glassmorphism floating card on the hero, morphs into a solid
+  fixed bar on scroll
+- Optimized for investor trust, clarity, and conversion

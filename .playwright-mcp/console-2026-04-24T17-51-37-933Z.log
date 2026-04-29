@@ -1,0 +1,48 @@
+[     100ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/preview/company/index.html:30
+[     136ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[     137ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[     137ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2920
+[     238ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   40189ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/preview/events/:30
+[   40191ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   40191ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   40192ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2920
+[   40447ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   69177ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/preview/sectors/:30
+[   69209ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   69210ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   69211ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2920
+[   69319ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   77873ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[   77874ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[   79429ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[   79430ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147
+[   80546ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[   80546ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[   81971ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[   81971ms] [LOG] [Dropdown Nuclear] Cloned dropdown created and positioned @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:279
+[   82749ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[   88413ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[   88413ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147
+[   99728ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[   99728ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  107766ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/sectors/manufacturing/:31
+[  107813ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  107814ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  107814ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2920
+[  107917ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  158320ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/preview/sectors/:30
+[  158327ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  158328ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  158328ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2920
+[  158433ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  158435ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  158435ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  162872ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[  162872ms] [LOG] [Dropdown Nuclear] Cloned dropdown created and positioned @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:279
+[  164193ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  164193ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147
+[  167977ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  167978ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  172292ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  172292ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147

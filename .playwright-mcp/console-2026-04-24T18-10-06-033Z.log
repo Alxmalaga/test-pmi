@@ -1,0 +1,5 @@
+[     143ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/resources/index.html:31
+[     200ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[     201ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[     201ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[     312ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85

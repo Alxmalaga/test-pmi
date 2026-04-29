@@ -1,0 +1,87 @@
+{
+  "theme": "investors",
+  "title": "Information for Investors",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-circle-info",
+    "label": "Information for Investors"
+  },
+  "intro": "This page answers the investor question quickly: what does PMI do before an opportunity reaches a deeper conversation, and how does that improve confidence?",
+  "description": "How PMI screens opportunities, improves issuer readiness and supports a more disciplined investor process.",
+  "glanceTitle": "Investor-facing priorities",
+  "glance": [
+    "Curated opportunities with stronger first-pass qualification.",
+    "Better-prepared issuers and cleaner decision materials.",
+    "More continuity between market intelligence, diligence and execution."
+  ],
+  "actions": [
+    {
+      "href": "/investors/support/",
+      "label": "Support",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Pre-Capital Structure",
+      "cards": [
+        {
+          "title": "Opportunity screening",
+          "icon": "fa-magnifying-glass-chart",
+          "text": "Initial qualification around business logic, maturity, documentation quality and fit for a structured capital discussion."
+        },
+        {
+          "title": "Decision material quality",
+          "icon": "fa-file-circle-check",
+          "text": "PMI helps make company information more coherent, more comparable and easier to evaluate."
+        },
+        {
+          "title": "Execution visibility",
+          "icon": "fa-arrows-to-eye",
+          "text": "The platform shows how reporting, management discipline and next-step ownership continue after first contact."
+        }
+      ]
+    },
+    {
+      "title": "Investor Process",
+      "steps": [
+        {
+          "title": "Orient quickly",
+          "step": "1",
+          "text": "Use the public layer to understand sector, opportunity type and why the conversation is relevant."
+        },
+        {
+          "title": "Assess readiness",
+          "step": "2",
+          "text": "Review whether the issuer appears organized enough for a serious capital process."
+        },
+        {
+          "title": "Engage selectively",
+          "step": "3",
+          "text": "Open deeper discussions only where the fit, information quality and mandate logic are strong enough."
+        },
+        {
+          "title": "Maintain continuity",
+          "step": "4",
+          "text": "Rely on PMI to support information flow, coordination and follow-through as the conversation evolves."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Improve Opportunity Flow",
+    "actions": [
+      {
+        "href": "/investors/mining-opportunities/",
+        "label": "Mining Opportunities",
+        "secondary": false
+      }
+    ],
+    "text": "PMI aims to reduce noise at the top of the funnel and improve confidence as conversations move toward diligence and allocation."
+  }
+}

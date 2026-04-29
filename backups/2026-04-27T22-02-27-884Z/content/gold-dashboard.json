@@ -1,0 +1,121 @@
+{
+  "theme": "gold",
+  "title": "Gold Processing Plant — KPI Dashboard",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "PMI Investment S.A.C ofrece consultoría financiera, gestión de inversiones y servicios empresariales en Perú. Especialistas en mercados de capital, desarrollo estratégico y blockchain.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Composición de Cartera",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Pérdidas/Ganancias",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "_id": "b82b03f5-a8f2-4c1b-857d-abadaf178f00",
+      "bgImage": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Gold Processing Plant",
+      "overlay": 0.45,
+      "subheading": "",
+      "type": "hero"
+    },
+    {
+      "_id": "5d0a23fa-e49b-46de-b93b-52be13202fbd",
+      "caption": "",
+      "headers": [
+        "Phase",
+        "TPD",
+        "Revenue",
+        "EBITDA",
+        "Net Profit",
+        "Margin"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "_id": "4f481440-cf90-42d8-826a-3439592c5d9c",
+      "caption": "",
+      "headers": [
+        "Multiple",
+        "Enterprise Value",
+        "Equity Value",
+        "Return on $3.85M",
+        "4×",
+        "$117.6M",
+        "$117.6M",
+        "30.5×"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "4×",
+          "$117.6M",
+          "$117.6M",
+          "30.5×"
+        ],
+        [
+          "5× ★ base",
+          "$147.0M",
+          "$147.0M",
+          "38.2×"
+        ],
+        [
+          "6×",
+          "$176.4M",
+          "$176.4M",
+          "45.8×"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "_id": "9cf499c9-0359-465f-84b0-5465efee2cc9",
+      "caption": "",
+      "headers": [
+        "Phase",
+        "Oz/month (avg.)",
+        "Total Ounces",
+        "Total Revenue",
+        "Price (US$/oz)"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

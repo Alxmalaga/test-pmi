@@ -1,0 +1,308 @@
+{
+  "theme": "home",
+  "title": "PMI Investment S.A.C",
+  "heroBg": "/assets/images/sliders/slider-1-1-1.jpg",
+  "intro": "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+  "description": "PMI Investment S.A.C ofrece consultoría financiera, gestión de inversiones y servicios empresariales en Perú. Especialistas en mercados de capital, desarrollo estratégico y blockchain.",
+  "sections": [
+    {
+      "buttons": [
+        {
+          "href": "/investors/",
+          "label": "Investors",
+          "style": "primary"
+        },
+        {
+          "href": "/contact/",
+          "label": "Contact",
+          "style": "secondary"
+        }
+      ],
+      "heading": "Peru Opening Markets",
+      "subheading": "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+      "type": "hero"
+    },
+    {
+      "intro": "We combine regional market knowledge, financial structuring, and execution discipline to support growth and investment decisions.",
+      "heading": "Why Choose PMI Investment",
+      "items": [
+        {
+          "title": "On Time Service",
+          "description": "Transforming distribution and market access with clear timelines, accountable execution, and measurable progress.",
+          "icon": "clock-o"
+        },
+        {
+          "title": "A Team of Professionals",
+          "description": "Our multidisciplinary team brings expertise in finance, investment advisory, strategy, and commercial expansion.",
+          "icon": "users"
+        },
+        {
+          "title": "Analyze Your Business",
+          "description": "We identify bottlenecks, financial opportunities, and investment priorities so your business decisions are grounded in evidence.",
+          "icon": "line-chart"
+        }
+      ],
+      "type": "features"
+    },
+    {
+      "intro": "Comprehensive financial services covering capital access, strategic growth, and technology-enabled investment solutions.",
+      "heading": "Services We Provide",
+      "items": [
+        {
+          "title": "Raising Capital",
+          "description": "Access to capital for business expansion through venture capital, investor relationships, and structured financial operations.",
+          "icon": "money",
+          "link": "/services/capital-raising/"
+        },
+        {
+          "title": "Strategy Development",
+          "description": "Insight-driven transformation for investment firms, operating companies, and organizations entering new markets.",
+          "icon": "compass",
+          "link": "/services/strategy-development/"
+        },
+        {
+          "title": "Blockchain Solutions",
+          "description": "Secure, transparent, and scalable blockchain applications designed for traceability, operations, and digital asset workflows.",
+          "icon": "link",
+          "link": "/services/blockchain/"
+        }
+      ],
+      "type": "services"
+    },
+    {
+      "description": "Explore our core advisory capabilities and see how PMI structures growth, operations, and market access for clients in Peru.",
+      "button": {
+        "href": "/services/",
+        "label": "Explore Services"
+      },
+      "heading": "Need A Financial Advisory Partner?",
+      "type": "cta"
+    },
+    {
+      "intro": "Selected engagements that illustrate our commercial, financial, and strategic work across the investment landscape.",
+      "heading": "Our Cases",
+      "items": [
+        {
+          "title": "Startup Funding",
+          "description": "Capital strategy and investor readiness work for ventures preparing to scale and formalize their funding process.",
+          "icon": "rocket",
+          "link": "/portfolio/startup-funding/"
+        },
+        {
+          "title": "Family Asset Management",
+          "description": "Asset allocation, oversight, and long-term stewardship solutions for family offices and private capital mandates.",
+          "icon": "shield",
+          "link": "/portfolio/family-asset-management/"
+        },
+        {
+          "title": "Accounting Advisory",
+          "description": "Accounting and reporting advisory for businesses that need stronger controls, better visibility, and cleaner decision support.",
+          "icon": "calculator",
+          "link": "/portfolio/accounting-advisory/"
+        }
+      ],
+      "type": "portfolio"
+    },
+    {
+      "intro": "Numbers that speak about our experience and commitment to execution.",
+      "heading": "Our Success Stories",
+      "items": [
+        {
+          "label": "All Time Clients",
+          "number": 5000
+        },
+        {
+          "label": "Clients This Year",
+          "number": 250
+        },
+        {
+          "label": "New Projects",
+          "number": 150
+        },
+        {
+          "label": "% Client Satisfaction",
+          "number": 98
+        }
+      ],
+      "type": "stats"
+    },
+    {
+      "intro": "What our clients say about working with PMI Investment.",
+      "heading": "Clients' Testimonials",
+      "items": [
+        {
+          "author": "John Smith",
+          "content": "\"Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.\"",
+          "role": "CEO, Press Mag"
+        },
+        {
+          "author": "Jane Doe",
+          "content": "\"One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin.\"",
+          "role": "Journalist"
+        }
+      ],
+      "type": "testimonials"
+    },
+    {
+      "intro": "Please fill out the form and press the submit button. We will get back to you within 1-2 business days.",
+      "heading": "Request a Call Back",
+      "type": "contact"
+    }
+  ],
+  "blocks": [
+    {
+      "_id": "home-hero",
+      "buttons": [
+        {
+          "href": "/investors/",
+          "label": "Investors",
+          "style": "primary"
+        },
+        {
+          "href": "/contact/",
+          "label": "Contact",
+          "style": "secondary"
+        }
+      ],
+      "heading": "Peru Opening Markets",
+      "subheading": "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+      "type": "hero"
+    },
+    {
+      "intro": "We combine regional market knowledge, financial structuring, and execution discipline to support growth and investment decisions.",
+      "_id": "home-features",
+      "columns": 3,
+      "heading": "Why Choose PMI Investment",
+      "items": [
+        {
+          "title": "On Time Service",
+          "description": "Transforming distribution and market access with clear timelines, accountable execution, and measurable progress.",
+          "icon": "clock-o"
+        },
+        {
+          "title": "A Team of Professionals",
+          "description": "Our multidisciplinary team brings expertise in finance, investment advisory, strategy, and commercial expansion.",
+          "icon": "users"
+        },
+        {
+          "title": "Analyze Your Business",
+          "description": "We identify bottlenecks, financial opportunities, and investment priorities so your business decisions are grounded in evidence.",
+          "icon": "line-chart"
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "intro": "Comprehensive financial services covering capital access, strategic growth, and technology-enabled investment solutions.",
+      "_id": "home-services",
+      "columns": 3,
+      "heading": "Services We Provide",
+      "items": [
+        {
+          "title": "Raising Capital",
+          "description": "Access to capital for business expansion through venture capital, investor relationships, and structured financial operations.",
+          "icon": "money",
+          "link": "/services/capital-raising/"
+        },
+        {
+          "title": "Strategy Development",
+          "description": "Insight-driven transformation for investment firms, operating companies, and organizations entering new markets.",
+          "icon": "compass",
+          "link": "/services/strategy-development/"
+        },
+        {
+          "title": "Blockchain Solutions",
+          "description": "Secure, transparent, and scalable blockchain applications designed for traceability, operations, and digital asset workflows.",
+          "icon": "link",
+          "link": "/services/blockchain/"
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "description": "Explore our core advisory capabilities and see how PMI structures growth, operations, and market access for clients in Peru.",
+      "_id": "home-cta",
+      "buttonHref": "/services/",
+      "buttonLabel": "Explore Services",
+      "heading": "Need A Financial Advisory Partner?",
+      "type": "cta"
+    },
+    {
+      "intro": "Selected engagements that illustrate our commercial, financial, and strategic work across the investment landscape.",
+      "_id": "home-portfolio",
+      "columns": 3,
+      "heading": "Our Cases",
+      "items": [
+        {
+          "title": "Startup Funding",
+          "description": "Capital strategy and investor readiness work for ventures preparing to scale and formalize their funding process.",
+          "icon": "rocket",
+          "link": "/portfolio/startup-funding/"
+        },
+        {
+          "title": "Family Asset Management",
+          "description": "Asset allocation, oversight, and long-term stewardship solutions for family offices and private capital mandates.",
+          "icon": "shield",
+          "link": "/portfolio/family-asset-management/"
+        },
+        {
+          "title": "Accounting Advisory",
+          "description": "Accounting and reporting advisory for businesses that need stronger controls, better visibility, and cleaner decision support.",
+          "icon": "calculator",
+          "link": "/portfolio/accounting-advisory/"
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "intro": "Numbers that speak about our experience and commitment to execution.",
+      "_id": "home-stats",
+      "heading": "Our Success Stories",
+      "items": [
+        {
+          "label": "All Time Clients",
+          "number": 5000
+        },
+        {
+          "label": "Clients This Year",
+          "number": 250
+        },
+        {
+          "label": "New Projects",
+          "number": 150
+        },
+        {
+          "label": "% Client Satisfaction",
+          "number": 98
+        }
+      ],
+      "type": "stats"
+    },
+    {
+      "intro": "What our clients say about working with PMI Investment.",
+      "_id": "home-testimonials",
+      "heading": "Clients' Testimonials",
+      "items": [
+        {
+          "author": "John Smith",
+          "content": "\"Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.\"",
+          "role": "CEO, Press Mag"
+        },
+        {
+          "author": "Jane Doe",
+          "content": "\"One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin.\"",
+          "role": "Journalist"
+        }
+      ],
+      "type": "testimonial"
+    },
+    {
+      "intro": "Please fill out the form and press the submit button. We will get back to you within 1-2 business days.",
+      "_id": "home-contact",
+      "heading": "Request a Call Back",
+      "type": "contact"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

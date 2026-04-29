@@ -1,0 +1,172 @@
+{
+  "name": "hometest",
+  "kind": "page",
+  "tags": [
+    "test",
+    "home"
+  ],
+  "blocks": [
+    {
+      "_id": "home-hero",
+      "type": "hero",
+      "heading": "Peru Opening Markets",
+      "subheading": "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+      "buttons": [
+        {
+          "label": "Investors",
+          "href": "/investors/",
+          "style": "primary"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_id": "home-features",
+      "type": "cards",
+      "heading": "Why Choose PMI Investment",
+      "intro": "We combine regional market knowledge, financial structuring, and execution discipline to support growth and investment decisions.",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "clock-o",
+          "title": "On Time Service",
+          "description": "Transforming distribution and market access with clear timelines, accountable execution, and measurable progress."
+        },
+        {
+          "icon": "users",
+          "title": "A Team of Professionals",
+          "description": "Our multidisciplinary team brings expertise in finance, investment advisory, strategy, and commercial expansion."
+        },
+        {
+          "icon": "line-chart",
+          "title": "Analyze Your Business",
+          "description": "We identify bottlenecks, financial opportunities, and investment priorities so your business decisions are grounded in evidence."
+        }
+      ]
+    },
+    {
+      "_id": "home-services",
+      "type": "cards",
+      "heading": "Services We Provide",
+      "intro": "Comprehensive financial services covering capital access, strategic growth, and technology-enabled investment solutions.",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "money",
+          "title": "Raising Capital",
+          "description": "Access to capital for business expansion through venture capital, investor relationships, and structured financial operations.",
+          "link": "/services/capital-raising/"
+        },
+        {
+          "icon": "compass",
+          "title": "Strategy Development",
+          "description": "Insight-driven transformation for investment firms, operating companies, and organizations entering new markets.",
+          "link": "/services/strategy-development/"
+        },
+        {
+          "icon": "link",
+          "title": "Blockchain Solutions",
+          "description": "Secure, transparent, and scalable blockchain applications designed for traceability, operations, and digital asset workflows.",
+          "link": "/services/blockchain/"
+        }
+      ]
+    },
+    {
+      "_id": "home-cta",
+      "type": "cta",
+      "heading": "Need A Financial Advisory Partner?",
+      "description": "Explore our core advisory capabilities and see how PMI structures growth, operations, and market access for clients in Peru.",
+      "buttonLabel": "Explore Services",
+      "buttonHref": "/services/"
+    },
+    {
+      "_id": "home-portfolio",
+      "type": "cards",
+      "heading": "Our Cases",
+      "intro": "Selected engagements that illustrate our commercial, financial, and strategic work across the investment landscape.",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "rocket",
+          "title": "Startup Funding",
+          "description": "Capital strategy and investor readiness work for ventures preparing to scale and formalize their funding process.",
+          "link": "/portfolio/startup-funding/"
+        },
+        {
+          "icon": "shield",
+          "title": "Family Asset Management",
+          "description": "Asset allocation, oversight, and long-term stewardship solutions for family offices and private capital mandates.",
+          "link": "/portfolio/family-asset-management/"
+        },
+        {
+          "icon": "calculator",
+          "title": "Accounting Advisory",
+          "description": "Accounting and reporting advisory for businesses that need stronger controls, better visibility, and cleaner decision support.",
+          "link": "/portfolio/accounting-advisory/"
+        }
+      ]
+    },
+    {
+      "_id": "home-stats",
+      "type": "stats",
+      "heading": "Our Success Stories",
+      "intro": "Numbers that speak about our experience and commitment to execution.",
+      "items": [
+        {
+          "number": 5000,
+          "label": "All Time Clients"
+        },
+        {
+          "number": 250,
+          "label": "Clients This Year"
+        },
+        {
+          "number": 150,
+          "label": "New Projects"
+        },
+        {
+          "number": 98,
+          "label": "% Client Satisfaction"
+        }
+      ]
+    },
+    {
+      "_id": "home-testimonials",
+      "type": "testimonial",
+      "heading": "Clients' Testimonials",
+      "intro": "What our clients say about working with PMI Investment.",
+      "items": [
+        {
+          "content": "\"Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.\"",
+          "author": "John Smith",
+          "role": "CEO, Press Mag"
+        },
+        {
+          "content": "\"One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin.\"",
+          "author": "Jane Doe",
+          "role": "Journalist"
+        }
+      ]
+    },
+    {
+      "_id": "home-contact",
+      "type": "contact",
+      "heading": "Request a Call Back",
+      "intro": "Please fill out the form and press the submit button. We will get back to you within 1-2 business days."
+    }
+  ],
+  "createdFrom": "home",
+  "dependencies": {
+    "images": [],
+    "css": [],
+    "fonts": []
+  },
+  "id": "hometest",
+  "createdAt": "2026-04-27T20:10:03.997Z",
+  "updatedAt": "2026-04-27T20:10:03.997Z",
+  "thumbHash": "6e4a7d7fc8b23636"
+}

@@ -1,0 +1,244 @@
+/* ============================================================
+   PMI SUBPAGE HERO WITH BACKGROUND IMAGE
+   Replica el patrón del home: header transparente encima del hero.
+   El hero ocupa el viewport completo desde arriba, el header flota.
+
+   USO:
+   1. Añadir class="pmi-hero-has-image" al <body> (o al hero container)
+   2. El hero toma margin-top negativo igual al header total
+   3. padding-top igual compensa para que el contenido quede abajo del nav
+   ============================================================ */
+
+/* ── HERO CONTENEDOR CON IMAGEN ───────────────────────────── */
+.pmi-content-hero-image {
+  position: relative;
+  margin-top: calc(-1 * (var(--pmi-top-height, 48px) + var(--pmi-main-height, 65px)));
+  padding-top: calc(var(--pmi-top-height, 48px) + var(--pmi-main-height, 65px) + 40px);
+  padding-bottom: 80px;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: #fff;
+  background: #0d1738; /* fallback si no carga imagen */
+  z-index: 1;
+}
+
+/* ── IMAGEN DE FONDO ─────────────────────────────────────── */
+.pmi-content-hero-image-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+  /* Slow-zoom igual que el home */
+  animation: pmi-subhero-zoom 20s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@keyframes pmi-subhero-zoom {
+  0%   { transform: scale(1.00); }
+  100% { transform: scale(1.06); }
+}
+
+/* ── OVERLAY OSCURO ─────────────────────────────────────── */
+.pmi-content-hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(13, 23, 56, 0.72) 0%,
+    rgba(23, 40, 82, 0.55) 55%,
+    rgba(55, 64, 176, 0.45) 100%
+  );
+  z-index: 1;
+}
+
+/* ── CONTENIDO ENCIMA DEL OVERLAY ──────────────────────── */
+.pmi-content-hero-image > * {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* ── MIDDLE BAR TRANSPARENTE EN PÁGINAS CON IMAGEN ──────── */
+.pmi-hero-has-image .pmi-middle-bar,
+.pmi-hero-has-image ~ * .pmi-middle-bar {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* ── STAT BOXES: texto blanco sobre imagen ───────────────── */
+.pmi-hero-has-image .pmi-stat-number {
+  color: #ffffff !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.4) !important;
+}
+.pmi-hero-has-image .pmi-stat-label {
+  color: rgba(255,255,255,0.85) !important;
+}
+.pmi-hero-has-image .pmi-stat-box {
+  background: transparent !important;
+  border: transparent !important;
+}
+.pmi-hero-has-image .pmi-logo img {
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4)) !important;
+}
+
+/* ── MOBILE ──────────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .pmi-content-hero-image {
+    min-height: 360px;
+    padding-bottom: 56px;
+  }
+}
+
+/* ============================================================
+   PMI PAGE TITLE BANNER — v1.0
+   Visual style migrated from project-refactor (Financity theme).
+   Used on all subpages: /company/, /services/*, etc.
+   Zero Financity dependencies — pure PMI system CSS.
+   ============================================================ */
+
+/* ── BANNER WRAPPER ─────────────────────────────────────────── */
+.pmi-page-title-banner {
+  position: relative;
+  min-height: 340px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding-bottom: 60px;
+}
+
+/* ── BACKGROUND IMAGE ───────────────────────────────────────── */
+.pmi-page-title-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* Subtle slow-zoom like Financity panzoom */
+  animation: pmi-banner-zoom 18s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes pmi-banner-zoom {
+  0%   { transform: scale(1.00); }
+  100% { transform: scale(1.06); }
+}
+
+/* ── OVERLAY — mirrors project-refactor opacity 0.55 ─────────── */
+.pmi-page-title-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(17, 31, 63, 0.62) 0%,
+    rgba(31, 55, 112, 0.48) 60%,
+    rgba(11, 18, 43, 0.55) 100%
+  );
+  z-index: 1;
+}
+
+/* ── CONTENT ────────────────────────────────────────────────── */
+.pmi-page-title-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 120px;
+  text-align: center;
+}
+
+.pmi-page-title-content h1 {
+  font-family: 'Montserrat', 'Open Sans', sans-serif;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  margin: 0 0 0.6rem;
+  text-shadow: 0 4px 24px rgba(11, 18, 43, 0.45);
+}
+
+.pmi-page-title-caption {
+  display: block;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(224, 224, 224, 0.9);
+  margin-top: 0.5rem;
+}
+
+/* ── BREADCRUMB ─────────────────────────────────────────────── */
+.pmi-breadcrumb {
+  background: #f5f5f5;
+  padding: 10px 0;
+  font-size: 13px;
+  color: #666;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.pmi-breadcrumb-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.pmi-breadcrumb a {
+  color: #3740b0;
+  text-decoration: none;
+}
+
+.pmi-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.pmi-breadcrumb-sep {
+  margin: 0 6px;
+  color: #bbb;
+}
+
+.pmi-breadcrumb-current {
+  color: #444;
+}
+
+/* ── SIZE VARIANTS ──────────────────────────────────────────── */
+.pmi-page-title-banner--large {
+  min-height: 420px;
+}
+
+.pmi-page-title-banner--small {
+  min-height: 260px;
+}
+.pmi-page-title-banner--small .pmi-page-title-content {
+  padding-top: 100px;
+}
+
+/* ── SUPPRESS INTERNAL SERVICE HERO when page-title-banner is present ── */
+/* The services page had its own .pmi-services-hero section. Now that
+   pmi-page-title-banner handles the visual header, hide the old hero
+   to avoid double-title effect. */
+.pmi-page-title-banner ~ main .pmi-services-hero {
+  display: none;
+}
+@media (max-width: 767px) {
+  .pmi-page-title-banner,
+  .pmi-page-title-banner--large {
+    min-height: 240px;
+    padding-bottom: 40px;
+  }
+  .pmi-page-title-content {
+    padding-top: 90px;
+  }
+  .pmi-page-title-content h1 {
+    font-size: clamp(1.8rem, 8vw, 2.8rem);
+  }
+  .pmi-page-title-caption {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+}

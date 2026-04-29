@@ -1,0 +1,65 @@
+{
+  "theme": "sectors",
+  "title": "Sectors",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-layer-group",
+    "label": "Sectors"
+  },
+  "intro": "The sector section gives visitors a faster way to understand where PMI can add value. It shows how the platform applies its logic in verticals with real capital, operating and diligence complexity.",
+  "description": "Sector pages organize PMI’s investment platform around vertical contexts where readiness, capital logic and execution support matter most.",
+  "glanceTitle": "Current sector focus",
+  "glance": [
+    "Mining as the strongest bridge between project readiness and investor scrutiny.",
+    "Agriculture as a sector where liquidity timing and market access shape outcomes.",
+    "Manufacturing as a route where operating visibility improves expansion quality."
+  ],
+  "actions": [
+    {
+      "href": "/sectors/mining/",
+      "label": "Mining",
+      "secondary": false
+    },
+    {
+      "href": "/sectors/agro/",
+      "label": "Agriculture",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Sector Routes",
+      "cards": [
+        {
+          "title": "Mining",
+          "href": "/sectors/mining/",
+          "linkLabel": "Explore",
+          "text": "Project framing, operating credibility and capital readiness in a complex execution environment."
+        },
+        {
+          "title": "Agriculture",
+          "href": "/sectors/agro/",
+          "linkLabel": "Explore",
+          "text": "Working-capital pressure, commercial expansion and seasonal operating discipline."
+        },
+        {
+          "title": "Manufacturing",
+          "href": "/sectors/manufacturing/",
+          "linkLabel": "Explore",
+          "text": "Process visibility, scale planning and stronger investor-facing readiness."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Use Sectors for Decisions",
+    "actions": [
+      {
+        "href": "/resources/",
+        "label": "Resources",
+        "secondary": false
+      }
+    ],
+    "text": "This structure helps visitors identify the right operating context before they move into services, investor information or a direct conversation."
+  }
+}

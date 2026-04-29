@@ -1,0 +1,87 @@
+{
+  "theme": "investors",
+  "title": "Investor Support",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-life-ring",
+    "label": "Investor Support"
+  },
+  "intro": "Investor support is where many promising conversations fail. This page explains how PMI keeps communication, ownership and reporting visible once interest moves toward diligence and mandate work.",
+  "description": "Support structures for onboarding, coordination, reporting and execution continuity across investor relationships.",
+  "glanceTitle": "Support model",
+  "glance": [
+    "Onboarding that clarifies decision context and expectations early.",
+    "Reporting rhythm that improves transparency instead of creating black boxes.",
+    "Coordination support that reduces drop-off after early investor interest."
+  ],
+  "actions": [
+    {
+      "href": "/investors/information/",
+      "label": "Investor Info",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Support Workflow",
+      "steps": [
+        {
+          "title": "Orientation",
+          "step": "1",
+          "text": "Define scope, information needs, timing expectations and the questions that matter most."
+        },
+        {
+          "title": "Coordination",
+          "step": "2",
+          "text": "Keep management, investors and counterparties aligned around materials, meetings and ownership."
+        },
+        {
+          "title": "Reporting",
+          "step": "3",
+          "text": "Maintain a cadence that improves trust, transparency and issue visibility."
+        },
+        {
+          "title": "Follow-through",
+          "step": "4",
+          "text": "Support continuity so investor interest is not lost to drift, weak handoffs or unclear accountability."
+        }
+      ]
+    },
+    {
+      "title": "Why Support Matters",
+      "cards": [
+        {
+          "title": "Faster alignment",
+          "icon": "fa-clock",
+          "text": "Clearer ownership and cleaner communication reduce wasted cycles after first interest appears."
+        },
+        {
+          "title": "Better visibility",
+          "icon": "fa-eye",
+          "text": "Investors gain a stronger view of what is happening, what is pending and where execution risk is building."
+        },
+        {
+          "title": "Stronger continuity",
+          "icon": "fa-handshake-angle",
+          "text": "The support layer helps preserve confidence as conversations move from exploration into real mandate work."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Strengthen Investor Cadence",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This page explains how PMI supports capital relationships after the first conversation, where execution discipline and communication quality matter most."
+  }
+}

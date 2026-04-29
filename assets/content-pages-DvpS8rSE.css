@@ -1,0 +1,720 @@
+/* FULL RESTORE FROM BACKUP */
+.pmi-content-body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(55, 64, 176, 0.08),
+      transparent 24%
+    ),
+    linear-gradient(180deg, #f4f6fb, #edf2f8);
+}
+.pmi-content-theme-company.pmi-content-body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(35, 86, 154, 0.12),
+      transparent 22%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(52, 170, 195, 0.12),
+      transparent 22%
+    ),
+    linear-gradient(180deg, #f4f7fb, #eaf1f7);
+}
+.pmi-content-theme-memberships.pmi-content-body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(162, 99, 24, 0.14),
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(255, 196, 88, 0.16),
+      transparent 24%
+    ),
+    linear-gradient(180deg, #fbf8f2, #f6efe4);
+}
+.pmi-content-theme-investors.pmi-content-body {
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(0, 119, 98, 0.14),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      rgba(17, 82, 121, 0.12),
+      transparent 22%
+    ),
+    linear-gradient(180deg, #f3f8f7, #e8f0ee);
+}
+.pmi-content-theme-resources.pmi-content-body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(180, 61, 32, 0.12),
+      transparent 22%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(232, 127, 54, 0.12),
+      transparent 24%
+    ),
+    linear-gradient(180deg, #fcf7f2, #f8efe6);
+}
+.pmi-content-theme-contact.pmi-content-body {
+  background:
+    radial-gradient(circle at top left, rgba(23, 40, 82, 0.1), transparent 22%),
+    radial-gradient(
+      circle at bottom right,
+      rgba(111, 128, 255, 0.12),
+      transparent 26%
+    ),
+    linear-gradient(180deg, #f5f7fb, #ecf0f7);
+}
+.pmi-content-main {
+  padding-bottom: 96px;
+}
+.pmi-content-hero {
+  background: linear-gradient(135deg, #0d1738, #172852 50%, #3740b0);
+  color: #fff;
+  overflow: hidden;
+  margin-top: 0px;
+  padding-top: 222px;
+  z-index: 1;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  top: auto;
+}
+
+/* Transparencia global para middle bar en todas las páginas con hero */
+.pmi-hero-has-image .pmi-middle-bar {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.pmi-content-hero > * {
+  width: 100%;
+}
+
+.pmi-content-hero-inner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 420px;
+  padding-bottom: 56px;
+  position: relative;
+}
+.pmi-content-theme-company .pmi-content-hero {
+  background: linear-gradient(135deg, #0e2340, #1f4c74 52%, #3cb0c9);
+}
+.pmi-content-theme-memberships .pmi-content-hero {
+  background: linear-gradient(135deg, #3d2408, #8b5b1d 52%, #d9a847);
+}
+.pmi-content-theme-investors .pmi-content-hero {
+  background: linear-gradient(135deg, #0b2430, #11605f 48%, #2aa57d);
+}
+.pmi-content-theme-resources .pmi-content-hero {
+  background: linear-gradient(135deg, #3e1f13, #924a27 48%, #d87a32);
+}
+.pmi-content-theme-contact .pmi-content-hero {
+  background: linear-gradient(135deg, #132244, #314a8c 52%, #6d7fff);
+}
+.pmi-content-hero:before {
+  background:
+    radial-gradient(
+      circle at top right,
+      hsla(0, 0%, 100%, 0.16),
+      transparent 26%
+    ),
+    radial-gradient(
+      circle at bottom left,
+      hsla(0, 0%, 100%, 0.08),
+      transparent 30%
+    );
+  content: "";
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+}
+.pmi-content-hero-grid {
+  align-items: start;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  position: relative;
+  z-index: 1;
+}
+.pmi-content-eyebrow {
+  align-items: center;
+  background: #ffffff1f;
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.84rem;
+  gap: 10px;
+  letter-spacing: 0.08em;
+  padding: 8px 14px;
+  text-transform: uppercase;
+}
+.pmi-content-title {
+  color: #fff;
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 0.98;
+  margin: 18px 0 16px;
+}
+.pmi-content-lead {
+  color: #ffffffdb;
+  font-size: 1.08rem;
+  line-height: 1.78;
+  max-width: 720px;
+}
+.pmi-content-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+.pmi-content-button {
+  align-items: center;
+  background: #fff;
+  border-radius: 999px;
+  box-shadow: 0 20px 48px #070c202e;
+  color: #172852;
+  display: inline-flex;
+  font-weight: 700;
+  gap: 10px;
+  padding: 14px 24px;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+.pmi-content-button:hover {
+  box-shadow: 0 24px 54px #070c2038;
+  color: #172852;
+  transform: translateY(-2px);
+}
+.pmi-content-button-secondary {
+  background: #ffffff14;
+  border: 1px solid hsla(0, 0%, 100%, 0.24);
+  color: #fff;
+}
+.pmi-content-button-secondary:hover {
+  background: #ffffff24;
+  color: #fff;
+}
+.pmi-content-card,
+.pmi-content-hero-card,
+.pmi-content-link,
+.pmi-content-panel,
+.pmi-content-proof,
+.pmi-content-step {
+  background: #ffffffe0;
+  border: 1px solid rgba(23, 40, 82, 0.08);
+  border-radius: 26px;
+  box-shadow: 0 20px 50px #0e183514;
+}
+.pmi-content-hero-card {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  background: #ffffff14;
+  border-color: #ffffff24;
+  padding: 24px;
+}
+.pmi-content-spotlight {
+  background: linear-gradient(180deg, #ffffff1f, #ffffff0a);
+  border: 1px solid hsla(0, 0%, 100%, 0.14);
+  border-radius: 22px;
+  margin-top: 24px;
+  padding: 18px;
+}
+.pmi-content-spotlight-badge {
+  align-items: center;
+  background: #ffffff24;
+  border-radius: 999px;
+  color: #ffffffe0;
+  display: inline-flex;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 10px;
+  text-transform: uppercase;
+}
+.pmi-content-spotlight h3 {
+  color: #fff;
+  font-size: 1.15rem;
+  margin: 14px 0 8px;
+}
+.pmi-content-spotlight p {
+  color: #ffffffd1;
+  line-height: 1.7;
+  margin: 0;
+}
+.pmi-content-spotlight-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 16px;
+}
+.pmi-content-spotlight-tile {
+  align-items: center;
+  background: #0c143138;
+  border: 1px solid hsla(0, 0%, 100%, 0.1);
+  border-radius: 18px;
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+}
+.pmi-content-spotlight-icon {
+  align-items: center;
+  background: #ffffff24;
+  border-radius: 14px;
+  color: #fff;
+  display: inline-flex;
+  font-size: 1rem;
+  height: 42px;
+  justify-content: center;
+  width: 42px;
+}
+.pmi-content-spotlight-tile span,
+.pmi-content-spotlight-tile strong {
+  display: block;
+}
+.pmi-content-spotlight-tile strong {
+  color: #fff;
+  font-size: 1rem;
+}
+.pmi-content-spotlight-tile span {
+  color: #ffffffb8;
+  font-size: 0.84rem;
+  margin-top: 2px;
+}
+.pmi-content-hero-card h2,
+.pmi-content-panel h2,
+.pmi-content-section-title {
+  color: #172852;
+  font-size: 1.7rem;
+  margin: 0 0 14px;
+}
+.pmi-content-hero-card h2 {
+  color: #fff;
+}
+.pmi-content-bullets,
+.pmi-content-glance-list,
+.pmi-content-links,
+.pmi-content-panel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pmi-content-bullets li,
+.pmi-content-glance-list li,
+.pmi-content-panel-list li {
+  line-height: 1.8;
+  padding-left: 18px;
+  position: relative;
+}
+.pmi-content-glance-list li,
+.pmi-content-panel-list li {
+  color: #ffffffdb;
+}
+.pmi-content-bullets li + li,
+.pmi-content-glance-list li + li,
+.pmi-content-panel-list li + li {
+  margin-top: 12px;
+}
+.pmi-content-bullets li:before,
+.pmi-content-glance-list li:before,
+.pmi-content-panel-list li:before {
+  background: #93ecf9;
+  border-radius: 999px;
+  content: "";
+  height: 8px;
+  left: 0;
+  position: absolute;
+  top: 11px;
+  width: 8px;
+}
+.pmi-content-section {
+  padding: 68px 0 0;
+}
+.pmi-content-panel {
+  padding: 30px;
+}
+.pmi-content-panel p {
+  color: #4a5775;
+  line-height: 1.85;
+  margin: 0;
+}
+.pmi-content-card-grid,
+.pmi-content-link-grid,
+.pmi-content-proof,
+.pmi-content-step-grid {
+  display: grid;
+  gap: 22px;
+}
+.pmi-content-card-grid,
+.pmi-content-link-grid,
+.pmi-content-proof-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pmi-content-step-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pmi-content-card,
+.pmi-content-link,
+.pmi-content-proof,
+.pmi-content-step {
+  padding: 24px;
+}
+.pmi-content-icon,
+.pmi-content-step-number {
+  align-items: center;
+  background: linear-gradient(135deg, #e8ecff, #cfd7ff);
+  border-radius: 18px;
+  color: #3740b0;
+  display: inline-flex;
+  font-size: 1.4rem;
+  height: 56px;
+  justify-content: center;
+  width: 56px;
+}
+.pmi-content-theme-company .pmi-content-icon,
+.pmi-content-theme-company .pmi-content-step-number {
+  background: linear-gradient(135deg, #e2f0f7, #bee9f1);
+  color: #1f5a86;
+}
+.pmi-content-theme-memberships .pmi-content-icon,
+.pmi-content-theme-memberships .pmi-content-step-number {
+  background: linear-gradient(135deg, #fff3dc, #f1d39a);
+  color: #8f5a0f;
+}
+.pmi-content-theme-investors .pmi-content-icon,
+.pmi-content-theme-investors .pmi-content-step-number {
+  background: linear-gradient(135deg, #daf4ee, #b4e5d7);
+  color: #11605f;
+}
+.pmi-content-theme-resources .pmi-content-icon,
+.pmi-content-theme-resources .pmi-content-step-number {
+  background: linear-gradient(135deg, #fbe7dc, #f1c8a9);
+  color: #a05124;
+}
+.pmi-content-theme-contact .pmi-content-icon,
+.pmi-content-theme-contact .pmi-content-step-number {
+  background: linear-gradient(135deg, #e7ebff, #c5d0ff);
+  color: #3b4ea5;
+}
+.pmi-content-step-number {
+  font-weight: 700;
+}
+.pmi-content-card h3,
+.pmi-content-link h3,
+.pmi-content-proof h3,
+.pmi-content-step h3 {
+  color: #172852;
+  font-size: 1.18rem;
+  margin: 18px 0 10px;
+}
+.pmi-content-card p,
+.pmi-content-link p,
+.pmi-content-proof p,
+.pmi-content-step p {
+  color: #596683;
+  line-height: 1.75;
+  margin: 0;
+}
+.pmi-content-link-label {
+  align-items: center;
+  color: #3740b0;
+  display: inline-flex;
+  font-weight: 700;
+  gap: 10px;
+  margin-top: 16px;
+  text-decoration: none;
+}
+.pmi-content-theme-company .pmi-content-link-label,
+.pmi-content-theme-company .pmi-content-proof span {
+  color: #1f5a86;
+}
+.pmi-content-theme-memberships .pmi-content-link-label,
+.pmi-content-theme-memberships .pmi-content-proof span {
+  color: #8f5a0f;
+}
+.pmi-content-theme-investors .pmi-content-link-label,
+.pmi-content-theme-investors .pmi-content-proof span {
+  color: #11605f;
+}
+.pmi-content-theme-resources .pmi-content-link-label,
+.pmi-content-theme-resources .pmi-content-proof span {
+  color: #a05124;
+}
+.pmi-content-theme-contact .pmi-content-link-label,
+.pmi-content-theme-contact .pmi-content-proof span {
+  color: #3b4ea5;
+}
+.pmi-content-link-label:hover {
+  color: #172852;
+}
+.pmi-content-proof strong {
+  color: #172852;
+  display: block;
+  font-size: 1.9rem;
+}
+.pmi-content-proof span {
+  color: #3740b0;
+  display: block;
+  font-weight: 700;
+  margin: 10px 0 8px;
+}
+.pmi-content-cta {
+  background: linear-gradient(135deg, #172852, #3740b0);
+  border-radius: 30px;
+  box-shadow: 0 26px 54px #0e183529;
+  color: #fff;
+  margin-top: 24px;
+  padding: 34px;
+}
+.pmi-content-theme-company .pmi-content-cta {
+  background: linear-gradient(135deg, #153352, #1f5a86 50%, #3cb0c9);
+}
+.pmi-content-theme-memberships .pmi-content-cta {
+  background: linear-gradient(135deg, #5b3309, #8f5a0f 50%, #d9a847);
+}
+.pmi-content-theme-investors .pmi-content-cta {
+  background: linear-gradient(135deg, #0f2e39, #11605f 50%, #2aa57d);
+}
+.pmi-content-theme-resources .pmi-content-cta {
+  background: linear-gradient(135deg, #552817, #a05124 50%, #d87a32);
+}
+.pmi-content-theme-contact .pmi-content-cta {
+  background: linear-gradient(135deg, #182b56, #3b4ea5 50%, #6d7fff);
+}
+.pmi-content-cta h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin: 0 0 12px;
+}
+.pmi-content-cta p {
+  color: #ffffffdb;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 760px;
+}
+.pmi-content-cta .pmi-content-actions {
+  margin-top: 20px;
+}
+.pmi-content-conversion {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+}
+.pmi-content-conversion-panel,
+.pmi-content-form-wrap {
+  background: #ffffffeb;
+  border: 1px solid rgba(23, 40, 82, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 20px 50px #0e183514;
+  padding: 28px;
+}
+.pmi-content-conversion-panel h2,
+.pmi-content-form-wrap h2 {
+  color: #172852;
+  font-size: 1.7rem;
+  margin: 0 0 12px;
+}
+.pmi-content-conversion-panel p,
+.pmi-content-form-wrap p {
+  color: #52607d;
+  line-height: 1.8;
+  margin: 0;
+}
+.pmi-content-signal-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 22px;
+}
+.pmi-content-signal {
+  align-items: flex-start;
+  background: linear-gradient(180deg, #f7f9ff, #eef3ff);
+  border: 1px solid rgba(55, 64, 176, 0.1);
+  border-radius: 20px;
+  display: flex;
+  gap: 16px;
+  padding: 18px;
+}
+.pmi-content-theme-company .pmi-content-signal {
+  background: linear-gradient(180deg, #f3f9fc, #e7f2f6);
+  border-color: #1f5a861f;
+}
+.pmi-content-theme-memberships .pmi-content-signal {
+  background: linear-gradient(180deg, #fff9ef, #f9efd9);
+  border-color: #8f5a0f1f;
+}
+.pmi-content-theme-investors .pmi-content-signal {
+  background: linear-gradient(180deg, #f2fbf8, #e4f4ef);
+  border-color: #11605f1f;
+}
+.pmi-content-theme-resources .pmi-content-signal {
+  background: linear-gradient(180deg, #fff7f1, #f9ebde);
+  border-color: #a051241f;
+}
+.pmi-content-theme-contact .pmi-content-signal {
+  background: linear-gradient(180deg, #f6f8ff, #eaefff);
+  border-color: #3b4ea51f;
+}
+.pmi-content-signal .pmi-content-icon {
+  border-radius: 16px;
+  flex: 0 0 auto;
+  font-size: 1.15rem;
+  height: 48px;
+  width: 48px;
+}
+.pmi-content-signal h3 {
+  color: #172852;
+  font-size: 1.05rem;
+  margin: 2px 0 6px;
+}
+.pmi-content-signal p {
+  font-size: 0.96rem;
+  margin: 0;
+}
+.pmi-content-form-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 22px;
+}
+.pmi-content-form-grid .pmi-form-group-full {
+  grid-column: 1/-1;
+}
+.pmi-content-form-wrap .pmi-form-group {
+  margin-bottom: 0;
+}
+.pmi-content-form-wrap label {
+  color: #172852;
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.pmi-content-form-wrap input,
+.pmi-content-form-wrap select,
+.pmi-content-form-wrap textarea {
+  background: #f7f9fd;
+  border: 1px solid rgba(23, 40, 82, 0.12);
+  border-radius: 14px;
+  color: #172852;
+  padding: 12px 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+  width: 100%;
+}
+.pmi-content-form-wrap input:focus,
+.pmi-content-form-wrap select:focus,
+.pmi-content-form-wrap textarea:focus {
+  background: #fff;
+  border-color: #3740b073;
+  box-shadow: 0 0 0 4px #3740b014;
+  outline: none;
+}
+.pmi-content-form-note {
+  color: #66728f;
+  font-size: 0.92rem;
+  margin-top: 14px;
+}
+@media (max-width: 1100px) {
+  .pmi-content-card-grid,
+  .pmi-content-conversion,
+  .pmi-content-hero-grid,
+  .pmi-content-link-grid,
+  .pmi-content-proof-grid,
+  .pmi-content-step-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pmi-content-spotlight-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 767px) {
+  .pmi-content-hero {
+    padding: 76px 0 46px;
+  }
+  .pmi-content-card-grid,
+  .pmi-content-conversion,
+  .pmi-content-form-grid,
+  .pmi-content-hero-grid,
+  .pmi-content-link-grid,
+  .pmi-content-proof-grid,
+  .pmi-content-step-grid {
+    grid-template-columns: 1fr;
+  }
+  .pmi-content-card,
+  .pmi-content-cta,
+  .pmi-content-hero-card,
+  .pmi-content-link,
+  .pmi-content-panel,
+  .pmi-content-proof,
+  .pmi-content-step {
+    padding: 22px;
+  }
+  .pmi-content-title {
+    font-size: clamp(2.2rem, 12vw, 3.4rem);
+  }
+  .pmi-content-section {
+    padding-top: 48px;
+  }
+}
+
+/* ============================================================
+   PER-PAGE BACKGROUND IMAGES — applied to div#pmi-header-root
+   Each page gets a unique background via a CSS class.
+   ============================================================ */
+div#pmi-header-root.pmi-bg-company {
+  background-image: url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-services {
+  background-image: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-sectors {
+  background-image: url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-sectors-agro {
+  background-image: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-sectors-mining {
+  background-image: url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-investors {
+  background-image: url("https://images.unsplash.com/photo-1559136555-9303baea8ebd?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-memberships {
+  background-image: url("https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-events {
+  background-image: url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-resources {
+  background-image: url("https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-contact {
+  background-image: url("https://images.unsplash.com/photo-1423666639041-f56000c27a9a?auto=format&fit=crop&q=80&w=2070");
+}
+div#pmi-header-root.pmi-bg-portfolio {
+  background-image: url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=2070");
+}

@@ -1,0 +1,97 @@
+{
+  "theme": "port",
+  "title": "Portafolio de Casos | PMI Investment S.A.C",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "Casos seleccionados de PMI Investment: startup funding, family asset management y accounting advisory.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "bgImage": "../../assets/startup-funding-CfrSlg27.jpg",
+      "ctaHref": "/",
+      "ctaLabel": "Back to Home",
+      "heading": "Selected client work shaped around capital, governance and financial control.",
+      "overlay": 0.45,
+      "subheading": "These cases summarize the kind of engagements PMI structures for growing businesses and investor-facing operations: fundraising readiness, family capital stewardship and accounting visibility for decision-making.",
+      "type": "hero"
+    },
+    {
+      "body": "Capital readiness and investor narrative work for ventures moving from opportunistic fundraising to a structured process.\n\nGovernance, reporting cadence and portfolio oversight for private capital with long-term preservation goals.\n\nManagement reporting and accounting control work for businesses that need cleaner visibility before scaling.",
+      "ctaHref": "/pages/portfolio/startup-funding/",
+      "ctaLabel": "Open Case",
+      "heading": "Startup Funding",
+      "image": "../../assets/startup-funding-CfrSlg27.jpg",
+      "imageAlt": "Startup funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Startup Funding",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Family Asset Management",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Accounting Advisory",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    }
+  ]
+}

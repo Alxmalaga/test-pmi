@@ -1,0 +1,172 @@
+{
+  "theme": "investors",
+  "title": "Investors",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-handshake",
+    "label": "Investors"
+  },
+  "intro": "The investor section is a controlled public layer for serious capital conversations. It explains how PMI filters opportunities, improves issuer readiness and supports communication without exposing confidential detail too early.",
+  "description": "Investor-facing content organized around screening quality, support continuity and sector-specific opportunity pathways.",
+  "glanceTitle": "What investors need here",
+  "glance": [
+    "A clearer explanation of how PMI qualifies and structures opportunity flow.",
+    "Visible support processes, reporting rhythm and execution discipline after first contact.",
+    "Sector pathways that organize opportunity by investment logic instead of presentation order."
+  ],
+  "spotlight": {
+    "title": "Public Qualification Layer",
+    "badge": "Investor View",
+    "text": "This section shows how PMI reduces noise, improves first-pass qualification and reserves confidential material for later-stage interest.",
+    "tiles": [
+      {
+        "icon": "fa-binoculars",
+        "label": "Opportunity filtering",
+        "value": "Screening"
+      },
+      {
+        "icon": "fa-file-shield",
+        "label": "Issuer preparation",
+        "value": "Readiness"
+      },
+      {
+        "icon": "fa-industry",
+        "label": "Mining, agro, manufacturing",
+        "value": "Sectors"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "href": "/investors/information/",
+      "label": "Information for Investors",
+      "secondary": false
+    },
+    {
+      "href": "/investors/support/",
+      "label": "Investor Support",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Investor Routes",
+      "cards": [
+        {
+          "title": "Information for Investors",
+          "href": "/investors/information/",
+          "linkLabel": "Explore",
+          "text": "Readiness expectations, screening logic and PMI’s role in opportunity preparation."
+        },
+        {
+          "title": "Investor Support",
+          "href": "/investors/support/",
+          "linkLabel": "Explore",
+          "text": "How onboarding, reporting cadence and follow-through work after engagement begins."
+        },
+        {
+          "title": "Mining Opportunities",
+          "href": "/investors/mining-opportunities/",
+          "linkLabel": "Explore",
+          "text": "Mining opportunities where structure and execution credibility matter."
+        },
+        {
+          "title": "Agro Opportunities",
+          "href": "/investors/agro/",
+          "linkLabel": "Explore",
+          "text": "Agriculture opportunities shaped by growth and capital-access logic."
+        },
+        {
+          "title": "Manufacturing Opportunities",
+          "href": "/investors/manufacturing/",
+          "linkLabel": "Explore",
+          "text": "Industrial opportunities tied to scale, reporting and expansion logic."
+        }
+      ]
+    },
+    {
+      "title": "Case Outcomes Framework",
+      "intro": "Reusable outcome cards focused on qualification speed, trust signals and execution continuity for investor-facing routes.",
+      "outcomes": [
+        {
+          "title": "Faster first-pass qualification",
+          "icon": "fa-line-chart",
+          "text": "Stronger screening criteria and readiness filters reduce low-probability conversations early.",
+          "value": "28%"
+        },
+        {
+          "title": "Improved diligence confidence",
+          "icon": "fa-shield",
+          "text": "Cleaner structure and reporting quality increase confidence before deeper diligence cycles.",
+          "value": "40%"
+        },
+        {
+          "title": "Higher continuity in process",
+          "icon": "fa-exchange",
+          "text": "Coordination support keeps issuers, investors and advisors aligned through mandate milestones.",
+          "value": "3x"
+        },
+        {
+          "title": "Persistent market visibility",
+          "icon": "fa-clock-o",
+          "text": "The public layer sustains investor orientation and opportunity context between active meetings.",
+          "value": "24/7"
+        }
+      ]
+    }
+  ],
+  "conversion": {
+    "title": "Open Investor Dialogue",
+    "form": {
+      "title": "Request an investor briefing",
+      "buttonLabel": "Request Briefing",
+      "text": "Use this form to signal your focus, preferred sector and the kind of opportunity discussion you want to open.",
+      "type": "Investor inquiry"
+    },
+    "signals": [
+      {
+        "title": "Opportunity overview",
+        "icon": "fa-binoculars",
+        "text": "Useful for investors who need a fast first-pass understanding before deciding whether to go deeper."
+      },
+      {
+        "title": "Credibility layer",
+        "icon": "fa-file-shield",
+        "text": "Makes clear that public orientation and confidential diligence material are intentionally separated."
+      },
+      {
+        "title": "Support continuity",
+        "icon": "fa-arrows-spin",
+        "text": "Shows how PMI supports information flow and execution continuity once engagement starts."
+      }
+    ],
+    "text": "For investors and strategic partners, the value is not mere access. It is a cleaner read on readiness, process quality and where PMI can improve confidence before deeper review."
+  },
+  "cta": {
+    "title": "Investor Pathway Clarity",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This section supports orientation and qualification without turning the public site into a pseudo data room."
+  },
+  "finalCta": {
+    "title": "Ready To Open A Structured Investor Dialogue?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Request Briefing",
+        "secondary": false
+      },
+      {
+        "href": "/investors/support/",
+        "label": "Investor Support",
+        "secondary": true
+      }
+    ],
+    "text": "PMI can guide the next step from public qualification to focused investor briefings with better readiness signals and stronger process continuity."
+  }
+}

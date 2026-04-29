@@ -1,0 +1,112 @@
+{
+  "theme": "resources",
+  "title": "Prototype PRD",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-file-lines",
+    "label": "Product Requirements"
+  },
+  "intro": "This page turns the repository PRD into a browsable prototype artifact. It summarizes what the static PMI prototype is supposed to include, how the route model works and what the build pipeline is expected to guarantee.",
+  "description": "Project requirements for the PMI static prototype.",
+  "glanceTitle": "PRD focus",
+  "glance": [
+    "Static-site replacement for fragile exported WordPress pages.",
+    "Clean route structure with shared navigation and reusable components.",
+    "Build and deployment flow centered on validated dist output."
+  ],
+  "actions": [
+    {
+      "href": "/resources/",
+      "label": "Resources",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Prototype Scope",
+      "cards": [
+        {
+          "title": "Core page families",
+          "icon": "fa-house",
+          "text": "The prototype must maintain home, services, portfolio, consultoria, company, memberships, investors, sectors, events, resources and contact sections."
+        },
+        {
+          "title": "Clean route model",
+          "icon": "fa-route",
+          "text": "Visitors should be able to use stable public paths such as /, /services/, /portfolio/, /resources/ and other direct section URLs."
+        },
+        {
+          "title": "Shared structure",
+          "icon": "fa-layer-group",
+          "text": "Header, footer, styles and modular JavaScript should support page reuse rather than page-by-page duplication."
+        }
+      ]
+    },
+    {
+      "title": "Operational Flow",
+      "steps": [
+        {
+          "title": "Build all HTML entries",
+          "step": "1",
+          "text": "Vite should collect index.html files across src and emit them into dist as a multi-page static build."
+        },
+        {
+          "title": "Preserve link integrity",
+          "step": "2",
+          "text": "The deployment preparation flow should validate required pages, internal links and emitted assets before release."
+        },
+        {
+          "title": "Preview production output",
+          "step": "3",
+          "text": "The team should be able to serve dist locally and review the generated site before publishing."
+        },
+        {
+          "title": "Extend safely",
+          "step": "4",
+          "text": "New pages should fit the same route, component and validation model instead of bypassing it."
+        }
+      ]
+    },
+    {
+      "title": "Current Priorities",
+      "proofs": [
+        {
+          "label": "Functional requirements",
+          "text": "The repository PRD currently defines twenty-five functional requirements for the prototype.",
+          "value": "25"
+        },
+        {
+          "label": "Major section groups",
+          "text": "The prototype already spans multiple top-level content families beyond the original migrated home and services pages.",
+          "value": "7+"
+        },
+        {
+          "label": "Deploy discipline",
+          "text": "Clean build, validation and dist preview are treated as part of the product workflow, not an afterthought.",
+          "value": "1 flow"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Use PRD as Guardrail",
+    "actions": [
+      {
+        "href": "/resources/",
+        "label": "Resources",
+        "secondary": false
+      },
+      {
+        "href": "/",
+        "label": "Home",
+        "secondary": true
+      }
+    ],
+    "text": "When new pages or routes are added, this PRD should stay aligned with the actual prototype so the site structure does not drift away from documented intent."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "theme": "services",
+  "title": "Opening Markets",
+  "heroBg": "/images/web/gold-biz/Memoria_Poderosa_2013-33.jpg",
+  "eyebrow": {
+    "icon": "fa-globe",
+    "label": "Opening Markets"
+  },
+  "intro": "This page converts the deck’s market-expansion language into a focused offer: help companies enter new commercial conversations with a stronger structure, better positioning and clearer execution paths.",
+  "description": "Support for companies that need structured entry into new markets, partnerships and investor-facing growth positioning.",
+  "glanceTitle": "Best fit for",
+  "glance": [
+    "Companies entering new channels, geographies or investor ecosystems.",
+    "Businesses that need commercial positioning before capital outreach.",
+    "Teams that need better partner logic, not just more introductions."
+  ],
+  "actions": [
+    {
+      "href": "/services/",
+      "label": "Services",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Service Scope",
+      "cards": [
+        {
+          "title": "Market assessment",
+          "icon": "fa-map-location-dot",
+          "text": "Evaluate entry conditions, stakeholder expectations and where the commercial opportunity is strongest."
+        },
+        {
+          "title": "Offer positioning",
+          "icon": "fa-bullhorn",
+          "text": "Refine the business story, value logic and partner-facing narrative before expansion begins."
+        },
+        {
+          "title": "Partnership strategy",
+          "icon": "fa-handshake-angle",
+          "text": "Identify the types of counterparties, allies or channels that make expansion more credible and less wasteful."
+        }
+      ]
+    },
+    {
+      "title": "Execution Path",
+      "steps": [
+        {
+          "title": "Assess",
+          "step": "1",
+          "text": "Review market logic, product fit and the readiness gaps that could weaken expansion."
+        },
+        {
+          "title": "Position",
+          "step": "2",
+          "text": "Clarify narrative, operating assumptions and partner value before outreach begins."
+        },
+        {
+          "title": "Engage",
+          "step": "3",
+          "text": "Prioritize conversations and manage outreach with a disciplined commercial sequence."
+        },
+        {
+          "title": "Convert",
+          "step": "4",
+          "text": "Support decisions, materials and follow-through so initial traction becomes a scalable path."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Open the Right Market",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "PMI can help shape the commercial path before capital and execution start pulling in different directions."
+  }
+}

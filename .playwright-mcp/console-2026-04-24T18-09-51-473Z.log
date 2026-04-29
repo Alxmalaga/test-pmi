@@ -1,0 +1,62 @@
+[     114ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/events/index.html:30
+[     174ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[     174ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[     174ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[     282ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[    8132ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:301
+[    8159ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2215
+[    8163ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2216
+[    8164ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2217
+[    8164ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2218
+[    8165ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2082
+[    8166ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2090
+[    8167ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2109
+[    8173ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2129
+[    8174ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2220
+[    8176ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2135
+[    8177ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2148
+[    8178ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2164
+[    8178ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2170
+[    8178ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2176
+[    8179ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2178
+[    8179ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2184
+[    8180ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2222
+[    8180ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2187
+[    8181ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2193
+[    8181ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2212
+[    8182ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2224
+[    8183ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2225
+[    8184ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2226
+[    8185ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[    8186ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[    8186ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[    8247ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2215
+[    8249ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2216
+[    8250ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2217
+[    8250ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2218
+[    8250ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2082
+[    8255ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2090
+[    8256ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2109
+[    8256ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2129
+[    8257ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2220
+[    8257ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2135
+[    8259ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2148
+[    8260ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2164
+[    8260ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2170
+[    8261ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2176
+[    8262ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2178
+[    8263ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2184
+[    8263ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2222
+[    8264ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2187
+[    8264ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2193
+[    8265ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2212
+[    8265ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2224
+[    8266ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2225
+[    8266ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2226
+[    8294ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2115
+[    8295ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2115
+[    8295ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   13185ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   13186ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   13269ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   13270ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152

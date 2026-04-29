@@ -1,0 +1,75 @@
+<h2>Templates Library — pick a layout</h2>
+<p class="subtitle">Where the user lands after clicking "New Page" or "Insert Section". Both designs show thumbnails, search, and tags — they differ in browsing flow.</p>
+
+<div class="cards">
+  <div class="card" data-choice="grid" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="margin:0;width:100%;">
+        <div class="mockup-header">A — Pinterest-style grid</div>
+        <div class="mockup-body" style="padding:12px;">
+          <div style="display:flex;gap:8px;margin-bottom:10px;">
+            <input class="mock-input" placeholder="🔍 Search templates, sections, content..." style="flex:1;">
+            <button class="mock-button">+ New</button>
+          </div>
+          <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;">
+            <span class="label" style="background:#e0f0ff;padding:2px 8px;border-radius:10px;">All</span>
+            <span class="label" style="padding:2px 8px;">Hero</span>
+            <span class="label" style="padding:2px 8px;">Cards</span>
+            <span class="label" style="padding:2px 8px;">CTA</span>
+            <span class="label" style="padding:2px 8px;">Portfolio</span>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+            <div class="placeholder" style="height:80px;">Hero — Home</div>
+            <div class="placeholder" style="height:120px;">Cards 3-col</div>
+            <div class="placeholder" style="height:60px;">CTA banner</div>
+            <div class="placeholder" style="height:100px;">Portfolio grid</div>
+            <div class="placeholder" style="height:70px;">Stats row</div>
+            <div class="placeholder" style="height:90px;">Text+Image</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Grid gallery</h3>
+      <p>All templates as thumbnails on one screen. Tag chips filter inline. Best for fast visual scanning of many templates.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="split" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup" style="margin:0;width:100%;">
+        <div class="mockup-header">B — Split: categories + preview pane</div>
+        <div class="mockup-body" style="padding:0;display:flex;height:280px;">
+          <div style="width:35%;border-right:1px solid #e0e0e0;padding:10px;background:#fafafa;">
+            <input class="mock-input" placeholder="🔍 Search..." style="width:100%;margin-bottom:8px;">
+            <div style="font-size:12px;line-height:1.8;">
+              <div style="font-weight:600;">📄 Pages (12)</div>
+              <div style="padding-left:12px;">Home archetype</div>
+              <div style="padding-left:12px;">Service detail</div>
+              <div style="padding-left:12px;">Sector landing</div>
+              <div style="font-weight:600;margin-top:6px;">🧱 Sections (34)</div>
+              <div style="padding-left:12px;">Hero — carousel</div>
+              <div style="padding-left:12px;background:#e0f0ff;">Hero — static ★</div>
+              <div style="padding-left:12px;">Cards 3-col</div>
+              <div style="padding-left:12px;">CTA dark</div>
+            </div>
+          </div>
+          <div style="flex:1;padding:12px;">
+            <div class="placeholder" style="height:140px;">Live iframe preview</div>
+            <div style="display:flex;gap:6px;margin-top:8px;">
+              <span class="label" style="background:#e0f0ff;padding:2px 8px;border-radius:10px;">hero</span>
+              <span class="label" style="padding:2px 8px;">used 8x</span>
+            </div>
+            <button class="mock-button" style="margin-top:8px;width:100%;">Insert into page</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Split with preview pane</h3>
+      <p>Tree of pages/sections on left, full live preview on right. Better for fewer-but-larger templates and detailed inspection before insert.</p>
+    </div>
+  </div>
+</div>
+
+<p class="subtitle" style="margin-top:20px;">Click A or B to choose, or describe a different layout in the terminal.</p>

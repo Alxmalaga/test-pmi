@@ -1,0 +1,97 @@
+{
+  "theme": "gold",
+  "title": "PMI Investment S.A.C",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "PMI Investment S.A.C ofrece consultoría financiera, gestión de inversiones y servicios empresariales en Perú. Especialistas en mercados de capital, desarrollo estratégico y blockchain.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "bgImage": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Gold Processing Plant",
+      "overlay": 0.45,
+      "subheading": "",
+      "type": "hero"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Phase",
+        "TPD",
+        "Revenue",
+        "EBITDA",
+        "Net Profit",
+        "Margin"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Multiple",
+        "Enterprise Value",
+        "Equity Value",
+        "Return on $3.85M",
+        "4×",
+        "$117.6M",
+        "$117.6M",
+        "30.5×"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "4×",
+          "$117.6M",
+          "$117.6M",
+          "30.5×"
+        ],
+        [
+          "5× ★ base",
+          "$147.0M",
+          "$147.0M",
+          "38.2×"
+        ],
+        [
+          "6×",
+          "$176.4M",
+          "$176.4M",
+          "45.8×"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Phase",
+        "Oz/month (avg.)",
+        "Total Ounces",
+        "Total Revenue",
+        "Price (US$/oz)"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

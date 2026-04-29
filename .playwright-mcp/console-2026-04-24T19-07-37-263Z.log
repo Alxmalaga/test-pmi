@@ -1,0 +1,5 @@
+[     179ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/gold/index.html:30
+[     187ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[     187ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[     187ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:1050
+[     339ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85

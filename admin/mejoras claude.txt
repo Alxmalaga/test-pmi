@@ -1,0 +1,8 @@
+🥈 Prioridad media — funciones de alto valor
+AI Content Generator — botón "Generate with AI" en cualquier campo de texto. Abre un panel con prompt contextual y genera título, descripción, intro, etc. usando la API de Claude. Ideal para tus páginas de inversión.
+Duplicate Page — botón para clonar una página existente como base para una nueva. Muy útil para páginas similares (ej. distintas oportunidades de inversión).
+SEO Panel — campos de <meta> (og:image, og:title, og:description) con preview de cómo se ve el link en redes sociales.
+Revision History — lista de backups con diff entre versiones y botón de restaurar. Ya tienes el sistema de backups, solo falta la UI.
+Multi-language — campos duplicados por idioma (ES/EN/DE) para tus páginas de inversión con audiencia internacional.
+🥉 Prioridad baja — nice to have
+Media crop/editor — edición básica de imágenes (recorte, brightness) antes de subir. Keyboard shortcuts — Ctrl+S para guardar, Ctrl+P para preview. Page templates con thumbnails visuales al crear. Search global en todo el contenido, no solo por slug.

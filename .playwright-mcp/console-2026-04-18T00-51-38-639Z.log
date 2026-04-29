@@ -1,0 +1,350 @@
+[     629ms] [LOG] [PMI Sticky] Initializing... @ http://127.0.0.1:8080/:84
+[     672ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:636
+[     673ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:670
+[     676ms] [LOG] [PMI Sticky] DOM ready, initializing... @ http://127.0.0.1:8080/:94
+[     676ms] [LOG] [PMI Sticky] No .pmi-header-main found @ http://127.0.0.1:8080/:101
+[     678ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     678ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     678ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     678ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     679ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     679ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     679ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     680ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     680ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     680ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     680ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     680ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     681ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     682ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     682ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     682ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     682ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     682ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:356
+[     872ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     873ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     874ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     874ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     874ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     874ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     875ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     875ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     875ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     876ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     876ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     877ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     877ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     877ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     878ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     878ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     880ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     880ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     881ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     881ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     881ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     881ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[     882ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    1332ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    1332ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    5690ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    5691ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    5886ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[    5886ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   10682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   10682ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   10890ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   10890ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   15684ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   15684ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   15889ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   15889ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   20691ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   20691ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   20879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   20879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   25693ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   25693ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   25879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   25879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   30691ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   30691ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   30879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   30879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   35685ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   35685ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   35878ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   35878ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   40690ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   40691ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   40879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   40879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   45682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   45682ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   45879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   45879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   50689ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   50689ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   50878ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   50879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   55692ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   55693ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   55879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   55879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   60687ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   60687ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   60878ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   60878ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   65684ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   65684ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   65887ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   65887ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   70702ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   70702ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   70880ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   70880ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   75688ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   75688ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   75878ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   75878ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   80682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   80682ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   80886ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   80886ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   85691ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   85691ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   85880ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   85880ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   90683ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   90683ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   90878ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   90879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   95689ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   95689ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   95879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[   95879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  100682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  100682ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  100880ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  100880ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  105683ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  105683ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  105879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  105879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  110694ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  110694ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  110879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  110879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  115687ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  115687ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  115893ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  115894ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  120681ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  120681ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  120887ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  120887ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  125695ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  125695ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  125879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  125879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  130683ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  130683ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  130879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  130879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  135682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  135683ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  135888ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  135888ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  140682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  140682ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  140879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  140879ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  145692ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  145692ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  145879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  145879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  150693ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  150693ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  150880ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  150880ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  155690ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  155690ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  155879ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  155879ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  160682ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  160682ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  160883ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  160883ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  166872ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/pages/services/:26
+[  166875ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:356
+[  250233ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/investors/:26
+[  250251ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:356
+[  254863ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/:26
+[  254869ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:356
+[  258082ms] [LOG] [PMI Sticky] Initializing... @ http://127.0.0.1:8080/:84
+[  258287ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:636
+[  258292ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:670
+[  258297ms] [LOG] [PMI Sticky] DOM ready, initializing... @ http://127.0.0.1:8080/:94
+[  258297ms] [LOG] [PMI Sticky] No .pmi-header-main found @ http://127.0.0.1:8080/:101
+[  258299ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258299ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258299ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258303ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258303ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258303ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258304ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258306ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258307ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258307ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258307ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258307ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258308ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258308ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258308ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258308ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258308ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258309ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:356
+[  258383ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258398ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258399ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258400ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258400ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258401ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258401ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258402ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258403ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258403ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258408ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258409ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258409ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258410ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258410ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258411ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258411ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258413ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258414ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258414ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258416ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258419ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258424ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258482ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  258483ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  263314ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  263314ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  263414ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  263414ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  268315ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  268315ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  268437ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  268444ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  273314ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  273314ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  273415ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  273416ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  278310ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  278311ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  278424ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  278425ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  283317ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  283318ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  283431ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  283433ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  288313ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  288314ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  288417ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  288417ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  293333ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  293333ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  293412ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  293412ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  298322ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  298323ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  298416ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  298416ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  303318ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  303318ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  303413ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  303414ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  308309ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  308309ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  308417ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  308418ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  313319ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  313334ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  313422ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  313422ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  318311ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  318312ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  318422ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  318422ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  323310ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  323310ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  323417ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  323418ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  328310ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  328310ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  328413ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  328414ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  333310ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  333310ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  333411ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  333411ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  338320ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  338321ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  338415ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  338415ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  343311ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  343311ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  343413ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  343413ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  348311ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  348313ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  348415ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  348415ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  353312ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  353313ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  353417ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  353417ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  358326ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  358326ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  358415ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  358415ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  363315ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  363315ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  363419ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  363420ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  368318ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  368320ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  368421ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  368421ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  373311ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  373312ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  373420ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  373420ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  378314ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  378314ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  378419ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  378420ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  383323ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  383325ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  383433ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  383434ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  388310ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  388311ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  388414ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  388414ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  393311ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  393311ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  393419ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21
+[  393419ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:21

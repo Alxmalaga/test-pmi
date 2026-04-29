@@ -1,0 +1,70 @@
+{
+  "theme": "prueba",
+  "title": "Company Profile – PMP Investment S.A.C",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "Learn about PMP Investment S.A.C, Peru's premier mining investment promotion and advisory company.",
+  "glance": [
+    "What defines PMI",
+    "Institutional positioning built around growth advisory and capital readiness."
+  ],
+  "sections": [
+    "Title"
+  ],
+  "blocks": [
+    {
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "PMP Investment S.A.C\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\toperates as a specialized mining investment promotion center\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\theadquartered in Lima, Peru, delivering expert guidance on\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tstrategic and financial matters to domestic and\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinternational clients across Peru's mining sector.\n\nWe recognize that Peru's mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tsector is attracting unprecedented levels of\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tglobal capital investment. Our core focus lies in crafting\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcustomized solutions through strategic analysis and balanced\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tfunding approaches, combining local and international\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tresources to align with our clients' objectives.\n\nWe specialize in mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinvestment promotion and organizational\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdevelopment, delivering strategic advisory services to\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\ttackle complex challenges. Through comprehensive solutions,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twe enable our clients to effectively manage and thrive in\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPeru's dynamic mining capital markets.\n\nSpecialized consultation in mining operations,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmetallurgy, and investment opportunities with our\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinternational expert network.\n\nConnecting international investors with premium mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\topportunities through our strategic partnerships and\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbusiness center.\n\nFrom legal and financial advisory to technological and\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcommercial guidance for copper, silver and gold mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinvestments.\n\nPMP Investment S.A.C has more than a decade of experience in\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPeruvian mining investment promotion, connecting global\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinvestors with exceptional opportunities while ensuring\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tsustainable and responsible mining practices.\n\nExplore Investor Relations\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nA wonderful serenity has taken possession of my entire soul, like these sweet\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tmornings of spring which I enjoy with my.\n\nAv. Principal\n\t\t\t\t\t\t\t\t\t\t123, San IsidroLima, Peru\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t+51-925038820\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\talxmalaga@hispeed.ch\n\nRequest\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tInfo",
+      "ctaHref": "#",
+      "ctaLabel": "",
+      "heading": "Company Profile",
+      "image": "/images/web/maxresdefault.webp",
+      "imageAlt": "PMI",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "bgImage": "/images/services/portfolio-management.jpg",
+      "ctaHref": "/contact/",
+      "ctaLabel": "Get Started",
+      "heading": "Capital Peru",
+      "overlay": 0.45,
+      "subheading": "A compelling subtitle that supports your main message.",
+      "type": "hero"
+    },
+    {
+      "columns": 3,
+      "heading": "Services",
+      "items": [
+        {
+          "title": "Agro",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Mining",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Manu",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

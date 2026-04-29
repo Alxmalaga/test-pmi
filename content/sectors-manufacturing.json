@@ -1,0 +1,60 @@
+{
+  "title": "Manufacturing",
+  "eyebrow": {
+    "icon": "fa-location-dot",
+    "label": "Manufacturing"
+  },
+  "intro": "Manufacturing businesses often sit between operational complexity and growth ambition. This page shows where PMI can improve expansion quality through better process visibility, staged scale planning and stronger financing logic.",
+  "description": "Manufacturing sector focus for PMI Investment, framed around capital readiness, operating discipline and strategic execution.",
+  "glanceTitle": "Sector priorities",
+  "glance": [
+    "Capacity decisions need stronger financial and operating visibility.",
+    "Process improvements can materially improve investability and margin quality.",
+    "Capital conversations land better when the operating logic behind expansion is clear."
+  ],
+  "actions": [
+    {
+      "href": "/sectors/",
+      "label": "Sectors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "PMI Value by Sector",
+      "cards": [
+        {
+          "title": "Operational improvement",
+          "icon": "fa-microchip",
+          "text": "Identify where process discipline, reporting and cost visibility can materially strengthen growth decisions."
+        },
+        {
+          "title": "Scale sequencing",
+          "icon": "fa-boxes-stacked",
+          "text": "Support staged expansion rather than undisciplined leaps into larger cost or capacity commitments."
+        },
+        {
+          "title": "Readiness for funding",
+          "icon": "fa-file-invoice-dollar",
+          "text": "Prepare stronger business material for lenders, investors and strategic counterparties evaluating expansion."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Sector Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "Each sector page is built to show where PMI can improve decision quality, capital readiness and execution alignment in that vertical."
+  }
+}

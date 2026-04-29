@@ -1,0 +1,66 @@
+{
+  "theme": "resources",
+  "title": "Peruvian Market",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-map",
+    "label": "Peruvian Market"
+  },
+  "intro": "This page captures the strongest macro and SME access material from the deck, but translates it into a public market-context page rather than a pitch slide.",
+  "description": "An overview of capital-access conditions, business constraints and growth opportunity in Peru.",
+  "glanceTitle": "Why the market matters",
+  "glance": [
+    "Large financing gaps create space for better structuring and support.",
+    "Many growth businesses still lack reporting clarity and capital readiness.",
+    "Opportunity is strong where advisory quality meets practical execution needs."
+  ],
+  "actions": [
+    {
+      "href": "/resources/",
+      "label": "Resources",
+      "secondary": false
+    },
+    {
+      "href": "/resources/insights/",
+      "label": "Insights",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Market signals",
+      "proofs": [
+        {
+          "label": "Access challenge",
+          "text": "The deck emphasizes how many smaller businesses remain outside formal financing pathways.",
+          "value": "94%"
+        },
+        {
+          "label": "Financing gap",
+          "text": "The public site can use this as context for why structured capital support matters.",
+          "value": "$8B"
+        },
+        {
+          "label": "Enterprise base",
+          "text": "Peru’s business landscape creates a large need for better advisory and scalable readiness support.",
+          "value": "2.2M"
+        }
+      ]
+    },
+    {
+      "title": "Visitor Takeaways",
+      "body": "The market page should orient, not overwhelm. Its job is to show that the need is real, the opportunity is significant and PMI’s service model responds to a visible structural gap."
+    }
+  ],
+  "cta": {
+    "title": "Need Clear Peru Market View?",
+    "actions": [
+      {
+        "href": "/sectors/",
+        "label": "Sectors",
+        "secondary": false
+      }
+    ],
+    "text": "Use this page as a public anchor for market context, then move visitors into services, sectors or investor information."
+  }
+}

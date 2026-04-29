@@ -1,0 +1,150 @@
+{
+  "items": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Our Company",
+      "href": "/company/",
+      "children": [
+        {
+          "label": "Company Profile",
+          "href": "/company/profile/"
+        },
+        {
+          "label": "About Our Team",
+          "href": "/company/team/"
+        },
+        {
+          "label": "Mission and Vision",
+          "href": "/company/mission-vision/"
+        },
+        {
+          "label": "Value Proposition",
+          "href": "/company/value-proposition/"
+        }
+      ]
+    },
+    {
+      "label": "Our Services",
+      "href": "/services/",
+      "children": [
+        {
+          "label": "Opening Markets",
+          "href": "/services/opening-markets/"
+        },
+        {
+          "label": "Capital Raising",
+          "href": "/services/capital-raising/"
+        },
+        {
+          "label": "Strategy Development",
+          "href": "/services/strategy-development/"
+        }
+      ]
+    },
+    {
+      "label": "Memberships",
+      "href": "/memberships/",
+      "children": [
+        {
+          "label": "How does it work",
+          "href": "/memberships/how-it-works/"
+        },
+        {
+          "label": "Gold Services",
+          "href": "/memberships/gold/"
+        },
+        {
+          "label": "Silver Services",
+          "href": "/memberships/silver/"
+        },
+        {
+          "label": "Copper Services",
+          "href": "/memberships/copper/"
+        }
+      ]
+    },
+    {
+      "label": "Investors",
+      "href": "/investors/",
+      "children": [
+        {
+          "label": "Information for Investors",
+          "href": "/investors/information/"
+        },
+        {
+          "label": "Investor Support",
+          "href": "/investors/support/"
+        },
+        {
+          "label": "Mining Business Opportunities",
+          "href": "/investors/mining-opportunities/"
+        },
+        {
+          "label": "Agro Business Opportunities",
+          "href": "/investors/agro/"
+        },
+        {
+          "label": "Manufacturing Business Opportunities",
+          "href": "/investors/manufacturing/"
+        }
+      ]
+    },
+    {
+      "label": "Sectors",
+      "href": "/sectors/",
+      "children": [
+        {
+          "label": "Mining",
+          "href": "/sectors/mining/"
+        },
+        {
+          "label": "Agriculture",
+          "href": "/sectors/agro/"
+        },
+        {
+          "label": "Manufacturing",
+          "href": "/sectors/manufacturing/"
+        }
+      ]
+    },
+    {
+      "label": "Events",
+      "href": "/events/",
+      "children": [
+        {
+          "label": "International",
+          "href": "/events/international/"
+        },
+        {
+          "label": "Financial",
+          "href": "/events/financial/"
+        },
+        {
+          "label": "Mining",
+          "href": "/events/mining/"
+        }
+      ]
+    },
+    {
+      "label": "Resources",
+      "href": "/resources/",
+      "children": [
+        {
+          "label": "Peruvian Market",
+          "href": "/resources/peruvian-market/"
+        },
+        {
+          "label": "Insights",
+          "href": "/resources/insights/"
+        },
+        {
+          "label": "Prototype PRD",
+          "href": "/resources/prd/"
+        }
+      ]
+    }
+  ]
+}

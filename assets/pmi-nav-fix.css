@@ -1,0 +1,104 @@
+/* ============================================================
+   PMI NAVIGATION FIX — pmi-nav-fix.css
+   Bug: all dropdowns open simultaneously side by side
+   Cause: .pmi-submenu not position:absolute + JS not closing
+          others before opening new one
+   Apply: add <link rel="stylesheet" href="/assets/css/pmi-nav-fix.css">
+          in <head> AFTER your existing nav CSS so these rules win.
+   ============================================================ */
+
+/* ── 1. Anchor for absolute-positioned submenus ──────────────── */
+.pmi-nav-item.pmi-nav-dropdown {
+  position: relative;
+}
+
+/* ── 2. Core submenu — hidden by default, absolutely placed ──── */
+.pmi-submenu {
+  display: none !important;          /* override any inline style:display */
+  position: absolute;
+  top: 100%;                         /* flush below the nav item */
+  left: 0;
+  z-index: 9999;
+  min-width: 220px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 6px 0;
+  list-style: none;
+  margin: 0;
+  /* Smooth reveal */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+}
+
+/* ── 3. Open state (toggled by JS class + CSS hover fallback) ── */
+.pmi-nav-item.pmi-nav-dropdown:hover > .pmi-submenu,
+.pmi-nav-item.pmi-nav-dropdown.is-open > .pmi-submenu {
+  display: block !important;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* ── 4. Submenu items ─────────────────────────────────────────── */
+.pmi-submenu li {
+  display: block;
+}
+
+.pmi-submenu li a {
+  display: block;
+  padding: 9px 18px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #1e293b;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.12s, color 0.12s;
+}
+
+.pmi-submenu li a:hover {
+  background: #f1f5f9;
+  color: #0e2340;
+}
+
+/* ── 5. Dropdown arrow rotation when open ────────────────────── */
+.pmi-nav-dropdown.is-open .pmi-dropdown-arrow,
+.pmi-nav-dropdown:hover .pmi-dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.pmi-dropdown-arrow {
+  display: inline-block;
+  transition: transform 0.18s ease;
+  font-size: 0.75rem;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+/* ── 6. Active / current page link ───────────────────────────── */
+.pmi-nav-link.active,
+.pmi-nav-link[aria-current="page"] {
+  color: #3cb0c9;
+}
+
+/* ── 7. Touch / mobile: keep submenus in flow ────────────────── */
+@media (max-width: 768px) {
+  .pmi-submenu {
+    position: static !important;
+    box-shadow: none;
+    border: none;
+    border-radius: 0;
+    padding: 0 0 0 1rem;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: none !important;
+  }
+
+  .pmi-nav-item.pmi-nav-dropdown.is-open > .pmi-submenu {
+    display: block !important;
+  }
+}

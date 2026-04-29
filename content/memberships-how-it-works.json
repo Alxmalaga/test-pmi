@@ -1,0 +1,92 @@
+{
+  "theme": "memberships",
+  "title": "How Membership Works",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-gears",
+    "label": "How It Works"
+  },
+  "intro": "This page is the public version of the process slides: it explains the membership journey in website language, without looking like a presentation export.",
+  "description": "A structured onboarding path from assessment to recurring support and capital-readiness execution.",
+  "glanceTitle": "The member journey",
+  "glance": [
+    "Start with a practical assessment and business context review.",
+    "Move into a right-fit plan with reporting and support cadence.",
+    "Use recurring sessions and structured outputs to improve readiness over time."
+  ],
+  "actions": [
+    {
+      "href": "/memberships/",
+      "label": "Memberships",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact PMI",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "4-Step Flow",
+      "steps": [
+        {
+          "title": "Onboarding",
+          "step": "1",
+          "text": "Gather operating context, current financial status and priority decisions."
+        },
+        {
+          "title": "Diagnostic readout",
+          "step": "2",
+          "text": "Translate raw business information into visible risks, opportunities and immediate next steps."
+        },
+        {
+          "title": "Service cadence",
+          "step": "3",
+          "text": "Set the rhythm of sessions, reports and accountability points according to the selected tier."
+        },
+        {
+          "title": "Capital readiness",
+          "step": "4",
+          "text": "When appropriate, extend into financing preparation, materials and external-facing support."
+        }
+      ]
+    },
+    {
+      "title": "Member Outcomes",
+      "cards": [
+        {
+          "title": "Better visibility",
+          "icon": "fa-gauge-high",
+          "text": "More consistent reporting on cash, priorities, obligations and growth decisions."
+        },
+        {
+          "title": "Structured follow-through",
+          "icon": "fa-calendar-days",
+          "text": "A repeatable rhythm of sessions and outputs instead of one-off advisory moments."
+        },
+        {
+          "title": "Scalable next steps",
+          "icon": "fa-arrow-trend-up",
+          "text": "A cleaner path into financing, expansion or investor-facing preparation."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Choose Entry Tier",
+    "actions": [
+      {
+        "href": "/memberships/gold/",
+        "label": "Gold",
+        "secondary": false
+      },
+      {
+        "href": "/memberships/copper/",
+        "label": "Copper",
+        "secondary": true
+      }
+    ],
+    "text": "The membership model is designed to meet companies where they are, then move them into stronger operating and capital decisions."
+  }
+}

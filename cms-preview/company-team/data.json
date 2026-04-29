@@ -1,0 +1,60 @@
+{
+  "theme": "company",
+  "title": "About Our Team",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-users",
+    "label": "About Our Team"
+  },
+  "intro": "The team page is framed around capabilities first. It gives PMI a credible organizational profile now, while leaving room to add named professionals later.",
+  "description": "A multidisciplinary operating model across finance, strategy, structuring and investor communication.",
+  "glanceTitle": "Core capabilities",
+  "glance": [
+    "Financial structuring and capital-readiness work.",
+    "Commercial strategy and market positioning.",
+    "Investor-facing communication and diligence support."
+  ],
+  "sections": [
+    {
+      "title": "Operating Model",
+      "cards": [
+        {
+          "title": "Finance specialists",
+          "icon": "fa-calculator",
+          "text": "Modeling, cash-flow logic, transaction preparation and decision support for growth-stage capital needs."
+        },
+        {
+          "title": "Strategy operators",
+          "icon": "fa-briefcase",
+          "text": "Market entry, positioning, partner logic and growth planning tied to realistic execution pathways."
+        },
+        {
+          "title": "Capital communicators",
+          "icon": "fa-comments-dollar",
+          "text": "Narrative development, investor materials and alignment between management story and financial substance."
+        },
+        {
+          "title": "Control mindset",
+          "icon": "fa-shield-halved",
+          "text": "Oversight, governance rhythm and accountability frameworks to avoid strategy drifting after launch."
+        }
+      ]
+    },
+    {
+      "title": "Why Team Page Matters",
+      "body": "For a public website, capability credibility matters more than internal org-chart detail. This page presents PMI as a coordinated execution team instead of an abstract brand promise."
+    }
+  ],
+  "cta": {
+    "title": "Scale Team Profile",
+    "actions": [
+      {
+        "href": "/company/mission-vision/",
+        "label": "Mission",
+        "secondary": false
+      }
+    ],
+    "text": "This page is intentionally built as a capability layer first, so biographies and leadership blocks can be integrated without reworking the structure."
+  },
+  "blocks": []
+}

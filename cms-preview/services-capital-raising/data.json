@@ -1,0 +1,88 @@
+{
+  "theme": "services",
+  "title": "Capital Raising",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-sack-dollar",
+    "label": "Capital Raising"
+  },
+  "intro": "This service is framed around one core idea: fundraising improves when preparation, qualification and process management are treated as operating work, not as last-minute presentation work.",
+  "description": "A focused service for companies that need a clearer capital story, stronger investor materials and a disciplined raise process.",
+  "glanceTitle": "What it solves",
+  "glance": [
+    "Unclear funding narratives, weak use-of-proceeds logic and fragmented materials.",
+    "Investor outreach that begins before management is truly ready for scrutiny.",
+    "Raises that lose momentum because follow-up, diligence and sequencing are not managed tightly."
+  ],
+  "actions": [
+    {
+      "href": "/services/",
+      "label": "Services",
+      "secondary": false
+    },
+    {
+      "href": "/investors/information/",
+      "label": "Investor Info",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Support Scope",
+      "cards": [
+        {
+          "title": "Investment story preparation",
+          "icon": "fa-file-lines",
+          "text": "Sharpen the equity story, use-of-proceeds logic, risk framing and financial narrative before outreach begins."
+        },
+        {
+          "title": "Structure design",
+          "icon": "fa-chart-column",
+          "text": "Shape debt, equity or hybrid pathways around company stage, expected timing and the type of investor conversation required."
+        },
+        {
+          "title": "Raise management",
+          "icon": "fa-clipboard-check",
+          "text": "Coordinate outreach rhythm, diligence requests and decision checkpoints so momentum is not lost after the first meetings."
+        }
+      ]
+    },
+    {
+      "title": "Capital Process",
+      "steps": [
+        {
+          "title": "Diagnose readiness",
+          "step": "1",
+          "text": "Review current materials, financial logic and the gaps that would weaken investor confidence."
+        },
+        {
+          "title": "Build the package",
+          "step": "2",
+          "text": "Prepare the narrative, financial framing and diligence-ready information needed for serious capital discussions."
+        },
+        {
+          "title": "Run the process",
+          "step": "3",
+          "text": "Sequence outreach, responses and decision points with more discipline across the raise."
+        },
+        {
+          "title": "Sustain confidence",
+          "step": "4",
+          "text": "Support follow-through so the process remains credible as questions deepen and counterparties compare options."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Raise with Clear Signals",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "PMI helps companies look more investable before they ask for attention, and stay more organized once capital conversations begin."
+  },
+  "blocks": []
+}

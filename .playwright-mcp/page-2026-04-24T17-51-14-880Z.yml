@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - heading "Hero Pattern Preview" [level=1] [ref=e2]
+  - paragraph [ref=e3]:
+    - text: "Each link renders the proposed hero (background image + 45% dark overlay + inline positioning) over the section's real content. Approve the pattern here before rollout to the live pages. Image reused for all variants:"
+    - code [ref=e4]: exploracion-mienra (1).jpeg
+    - text: .
+  - list [ref=e5]:
+    - listitem [ref=e6]:
+      - link "Company /preview/company/" [ref=e7] [cursor=pointer]:
+        - /url: /preview/company/
+        - text: Company
+        - generic [ref=e8]: /preview/company/
+    - listitem [ref=e9]:
+      - link "Memberships /preview/memberships/" [ref=e10] [cursor=pointer]:
+        - /url: /preview/memberships/
+        - text: Memberships
+        - generic [ref=e11]: /preview/memberships/
+    - listitem [ref=e12]:
+      - link "Investors /preview/investors/" [ref=e13] [cursor=pointer]:
+        - /url: /preview/investors/
+        - text: Investors
+        - generic [ref=e14]: /preview/investors/
+    - listitem [ref=e15]:
+      - link "Sectors /preview/sectors/" [ref=e16] [cursor=pointer]:
+        - /url: /preview/sectors/
+        - text: Sectors
+        - generic [ref=e17]: /preview/sectors/
+    - listitem [ref=e18]:
+      - link "Events /preview/events/" [ref=e19] [cursor=pointer]:
+        - /url: /preview/events/
+        - text: Events
+        - generic [ref=e20]: /preview/events/
+    - listitem [ref=e21]:
+      - link "Resources /preview/resources/" [ref=e22] [cursor=pointer]:
+        - /url: /preview/resources/
+        - text: Resources
+        - generic [ref=e23]: /preview/resources/
+    - listitem [ref=e24]:
+      - link "Contact /preview/contact/" [ref=e25] [cursor=pointer]:
+        - /url: /preview/contact/
+        - text: Contact
+        - generic [ref=e26]: /preview/contact/

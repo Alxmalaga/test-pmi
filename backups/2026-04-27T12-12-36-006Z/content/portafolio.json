@@ -1,0 +1,80 @@
+{
+  "theme": "portafolio",
+  "title": "Portafolio | PMI Investment",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "test",
+  "intro": "Hola",
+  "description": "Casos seleccionados de PMI Investment: startup funding, family asset management y accounting advisory.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "body": "Capital readiness and investor narrative work for ventures moving from opportunistic fundraising to a structured process.\n\nGovernance, reporting cadence and portfolio oversight for private capital with long-term preservation goals.\n\nManagement reporting and accounting control work for businesses that need cleaner visibility before scaling.",
+      "ctaHref": "/pages/portfolio/startup-funding/",
+      "ctaLabel": "Open Case",
+      "heading": "Startup Funding",
+      "image": "../../assets/startup-funding-CfrSlg27.jpg",
+      "imageAlt": "Startup funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Client challenge",
+      "items": [
+        {
+          "title": "Strong ambition, weak investor readiness.",
+          "icon": "fa-star",
+          "text": "The business had growth traction but lacked a coherent funding narrative, consistent operating assumptions and a structured investor process. As a result, conversations were active but not progressing with confidence."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Family Asset Management",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Accounting Advisory",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

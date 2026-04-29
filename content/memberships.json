@@ -1,0 +1,139 @@
+{
+  "theme": "memberships",
+  "title": "Memberships",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-crown",
+    "label": "Memberships"
+  },
+  "intro": "Memberships translates the deck into a clearer commercial offer. Instead of presenting abstract service ideas, PMI now has a tiered model that helps visitors quickly understand what level of support fits their business stage, urgency and ambition.",
+  "description": "A tiered service model for companies that need structured access to diagnostics, support and capital-readiness guidance.",
+  "glanceTitle": "Membership logic",
+  "glance": [
+    "Tiered support for businesses at different levels of readiness.",
+    "A clear path from initial diagnosis into recurring strategic guidance.",
+    "Commercial packaging that is easier to understand than raw deck pricing."
+  ],
+  "spotlight": {
+    "title": "Three-Tier Model",
+    "badge": "Support Ladder",
+    "text": "The memberships hub now reads like a commercial product structure instead of a presentation pricing slide, making the offer easier to compare and act on.",
+    "tiles": [
+      {
+        "icon": "fa-medal",
+        "label": "High-touch support",
+        "value": "Gold"
+      },
+      {
+        "icon": "fa-shield",
+        "label": "Balanced rhythm",
+        "value": "Silver"
+      },
+      {
+        "icon": "fa-seedling",
+        "label": "Diagnostic entry",
+        "value": "Copper"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "href": "/memberships/how-it-works/",
+      "label": "How It Works",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Tier Options",
+      "cards": [
+        {
+          "title": "Gold Services",
+          "href": "/memberships/gold/",
+          "linkLabel": "Explore",
+          "text": "For companies that need high-touch support, stronger accountability and deeper capital-readiness work."
+        },
+        {
+          "title": "Silver Services",
+          "href": "/memberships/silver/",
+          "linkLabel": "Explore",
+          "text": "For businesses that need structure, visibility and recurring guidance without a heavy support model."
+        },
+        {
+          "title": "Copper Services",
+          "href": "/memberships/copper/",
+          "linkLabel": "Explore",
+          "text": "For companies that need a lower-friction entry point and a clear diagnostic before committing further."
+        }
+      ]
+    },
+    {
+      "title": "Program Flow",
+      "steps": [
+        {
+          "title": "Diagnose",
+          "step": "1",
+          "text": "Clarify current financial reality, readiness and immediate gaps."
+        },
+        {
+          "title": "Structure",
+          "step": "2",
+          "text": "Organize reporting, priorities and the right support tier."
+        },
+        {
+          "title": "Advance",
+          "step": "3",
+          "text": "Move into recurring support, capital preparation and decision follow-through."
+        },
+        {
+          "title": "Scale",
+          "step": "4",
+          "text": "Use the membership as a base for stronger growth conversations and execution rhythm."
+        }
+      ]
+    }
+  ],
+  "conversion": {
+    "title": "Choose a Tier",
+    "form": {
+      "title": "Find the right tier",
+      "buttonLabel": "Get Recommendation",
+      "text": "Tell PMI where your business is today and which decision you are trying to move forward.",
+      "type": "Membership inquiry"
+    },
+    "signals": [
+      {
+        "title": "Tier recommendation",
+        "icon": "fa-ranking-star",
+        "text": "A quick way to match business maturity with the right level of support."
+      },
+      {
+        "title": "Faster qualification",
+        "icon": "fa-stopwatch",
+        "text": "Helps visitors convert before they bounce between multiple tier pages."
+      },
+      {
+        "title": "Lower-friction entry",
+        "icon": "fa-hand-holding-heart",
+        "text": "Useful for companies that are interested but not yet sure how deep the engagement should be."
+      }
+    ],
+    "text": "Use this section to reduce hesitation for prospects who understand the offer but still need help choosing the right tier."
+  },
+  "cta": {
+    "title": "Choose Support Level",
+    "actions": [
+      {
+        "href": "/memberships/how-it-works/",
+        "label": "How It Works",
+        "secondary": false
+      }
+    ],
+    "text": "This section is designed to shorten the path between visitor interest and a concrete engagement path, especially for companies that are still deciding how much support they need."
+  }
+}

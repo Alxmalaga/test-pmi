@@ -1,0 +1,81 @@
+{
+  "theme": "strategy",
+  "title": "Strategy Development",
+  "heroBg": "/images/portfolio/startup-funding.jpg",
+  "eyebrow": "",
+  "intro": "intro",
+  "description": "Nueva Pagina",
+  "glance": [],
+  "sections": [
+    "pmi-nav-bar"
+  ],
+  "blocks": [
+    {
+      "bgImage": "/images/web/strategy-development-CC_Tdr9H.jpg",
+      "ctaHref": "/services/",
+      "ctaLabel": "Back to Services",
+      "heading": "Strategy Development",
+      "overlay": 0.45,
+      "subheading": "This service helps management teams make fewer scattered bets and more deliberate decisions. PMI translates growth intent into a decision framework that connects strategic priorities, operating constraints and measurable financial impact.",
+      "type": "hero"
+    },
+    {
+      "body": "Decision focus\n\nWhen strategy is vague, capital and management attention get diluted. We help teams define a sharper roadmap for growth, partnerships, market entry and operating model improvements so leadership can move with fewer contradictions.\n\nTypical triggers",
+      "ctaHref": "",
+      "ctaLabel": "Peru",
+      "heading": "Clarify what to pursue now, what to postpone and what to stop funding.",
+      "image": "/images/web/pmi-dash1.png",
+      "imageAlt": "funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "A concise view of initiatives ordered by strategic value, timing and internal capacity.\n\nTranslation of strategy into governance, reporting cadence and ownership structure.\n\nMilestones, checkpoints and adjustment logic to keep the strategy actionable after approval.\n\nPMI can turn a broad growth agenda into a smaller, more executable set of decisions backed by financial and operating criteria.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Priority map",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Priority map",
+      "items": [
+        {
+          "title": "Card 1",
+          "icon": "fa-map",
+          "text": "tewtwrv"
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Operating model lens",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-th-large",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Execution rhythm",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-bullseye",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

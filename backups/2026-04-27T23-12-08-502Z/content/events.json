@@ -1,0 +1,65 @@
+{
+  "theme": "events",
+  "title": "Events",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-calendar-days",
+    "label": "Events"
+  },
+  "intro": "Events are part of PMI’s platform strategy, not decorative marketing pages. They create a structured way to publish briefings, sector sessions and capital-oriented conversations that qualify leads and deepen trust.",
+  "description": "Event pages create a public layer for briefings, sector sessions and capital-focused convenings that can qualify interest and extend platform visibility.",
+  "glanceTitle": "Event structure",
+  "glance": [
+    "International briefings for cross-border context and partner visibility.",
+    "Financial sessions focused on capital structure, readiness and investor education.",
+    "Mining roundtables and sector-specific convenings tied to real opportunity themes."
+  ],
+  "actions": [
+    {
+      "href": "/events/international/",
+      "label": "International",
+      "secondary": false
+    },
+    {
+      "href": "/events/financial/",
+      "label": "Financial",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Event Routes",
+      "cards": [
+        {
+          "title": "International",
+          "href": "/events/international/",
+          "linkLabel": "Explore",
+          "text": "Cross-border briefings and partner-facing sessions around expansion and investment."
+        },
+        {
+          "title": "Financial",
+          "href": "/events/financial/",
+          "linkLabel": "Explore",
+          "text": "Sessions centered on capital access, readiness and funding structures."
+        },
+        {
+          "title": "Mining",
+          "href": "/events/mining/",
+          "linkLabel": "Explore",
+          "text": "Industry-specific meetings and opportunity discussions with a mining focus."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Events with Clear Purpose",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "These pages can evolve into registration, recap and lead-generation routes that reinforce PMI’s market and investor positioning."
+  }
+}

@@ -1,0 +1,440 @@
+.pmi-services-body {
+  background-color: #f8f9fa;
+}
+.pmi-services-hero {
+  background: linear-gradient(135deg, #172852, #3740b0);
+  color: #fff;
+  overflow: hidden;
+  padding: 120px 0 80px;
+  position: relative;
+}
+.pmi-services-hero:before {
+  background:
+    radial-gradient(
+      circle at top right,
+      hsla(0, 0%, 100%, 0.14),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at left center,
+      hsla(0, 0%, 100%, 0.08),
+      transparent 32%
+    );
+  bottom: 0;
+  content: "";
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.pmi-services-hero-content {
+  color: #fff;
+  max-width: 760px;
+  position: relative;
+  z-index: 2;
+}
+.pmi-services-hero-title {
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 10px 28px rgba(11, 18, 43, 0.28);
+}
+.pmi-services-hero-subtitle {
+  color: #ffffffeb;
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  text-shadow: 0 6px 18px rgba(11, 18, 43, 0.22);
+}
+.pmi-services-grid {
+  padding: 80px 0;
+}
+.pmi-services-category {
+  margin-bottom: 4rem;
+}
+.pmi-services-category-title {
+  border-bottom: 3px solid #3740b0;
+  color: #172852;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+}
+.pmi-services-items {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.pmi-service-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000014;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.pmi-service-card:hover {
+  box-shadow: 0 8px 30px #0000001f;
+  transform: translateY(-5px);
+}
+.pmi-service-card-header {
+  background: linear-gradient(135deg, #3740b0, #172852);
+  color: #fff;
+  padding: 1.5rem;
+}
+.pmi-service-card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.pmi-service-card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.pmi-service-card-subtitle {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+.pmi-service-card-content {
+  padding: 1.5rem;
+}
+.pmi-service-card-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+.pmi-service-card-features {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+.pmi-service-card-features li {
+  color: #666;
+  padding: 0.5rem 0 0.5rem 1.5rem;
+  position: relative;
+}
+.pmi-service-card-features li:before {
+  color: #3740b0;
+  content: "✓";
+  font-weight: 700;
+  left: 0;
+  position: absolute;
+}
+.pmi-service-card-link {
+  align-items: center;
+  color: #3740b0;
+  display: inline-flex;
+  font-weight: 600;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.pmi-service-card-link:hover {
+  color: #172852;
+}
+.pmi-service-detail {
+  padding: 80px 0;
+}
+.pmi-service-detail-header {
+  margin-bottom: 3rem;
+}
+.pmi-service-detail-title {
+  color: #172852;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.pmi-service-detail-subtitle {
+  color: #666;
+  font-size: 1.25rem;
+  max-width: 800px;
+}
+.pmi-service-detail-content {
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: 2fr 1fr;
+}
+.pmi-service-detail-main {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000014;
+  padding: 2rem;
+}
+.pmi-service-detail-section {
+  margin-bottom: 2rem;
+}
+.pmi-service-detail-section-title {
+  border-bottom: 2px solid #f0f0f0;
+  color: #172852;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+}
+.pmi-service-detail-section-content {
+  color: #666;
+  line-height: 1.6;
+}
+.pmi-service-detail-sidebar {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000014;
+  padding: 2rem;
+}
+.pmi-service-detail-info {
+  margin-bottom: 2rem;
+}
+.pmi-service-detail-info-title {
+  color: #172852;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.pmi-service-detail-info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pmi-service-detail-info-list li {
+  border-bottom: 1px solid #f0f0f0;
+  color: #666;
+  padding: 0.75rem 0;
+}
+.pmi-service-detail-info-list li:last-child {
+  border-bottom: none;
+}
+.pmi-service-detail-cta {
+  background: linear-gradient(135deg, #3740b0, #172852);
+  border-radius: 8px;
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+}
+.pmi-service-detail-cta-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.pmi-services-process {
+  background-color: #f5f5f5;
+  padding: 80px 0;
+}
+.pmi-process-steps {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 3rem;
+}
+.pmi-process-step {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000014;
+  padding: 2rem;
+  text-align: center;
+}
+.pmi-process-step-number {
+  align-items: center;
+  background: #3740b0;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 700;
+  height: 60px;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  width: 60px;
+}
+.pmi-process-step-title {
+  color: #172852;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.pmi-process-step-description {
+  color: #666;
+  line-height: 1.6;
+}
+.pmi-services-cta {
+  background: linear-gradient(135deg, #3740b0, #172852);
+  color: #fff;
+  padding: 80px 0;
+  text-align: center;
+}
+.pmi-services-cta-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.pmi-services-cta-description {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 600px;
+  opacity: 0.9;
+}
+@media (max-width: 768px) {
+  .pmi-services-hero-title {
+    font-size: 2.5rem;
+  }
+  .pmi-services-hero-subtitle {
+    font-size: 1.125rem;
+  }
+  .pmi-process-steps,
+  .pmi-service-detail-content,
+  .pmi-services-items {
+    grid-template-columns: 1fr;
+  }
+  .pmi-services-cta-title {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 480px) {
+  .pmi-services-hero-title {
+    font-size: 2rem;
+  }
+  .pmi-services-cta-title {
+    font-size: 1.75rem;
+  }
+  .pmi-services-cta-description {
+    font-size: 1.125rem;
+  }
+}
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.pmi-services-animate {
+  animation: fadeInUp 0.6s ease forwards;
+}
+.pmi-services-delay-1 {
+  animation-delay: 0.2s;
+}
+.pmi-services-delay-2 {
+  animation-delay: 0.4s;
+}
+.pmi-services-delay-3 {
+  animation-delay: 0.6s;
+}
+.pmi-services-section-title {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+.pmi-services-section-title h2 {
+  color: #172852;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.pmi-services-section-title p {
+  color: #666;
+  font-size: 1.125rem;
+  margin: 0 auto;
+  max-width: 600px;
+}
+.pmi-services-button {
+  background: #3740b0;
+  border-radius: 30px;
+  box-shadow: 0 14px 34px #0b122b33;
+  color: #fff;
+  display: inline-block;
+  font-weight: 600;
+  padding: 0.75rem 2rem;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+.pmi-services-button:hover {
+  background: #172852;
+  color: #fff;
+  transform: translateY(-2px);
+}
+.pmi-services-button-secondary {
+  background: transparent;
+  border: 2px solid #3740b0;
+  color: #3740b0;
+}
+.pmi-services-button-secondary:hover {
+  background: #3740b0;
+  color: #fff;
+}
+.pmi-services-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.pmi-services-category-link {
+  background: #fff;
+  border: 2px solid #3740b0;
+  border-radius: 30px;
+  color: #3740b0;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.pmi-services-category-link.active,
+.pmi-services-category-link:hover {
+  background: #3740b0;
+  color: #fff;
+}
+.pmi-services-comparison {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000014;
+  overflow: hidden;
+}
+.pmi-services-comparison-header {
+  background: linear-gradient(135deg, #3740b0, #172852);
+  color: #fff;
+  padding: 1.5rem;
+  text-align: center;
+}
+.pmi-services-comparison-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.pmi-services-comparison-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.pmi-services-comparison-table td,
+.pmi-services-comparison-table th {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 1rem;
+  text-align: left;
+}
+.pmi-services-comparison-table th {
+  background: #f8f9fa;
+  color: #172852;
+  font-weight: 600;
+}
+.pmi-services-comparison-table tr:last-child td {
+  border-bottom: none;
+}
+.pmi-services-comparison-feature {
+  color: #172852;
+  font-weight: 600;
+}
+.pmi-services-comparison-check {
+  color: #3740b0;
+  font-weight: 700;
+}
+.pmi-services-comparison-cross {
+  color: #dc3545;
+  font-weight: 700;
+}

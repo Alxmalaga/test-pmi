@@ -1,0 +1,12 @@
+{
+  "theme": "strategy",
+  "title": "Strategy Development",
+  "heroBg": "/images/portfolio/startup-funding.jpg",
+  "eyebrow": "",
+  "intro": "intro",
+  "description": "Nueva Pagina",
+  "glance": [],
+  "sections": [
+    "pmi-nav-bar"
+  ]
+}

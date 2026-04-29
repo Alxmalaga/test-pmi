@@ -1,0 +1,3288 @@
+(function () {
+  const e = document.createElement("link").relList;
+  if (e && e.supports && e.supports("modulepreload")) return;
+  for (const o of document.querySelectorAll('link[rel="modulepreload"]')) n(o);
+  new MutationObserver((o) => {
+    for (const s of o)
+      if (s.type === "childList")
+        for (const c of s.addedNodes)
+          c.tagName === "LINK" && c.rel === "modulepreload" && n(c);
+  }).observe(document, { childList: !0, subtree: !0 });
+  function i(o) {
+    const s = {};
+    return (
+      o.integrity && (s.integrity = o.integrity),
+      o.referrerPolicy && (s.referrerPolicy = o.referrerPolicy),
+      o.crossOrigin === "use-credentials"
+        ? (s.credentials = "include")
+        : o.crossOrigin === "anonymous"
+          ? (s.credentials = "omit")
+          : (s.credentials = "same-origin"),
+      s
+    );
+  }
+  function n(o) {
+    if (o.ep) return;
+    o.ep = !0;
+    const s = i(o);
+    fetch(o.href, s);
+  }
+})();
+const E = {};
+function p(t, e) {
+  E[t] = e;
+}
+function d(t) {
+  return `<i class="fas ${t}"></i>`;
+}
+function a(t, e, i = !1) {
+  return { label: t, href: e, secondary: i };
+}
+function g(t, e, i) {
+  return { title: t, text: e, href: i, linkLabel: "Explore" };
+}
+p("company", {
+  theme: "company",
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  title: "Our Company",
+  eyebrow: "",
+  intro: "",
+  description:
+    "PMI Investment combines strategic advisory, capital structuring and execution support for companies entering new growth stages in Peru.",
+  glanceTitle: "What defines PMI",
+  glance: [
+    "Institutional positioning built around growth advisory and capital readiness.",
+    "A practical mix of financial structuring, market opening and execution discipline.",
+    "A public-facing company narrative separated from private pitch material.",
+  ],
+  spotlight: {
+    badge: "Institutional Lens",
+    title: "A cleaner public face before deeper diligence begins",
+    text: "The company hub is now framed as a credible operating platform with distinct routes into services, partnerships and investor-facing conversations.",
+    tiles: [
+      { icon: "fa-landmark", value: "Advisory", label: "Strategic platform" },
+      { icon: "fa-chart-line", value: "Capital", label: "Structuring logic" },
+      {
+        icon: "fa-diagram-project",
+        value: "Execution",
+        label: "Follow-through layer",
+      },
+    ],
+  },
+  sections: [
+    {
+      title: "Company Pages",
+      body: "Instead of exposing presentation logic directly on the site, PMI now has a clearer institutional section. This makes the company easier to understand for external audiences and creates a better base for future growth, team and credibility content.",
+      cards: [
+        g(
+          "Company Profile",
+          "A concise institutional view of who PMI serves, how it structures work and where it creates value.",
+          "/company/profile/",
+        ),
+        g(
+          "Mission and Vision",
+          "A dedicated page for the company purpose behind disciplined growth and capital access.",
+          "/company/mission-vision/",
+        ),
+        g(
+          "Value Proposition",
+          "A sharper explanation of how PMI differentiates itself in strategy, structuring and follow-through.",
+          "/company/value-proposition/",
+        ),
+        g(
+          "About Our Team",
+          "A capability-led page that gives credibility now and can later absorb named profiles.",
+          "/company/team/",
+        ),
+      ],
+    },
+    {
+      title: "Why It Works",
+      proofs: [
+        {
+          value: "3",
+          label: "Core layers",
+          text: "Advisory, capital access and follow-through are separated clearly instead of being buried across slides.",
+        },
+        {
+          value: "4",
+          label: "Subpages",
+          text: "The company section is now ready to support both navigation and future content expansion.",
+        },
+        {
+          value: "1",
+          label: "Source narrative",
+          text: "The deck remains the content source, but the website gets cleaner public positioning.",
+        },
+      ],
+    },
+  ],
+  conversion: {
+    title: "Start Here",
+    text: "If you are evaluating PMI as a strategic partner, investor interface or growth advisory platform, this is the place to open the right type of conversation.",
+    signals: [
+      {
+        icon: "fa-landmark",
+        title: "Institutional inquiries",
+        text: "For partnership, corporate profile or strategic positioning conversations.",
+      },
+      {
+        icon: "fa-user-tie",
+        title: "Management introductions",
+        text: "For teams that want to understand capability fit before deeper discussions.",
+      },
+      {
+        icon: "fa-diagram-project",
+        title: "Navigation guidance",
+        text: "For visitors who need to be directed into the most relevant service or track.",
+      },
+    ],
+    form: {
+      title: "Start a company conversation",
+      text: "Share the kind of conversation you want to have and PMI can route you to the right next step.",
+      type: "Company inquiry",
+      buttonLabel: "Send Inquiry",
+    },
+  },
+  cta: {
+    title: "Build Institutional Presence",
+    text: "This company section gives PMI a cleaner public face for clients, investors and partners without diluting confidential business-development material.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+p("company-profile", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "company",
+  title: "Company Profile",
+  description:
+    "PMI Investment structures growth opportunities through capital readiness, strategic advisory and execution support.",
+  eyebrow: `${d("fa-id-card")} Company Profile`,
+  intro:
+    "PMI positions itself as a consulting-driven investment platform for companies that need more than introductions: they need structure, clarity and commercial follow-through.",
+  glanceTitle: "Profile at a glance",
+  glance: [
+    "Focus on businesses that need capital access tied to operating discipline.",
+    "Works across Peru-facing growth strategies, investor readiness and market-opening mandates.",
+    "Built to bridge local execution realities with international expectations.",
+  ],
+  actions: [
+    a("Value Proposition", "/company/value-proposition/"),
+    a("Contact", "/contact/", !0),
+  ],
+  sections: [
+    {
+      title: "Core Capabilities",
+      cards: [
+        {
+          icon: "fa-chart-line",
+          title: "Capital structuring",
+          text: "Debt, equity and hybrid pathways shaped around business maturity, documentation and investor expectations.",
+        },
+        {
+          icon: "fa-compass",
+          title: "Strategic guidance",
+          text: "Commercial positioning, market logic and decision frameworks that help companies move with more confidence.",
+        },
+        {
+          icon: "fa-diagram-project",
+          title: "Execution oversight",
+          text: "Support that continues after the initial strategy, so decisions convert into measurable operating progress.",
+        },
+      ],
+    },
+    {
+      title: "Best Fit",
+      body: "PMI is best positioned where businesses need a combination of financial logic, commercial orientation and accountability. It is not a passive intermediary and not a pure pitch-deck shop. The emphasis is on getting companies genuinely ready for growth conversations and then helping them sustain those decisions.",
+    },
+  ],
+  cta: {
+    title: "See Full Company View",
+    text: "Continue into mission, vision and value proposition to see how the company narrative fits together.",
+    actions: [
+      a("Mission", "/company/mission-vision/"),
+      a("Value Proposition", "/company/value-proposition/", !0),
+    ],
+  },
+});
+p("company-team", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "company",
+  title: "About Our Team",
+  description:
+    "A multidisciplinary operating model across finance, strategy, structuring and investor communication.",
+  eyebrow: `${d("fa-users")} About Our Team`,
+  intro:
+    "The team page is framed around capabilities first. It gives PMI a credible organizational profile now, while leaving room to add named professionals later.",
+  glanceTitle: "Core capabilities",
+  glance: [
+    "Financial structuring and capital-readiness work.",
+    "Commercial strategy and market positioning.",
+    "Investor-facing communication and diligence support.",
+  ],
+  sections: [
+    {
+      title: "Operating Model",
+      cards: [
+        {
+          icon: "fa-calculator",
+          title: "Finance specialists",
+          text: "Modeling, cash-flow logic, transaction preparation and decision support for growth-stage capital needs.",
+        },
+        {
+          icon: "fa-briefcase",
+          title: "Strategy operators",
+          text: "Market entry, positioning, partner logic and growth planning tied to realistic execution pathways.",
+        },
+        {
+          icon: "fa-comments-dollar",
+          title: "Capital communicators",
+          text: "Narrative development, investor materials and alignment between management story and financial substance.",
+        },
+        {
+          icon: "fa-shield-halved",
+          title: "Control mindset",
+          text: "Oversight, governance rhythm and accountability frameworks to avoid strategy drifting after launch.",
+        },
+      ],
+    },
+    {
+      title: "Why Team Page Matters",
+      body: "For a public website, capability credibility matters more than internal org-chart detail. This page presents PMI as a coordinated execution team instead of an abstract brand promise.",
+    },
+  ],
+  cta: {
+    title: "Scale Team Profile",
+    text: "This page is intentionally built as a capability layer first, so biographies and leadership blocks can be integrated without reworking the structure.",
+    actions: [a("Mission", "/company/mission-vision/")],
+  },
+});
+p("company-mission-vision", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "company",
+  title: "Mission and Vision",
+  description:
+    "PMI aims to expand access to structured growth capital while improving execution quality and long-term resilience.",
+  eyebrow: `${d("fa-bullseye")} Mission and Vision`,
+  intro:
+    "This page turns the strongest narrative from the deck into a public-facing statement of purpose: inclusive capital access, better execution and stronger local growth outcomes.",
+  glanceTitle: "Strategic direction",
+  glance: [
+    "Mission: facilitate capital flow to high-potential businesses with structure and supervision.",
+    "Vision: unlock more inclusive growth by improving how smaller companies access opportunity.",
+    "Positioning: practical, disciplined and execution-oriented rather than purely aspirational.",
+  ],
+  actions: [a("Profile", "/company/profile/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Mission in practice",
+      cards: [
+        {
+          icon: "fa-hand-holding-dollar",
+          title: "Better capital access",
+          text: "Reduce friction between promising companies and the funding structures they actually need.",
+        },
+        {
+          icon: "fa-sitemap",
+          title: "Execution support",
+          text: "Pair advisory with governance, tracking and operating discipline so funding decisions hold up after closing.",
+        },
+        {
+          icon: "fa-earth-americas",
+          title: "Local growth impact",
+          text: "Support business expansion in Peru through stronger readiness, clearer planning and more resilient decision-making.",
+        },
+      ],
+    },
+    {
+      title: "Vision in Practice",
+      body: "The long-term ambition is not only more capital moving into growth businesses, but better use of that capital. That means more structure, more transparency and a more scalable path from local potential to credible expansion.",
+    },
+  ],
+  cta: {
+    title: "Align Company Narrative",
+    text: "This mission-and-vision page gives PMI a cleaner institutional layer that can anchor services, investor pages and future resources.",
+    actions: [a("Value Proposition", "/company/value-proposition/")],
+  },
+});
+p("company-value-proposition", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "company",
+  title: "Value Proposition",
+  description:
+    "PMI differentiates itself through a platform model that combines curated access, readiness discipline and execution continuity.",
+  eyebrow: `${d("fa-gem")} Value Proposition`,
+  intro:
+    "PMI is positioned as a platform model, not a generic advisory boutique. It helps issuers, investors and partners move through a cleaner path from qualification to execution.",
+  glanceTitle: "Differentiation pillars",
+  glance: [
+    "A multi-sided model serving issuers, investors and commercial partners at the same time.",
+    "Readiness before outreach, so capital conversations start with stronger signals.",
+    "Execution support after first contact, reducing drop-off between interest and mandate.",
+  ],
+  actions: [a("Services", "/services/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Core Differentiators",
+      cards: [
+        {
+          icon: "fa-diagram-project",
+          title: "Platform coordination",
+          text: "PMI connects sourcing, structuring, investor communication and execution oversight instead of leaving each step fragmented across vendors.",
+        },
+        {
+          icon: "fa-filter-circle-dollar",
+          title: "Stage-matched capital logic",
+          text: "Funding conversations are shaped around business maturity, use of proceeds and investor fit rather than generic fundraising language.",
+        },
+        {
+          icon: "fa-list-check",
+          title: "Readiness discipline",
+          text: "The model prioritizes qualification, materials and data quality before teams spend time in low-probability investor conversations.",
+        },
+        {
+          icon: "fa-arrows-turn-to-dots",
+          title: "Repeatable monetization",
+          text: "Advisory fees, membership logic, investor services and partnership channels make the model more scalable than one-off consulting projects.",
+        },
+      ],
+    },
+    {
+      title: "Why It Matters",
+      body: "This page should answer one practical question fast. Issuers need better readiness, investors need better screening, and partners need a more structured path from introduction to execution.",
+    },
+  ],
+  cta: {
+    title: "From Positioning to Offers",
+    text: "Once the platform logic is clear, the next step is to see how PMI applies it through capital raising, opening markets, memberships and investor-facing routes.",
+    actions: [
+      a("Opening Markets", "/services/opening-markets/"),
+      a("Capital Raising", "/services/capital-raising/", !0),
+    ],
+  },
+});
+p("services-opening-markets", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "services",
+  title: "Opening Markets",
+  description:
+    "Support for companies that need structured entry into new markets, partnerships and investor-facing growth positioning.",
+  eyebrow: `${d("fa-globe")} Opening Markets`,
+  intro:
+    "This page converts the deck’s market-expansion language into a focused offer: help companies enter new commercial conversations with a stronger structure, better positioning and clearer execution paths.",
+  glanceTitle: "Best fit for",
+  glance: [
+    "Companies entering new channels, geographies or investor ecosystems.",
+    "Businesses that need commercial positioning before capital outreach.",
+    "Teams that need better partner logic, not just more introductions.",
+  ],
+  actions: [a("Services", "/services/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Service Scope",
+      cards: [
+        {
+          icon: "fa-map-location-dot",
+          title: "Market assessment",
+          text: "Evaluate entry conditions, stakeholder expectations and where the commercial opportunity is strongest.",
+        },
+        {
+          icon: "fa-bullhorn",
+          title: "Offer positioning",
+          text: "Refine the business story, value logic and partner-facing narrative before expansion begins.",
+        },
+        {
+          icon: "fa-handshake-angle",
+          title: "Partnership strategy",
+          text: "Identify the types of counterparties, allies or channels that make expansion more credible and less wasteful.",
+        },
+      ],
+    },
+    {
+      title: "Execution Path",
+      steps: [
+        {
+          step: "1",
+          title: "Assess",
+          text: "Review market logic, product fit and the readiness gaps that could weaken expansion.",
+        },
+        {
+          step: "2",
+          title: "Position",
+          text: "Clarify narrative, operating assumptions and partner value before outreach begins.",
+        },
+        {
+          step: "3",
+          title: "Engage",
+          text: "Prioritize conversations and manage outreach with a disciplined commercial sequence.",
+        },
+        {
+          step: "4",
+          title: "Convert",
+          text: "Support decisions, materials and follow-through so initial traction becomes a scalable path.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Open the Right Market",
+    text: "PMI can help shape the commercial path before capital and execution start pulling in different directions.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+p("services-capital-raising", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "services",
+  title: "Capital Raising",
+  description:
+    "A focused service for companies that need a clearer capital story, stronger investor materials and a disciplined raise process.",
+  eyebrow: `${d("fa-sack-dollar")} Capital Raising`,
+  intro:
+    "This service is framed around one core idea: fundraising improves when preparation, qualification and process management are treated as operating work, not as last-minute presentation work.",
+  glanceTitle: "What it solves",
+  glance: [
+    "Unclear funding narratives, weak use-of-proceeds logic and fragmented materials.",
+    "Investor outreach that begins before management is truly ready for scrutiny.",
+    "Raises that lose momentum because follow-up, diligence and sequencing are not managed tightly.",
+  ],
+  actions: [
+    a("Services", "/services/"),
+    a("Investor Info", "/investors/information/", !0),
+  ],
+  sections: [
+    {
+      title: "Support Scope",
+      cards: [
+        {
+          icon: "fa-file-lines",
+          title: "Investment story preparation",
+          text: "Sharpen the equity story, use-of-proceeds logic, risk framing and financial narrative before outreach begins.",
+        },
+        {
+          icon: "fa-chart-column",
+          title: "Structure design",
+          text: "Shape debt, equity or hybrid pathways around company stage, expected timing and the type of investor conversation required.",
+        },
+        {
+          icon: "fa-clipboard-check",
+          title: "Raise management",
+          text: "Coordinate outreach rhythm, diligence requests and decision checkpoints so momentum is not lost after the first meetings.",
+        },
+      ],
+    },
+    {
+      title: "Capital Process",
+      steps: [
+        {
+          step: "1",
+          title: "Diagnose readiness",
+          text: "Review current materials, financial logic and the gaps that would weaken investor confidence.",
+        },
+        {
+          step: "2",
+          title: "Build the package",
+          text: "Prepare the narrative, financial framing and diligence-ready information needed for serious capital discussions.",
+        },
+        {
+          step: "3",
+          title: "Run the process",
+          text: "Sequence outreach, responses and decision points with more discipline across the raise.",
+        },
+        {
+          step: "4",
+          title: "Sustain confidence",
+          text: "Support follow-through so the process remains credible as questions deepen and counterparties compare options.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Raise with Clear Signals",
+    text: "PMI helps companies look more investable before they ask for attention, and stay more organized once capital conversations begin.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+p("memberships", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "memberships",
+  title: "Memberships",
+  description:
+    "A tiered service model for companies that need structured access to diagnostics, support and capital-readiness guidance.",
+  eyebrow: `${d("fa-crown")} Memberships`,
+  intro:
+    "Memberships translates the deck into a clearer commercial offer. Instead of presenting abstract service ideas, PMI now has a tiered model that helps visitors quickly understand what level of support fits their business stage, urgency and ambition.",
+  glanceTitle: "Membership logic",
+  glance: [
+    "Tiered support for businesses at different levels of readiness.",
+    "A clear path from initial diagnosis into recurring strategic guidance.",
+    "Commercial packaging that is easier to understand than raw deck pricing.",
+  ],
+  spotlight: {
+    badge: "Support Ladder",
+    title: "Three-Tier Model",
+    text: "The memberships hub now reads like a commercial product structure instead of a presentation pricing slide, making the offer easier to compare and act on.",
+    tiles: [
+      { icon: "fa-medal", value: "Gold", label: "High-touch support" },
+      { icon: "fa-shield", value: "Silver", label: "Balanced rhythm" },
+      { icon: "fa-seedling", value: "Copper", label: "Diagnostic entry" },
+    ],
+  },
+  actions: [
+    a("How It Works", "/memberships/how-it-works/"),
+    a("Contact", "/contact/", !0),
+  ],
+  sections: [
+    {
+      title: "Tier Options",
+      cards: [
+        g(
+          "Gold Services",
+          "For companies that need high-touch support, stronger accountability and deeper capital-readiness work.",
+          "/memberships/gold/",
+        ),
+        g(
+          "Silver Services",
+          "For businesses that need structure, visibility and recurring guidance without a heavy support model.",
+          "/memberships/silver/",
+        ),
+        g(
+          "Copper Services",
+          "For companies that need a lower-friction entry point and a clear diagnostic before committing further.",
+          "/memberships/copper/",
+        ),
+      ],
+    },
+    {
+      title: "Program Flow",
+      steps: [
+        {
+          step: "1",
+          title: "Diagnose",
+          text: "Clarify current financial reality, readiness and immediate gaps.",
+        },
+        {
+          step: "2",
+          title: "Structure",
+          text: "Organize reporting, priorities and the right support tier.",
+        },
+        {
+          step: "3",
+          title: "Advance",
+          text: "Move into recurring support, capital preparation and decision follow-through.",
+        },
+        {
+          step: "4",
+          title: "Scale",
+          text: "Use the membership as a base for stronger growth conversations and execution rhythm.",
+        },
+      ],
+    },
+  ],
+  conversion: {
+    title: "Choose a Tier",
+    text: "Use this section to reduce hesitation for prospects who understand the offer but still need help choosing the right tier.",
+    signals: [
+      {
+        icon: "fa-ranking-star",
+        title: "Tier recommendation",
+        text: "A quick way to match business maturity with the right level of support.",
+      },
+      {
+        icon: "fa-stopwatch",
+        title: "Faster qualification",
+        text: "Helps visitors convert before they bounce between multiple tier pages.",
+      },
+      {
+        icon: "fa-hand-holding-heart",
+        title: "Lower-friction entry",
+        text: "Useful for companies that are interested but not yet sure how deep the engagement should be.",
+      },
+    ],
+    form: {
+      title: "Find the right tier",
+      text: "Tell PMI where your business is today and which decision you are trying to move forward.",
+      type: "Membership inquiry",
+      buttonLabel: "Get Recommendation",
+    },
+  },
+  cta: {
+    title: "Choose Support Level",
+    text: "This section is designed to shorten the path between visitor interest and a concrete engagement path, especially for companies that are still deciding how much support they need.",
+    actions: [a("How It Works", "/memberships/how-it-works/")],
+  },
+});
+p("memberships-how-it-works", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "memberships",
+  title: "How Membership Works",
+  description:
+    "A structured onboarding path from assessment to recurring support and capital-readiness execution.",
+  eyebrow: `${d("fa-gears")} How It Works`,
+  intro:
+    "This page is the public version of the process slides: it explains the membership journey in website language, without looking like a presentation export.",
+  glanceTitle: "The member journey",
+  glance: [
+    "Start with a practical assessment and business context review.",
+    "Move into a right-fit plan with reporting and support cadence.",
+    "Use recurring sessions and structured outputs to improve readiness over time.",
+  ],
+  actions: [
+    a("Memberships", "/memberships/"),
+    a("Contact PMI", "/contact/", !0),
+  ],
+  sections: [
+    {
+      title: "4-Step Flow",
+      steps: [
+        {
+          step: "1",
+          title: "Onboarding",
+          text: "Gather operating context, current financial status and priority decisions.",
+        },
+        {
+          step: "2",
+          title: "Diagnostic readout",
+          text: "Translate raw business information into visible risks, opportunities and immediate next steps.",
+        },
+        {
+          step: "3",
+          title: "Service cadence",
+          text: "Set the rhythm of sessions, reports and accountability points according to the selected tier.",
+        },
+        {
+          step: "4",
+          title: "Capital readiness",
+          text: "When appropriate, extend into financing preparation, materials and external-facing support.",
+        },
+      ],
+    },
+    {
+      title: "Member Outcomes",
+      cards: [
+        {
+          icon: "fa-gauge-high",
+          title: "Better visibility",
+          text: "More consistent reporting on cash, priorities, obligations and growth decisions.",
+        },
+        {
+          icon: "fa-calendar-days",
+          title: "Structured follow-through",
+          text: "A repeatable rhythm of sessions and outputs instead of one-off advisory moments.",
+        },
+        {
+          icon: "fa-arrow-trend-up",
+          title: "Scalable next steps",
+          text: "A cleaner path into financing, expansion or investor-facing preparation.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Choose Entry Tier",
+    text: "The membership model is designed to meet companies where they are, then move them into stronger operating and capital decisions.",
+    actions: [
+      a("Gold", "/memberships/gold/"),
+      a("Copper", "/memberships/copper/", !0),
+    ],
+  },
+});
+function A(t, e, i, n, o, s) {
+  p(t, {
+    title: e,
+    description: `${e} within the PMI membership model.`,
+    eyebrow: `${d("fa-medal")} ${e}`,
+    intro: i,
+    glanceTitle: "Best for",
+    glance: n,
+    actions: [
+      a("Memberships", "/memberships/"),
+      a("How It Works", "/memberships/how-it-works/", !0),
+    ],
+    sections: [
+      { title: "What is included", cards: o },
+      { title: "Delivery profile", proofs: s },
+    ],
+    cta: {
+      title: "Need Tier Guidance?",
+      text: "PMI can direct companies into the level of support that fits their maturity, urgency and capital-readiness needs.",
+      actions: [a("Contact", "/contact/")],
+    },
+  });
+}
+A(
+  "memberships-gold",
+  "Gold Services",
+  "Gold is the most hands-on tier in the public membership ladder. It is designed for companies that need recurring strategic support, stronger documentation and active movement toward financing or expansion decisions.",
+  [
+    "Companies preparing for serious capital conversations.",
+    "Management teams needing regular decision support.",
+    "Businesses that require more oversight and follow-through.",
+  ],
+  [
+    {
+      icon: "fa-folder-open",
+      title: "Readiness package",
+      text: "Deeper support on reports, assumptions, presentation quality and external-facing preparation.",
+    },
+    {
+      icon: "fa-users-gear",
+      title: "Strategic sessions",
+      text: "Recurring review sessions for priorities, risks, market moves and financing decisions.",
+    },
+    {
+      icon: "fa-list-check",
+      title: "Execution checkpoints",
+      text: "Ongoing tracking of commitments so the support model stays operational, not merely advisory.",
+    },
+  ],
+  [
+    {
+      value: "High",
+      label: "Support depth",
+      text: "Built for companies that need a more active operating rhythm.",
+    },
+    {
+      value: "Recurring",
+      label: "Engagement model",
+      text: "Designed around continuity rather than one-off deliverables.",
+    },
+    {
+      value: "Ready",
+      label: "Capital posture",
+      text: "Strongest fit when financing or expansion is near-term.",
+    },
+  ],
+);
+A(
+  "memberships-silver",
+  "Silver Services",
+  "Silver offers a balanced structure for companies that need order, better visibility and recurring guidance, but are not yet operating at the intensity required for a deeper Gold engagement.",
+  [
+    "Businesses improving control and reporting.",
+    "Teams that need periodic but not constant guidance.",
+    "Companies building toward future financing readiness.",
+  ],
+  [
+    {
+      icon: "fa-table-cells-large",
+      title: "Core reporting",
+      text: "Essential visibility across cash, priorities, obligations and operating performance.",
+    },
+    {
+      icon: "fa-compass-drafting",
+      title: "Structured guidance",
+      text: "Practical recommendations and review sessions tied to monthly or recurring decision points.",
+    },
+    {
+      icon: "fa-seedling",
+      title: "Growth preparation",
+      text: "A stable base for companies that are getting ready for more advanced support later.",
+    },
+  ],
+  [
+    {
+      value: "Balanced",
+      label: "Support depth",
+      text: "A middle tier with clear value and manageable intensity.",
+    },
+    {
+      value: "Periodic",
+      label: "Engagement model",
+      text: "Built around steady review cycles instead of constant intervention.",
+    },
+    {
+      value: "Progressive",
+      label: "Capital posture",
+      text: "Useful when financing is not immediate but preparation needs to start.",
+    },
+  ],
+);
+A(
+  "memberships-copper",
+  "Copper Services",
+  "Copper is the lightest entry tier. It gives businesses a cleaner starting point through diagnostic clarity, early structure and a path into stronger support if needed.",
+  [
+    "Businesses with limited internal structure today.",
+    "Founders needing a first diagnostic and clear next steps.",
+    "Companies not yet ready for heavier recurring support.",
+  ],
+  [
+    {
+      icon: "fa-stethoscope",
+      title: "Initial diagnostic",
+      text: "A focused review of the current situation, risks, blind spots and immediate priorities.",
+    },
+    {
+      icon: "fa-route",
+      title: "Next-step roadmap",
+      text: "A practical action path so the company knows what to fix before scaling support.",
+    },
+    {
+      icon: "fa-person-rays",
+      title: "Low-friction entry",
+      text: "An accessible way to start engaging with PMI without overcommitting too early.",
+    },
+  ],
+  [
+    {
+      value: "Entry",
+      label: "Support depth",
+      text: "A lightweight offer built for clarity and direction.",
+    },
+    {
+      value: "Foundational",
+      label: "Engagement model",
+      text: "Best used to understand readiness before selecting broader support.",
+    },
+    {
+      value: "Early",
+      label: "Capital posture",
+      text: "Ideal when the company must first organize itself before external conversations.",
+    },
+  ],
+);
+p("investors", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "investors",
+  title: "Investors",
+  description:
+    "Investor-facing content organized around screening quality, support continuity and sector-specific opportunity pathways.",
+  eyebrow: `${d("fa-handshake")} Investors`,
+  intro:
+    "The investor section is a controlled public layer for serious capital conversations. It explains how PMI filters opportunities, improves issuer readiness and supports communication without exposing confidential detail too early.",
+  glanceTitle: "What investors need here",
+  glance: [
+    "A clearer explanation of how PMI qualifies and structures opportunity flow.",
+    "Visible support processes, reporting rhythm and execution discipline after first contact.",
+    "Sector pathways that organize opportunity by investment logic instead of presentation order.",
+  ],
+  spotlight: {
+    badge: "Investor View",
+    title: "Public Qualification Layer",
+    text: "This section shows how PMI reduces noise, improves first-pass qualification and reserves confidential material for later-stage interest.",
+    tiles: [
+      {
+        icon: "fa-binoculars",
+        value: "Screening",
+        label: "Opportunity filtering",
+      },
+      {
+        icon: "fa-file-shield",
+        value: "Readiness",
+        label: "Issuer preparation",
+      },
+      {
+        icon: "fa-industry",
+        value: "Sectors",
+        label: "Mining, agro, manufacturing",
+      },
+    ],
+  },
+  actions: [
+    a("Information for Investors", "/investors/information/"),
+    a("Investor Support", "/investors/support/", !0),
+  ],
+  sections: [
+    {
+      title: "Investor Routes",
+      cards: [
+        g(
+          "Information for Investors",
+          "Readiness expectations, screening logic and PMI’s role in opportunity preparation.",
+          "/investors/information/",
+        ),
+        g(
+          "Investor Support",
+          "How onboarding, reporting cadence and follow-through work after engagement begins.",
+          "/investors/support/",
+        ),
+        g(
+          "Mining Opportunities",
+          "Mining opportunities where structure and execution credibility matter.",
+          "/investors/mining-opportunities/",
+        ),
+        g(
+          "Agro Opportunities",
+          "Agriculture opportunities shaped by growth and capital-access logic.",
+          "/investors/agro/",
+        ),
+        g(
+          "Manufacturing Opportunities",
+          "Industrial opportunities tied to scale, reporting and expansion logic.",
+          "/investors/manufacturing/",
+        ),
+      ],
+    },
+    {
+      title: "Case Outcomes Framework",
+      intro:
+        "Reusable outcome cards focused on qualification speed, trust signals and execution continuity for investor-facing routes.",
+      outcomes: [
+        {
+          icon: "fa-line-chart",
+          value: "28%",
+          title: "Faster first-pass qualification",
+          text: "Stronger screening criteria and readiness filters reduce low-probability conversations early.",
+        },
+        {
+          icon: "fa-shield",
+          value: "40%",
+          title: "Improved diligence confidence",
+          text: "Cleaner structure and reporting quality increase confidence before deeper diligence cycles.",
+        },
+        {
+          icon: "fa-exchange",
+          value: "3x",
+          title: "Higher continuity in process",
+          text: "Coordination support keeps issuers, investors and advisors aligned through mandate milestones.",
+        },
+        {
+          icon: "fa-clock-o",
+          value: "24/7",
+          title: "Persistent market visibility",
+          text: "The public layer sustains investor orientation and opportunity context between active meetings.",
+        },
+      ],
+    },
+  ],
+  conversion: {
+    title: "Open Investor Dialogue",
+    text: "For investors and strategic partners, the value is not mere access. It is a cleaner read on readiness, process quality and where PMI can improve confidence before deeper review.",
+    signals: [
+      {
+        icon: "fa-binoculars",
+        title: "Opportunity overview",
+        text: "Useful for investors who need a fast first-pass understanding before deciding whether to go deeper.",
+      },
+      {
+        icon: "fa-file-shield",
+        title: "Credibility layer",
+        text: "Makes clear that public orientation and confidential diligence material are intentionally separated.",
+      },
+      {
+        icon: "fa-arrows-spin",
+        title: "Support continuity",
+        text: "Shows how PMI supports information flow and execution continuity once engagement starts.",
+      },
+    ],
+    form: {
+      title: "Request an investor briefing",
+      text: "Use this form to signal your focus, preferred sector and the kind of opportunity discussion you want to open.",
+      type: "Investor inquiry",
+      buttonLabel: "Request Briefing",
+    },
+  },
+  cta: {
+    title: "Investor Pathway Clarity",
+    text: "This section supports orientation and qualification without turning the public site into a pseudo data room.",
+    actions: [a("Contact", "/contact/")],
+  },
+  finalCta: {
+    title: "Ready To Open A Structured Investor Dialogue?",
+    text: "PMI can guide the next step from public qualification to focused investor briefings with better readiness signals and stronger process continuity.",
+    actions: [
+      a("Request Briefing", "/contact/"),
+      a("Investor Support", "/investors/support/", !0),
+    ],
+  },
+});
+p("investors-information", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "investors",
+  title: "Information for Investors",
+  description:
+    "How PMI screens opportunities, improves issuer readiness and supports a more disciplined investor process.",
+  eyebrow: `${d("fa-circle-info")} Information for Investors`,
+  intro:
+    "This page answers the investor question quickly: what does PMI do before an opportunity reaches a deeper conversation, and how does that improve confidence?",
+  glanceTitle: "Investor-facing priorities",
+  glance: [
+    "Curated opportunities with stronger first-pass qualification.",
+    "Better-prepared issuers and cleaner decision materials.",
+    "More continuity between market intelligence, diligence and execution.",
+  ],
+  actions: [a("Support", "/investors/support/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Pre-Capital Structure",
+      cards: [
+        {
+          icon: "fa-magnifying-glass-chart",
+          title: "Opportunity screening",
+          text: "Initial qualification around business logic, maturity, documentation quality and fit for a structured capital discussion.",
+        },
+        {
+          icon: "fa-file-circle-check",
+          title: "Decision material quality",
+          text: "PMI helps make company information more coherent, more comparable and easier to evaluate.",
+        },
+        {
+          icon: "fa-arrows-to-eye",
+          title: "Execution visibility",
+          text: "The platform shows how reporting, management discipline and next-step ownership continue after first contact.",
+        },
+      ],
+    },
+    {
+      title: "Investor Process",
+      steps: [
+        {
+          step: "1",
+          title: "Orient quickly",
+          text: "Use the public layer to understand sector, opportunity type and why the conversation is relevant.",
+        },
+        {
+          step: "2",
+          title: "Assess readiness",
+          text: "Review whether the issuer appears organized enough for a serious capital process.",
+        },
+        {
+          step: "3",
+          title: "Engage selectively",
+          text: "Open deeper discussions only where the fit, information quality and mandate logic are strong enough.",
+        },
+        {
+          step: "4",
+          title: "Maintain continuity",
+          text: "Rely on PMI to support information flow, coordination and follow-through as the conversation evolves.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Improve Opportunity Flow",
+    text: "PMI aims to reduce noise at the top of the funnel and improve confidence as conversations move toward diligence and allocation.",
+    actions: [a("Mining Opportunities", "/investors/mining-opportunities/")],
+  },
+});
+p("investors-support", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "investors",
+  title: "Investor Support",
+  description:
+    "Support structures for onboarding, coordination, reporting and execution continuity across investor relationships.",
+  eyebrow: `${d("fa-life-ring")} Investor Support`,
+  intro:
+    "Investor support is where many promising conversations fail. This page explains how PMI keeps communication, ownership and reporting visible once interest moves toward diligence and mandate work.",
+  glanceTitle: "Support model",
+  glance: [
+    "Onboarding that clarifies decision context and expectations early.",
+    "Reporting rhythm that improves transparency instead of creating black boxes.",
+    "Coordination support that reduces drop-off after early investor interest.",
+  ],
+  actions: [
+    a("Investor Info", "/investors/information/"),
+    a("Contact", "/contact/", !0),
+  ],
+  sections: [
+    {
+      title: "Support Workflow",
+      steps: [
+        {
+          step: "1",
+          title: "Orientation",
+          text: "Define scope, information needs, timing expectations and the questions that matter most.",
+        },
+        {
+          step: "2",
+          title: "Coordination",
+          text: "Keep management, investors and counterparties aligned around materials, meetings and ownership.",
+        },
+        {
+          step: "3",
+          title: "Reporting",
+          text: "Maintain a cadence that improves trust, transparency and issue visibility.",
+        },
+        {
+          step: "4",
+          title: "Follow-through",
+          text: "Support continuity so investor interest is not lost to drift, weak handoffs or unclear accountability.",
+        },
+      ],
+    },
+    {
+      title: "Why Support Matters",
+      cards: [
+        {
+          icon: "fa-clock",
+          title: "Faster alignment",
+          text: "Clearer ownership and cleaner communication reduce wasted cycles after first interest appears.",
+        },
+        {
+          icon: "fa-eye",
+          title: "Better visibility",
+          text: "Investors gain a stronger view of what is happening, what is pending and where execution risk is building.",
+        },
+        {
+          icon: "fa-handshake-angle",
+          title: "Stronger continuity",
+          text: "The support layer helps preserve confidence as conversations move from exploration into real mandate work.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Strengthen Investor Cadence",
+    text: "This page explains how PMI supports capital relationships after the first conversation, where execution discipline and communication quality matter most.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+function L(t, e, i, n, o, s) {
+  p(t, {
+    title: e,
+    description: `${e} within the PMI investment platform, with emphasis on screening quality, readiness and execution visibility.`,
+    eyebrow: `${d("fa-seedling")} ${e}`,
+    intro: i,
+    glanceTitle: "Opportunity lens",
+    glance: n,
+    actions: [a("Investors", "/investors/"), a("Contact", "/contact/", !0)],
+    sections: [{ title: "Opportunity Structure", cards: o }],
+    cta: {
+      title: "Explore Opportunity Track",
+      text: "Each opportunity page is a public qualification layer designed to reduce noise early and support stronger investor conversations later.",
+      actions: [
+        a("Investor Info", "/investors/information/"),
+        a("Contact", s, !0),
+      ],
+    },
+  });
+}
+L(
+  "investors-mining-opportunities",
+  "Mining Business Opportunities",
+  "Mining is the clearest bridge between PMI’s current positioning and a disciplined investment-platform narrative. This page frames the sector around screening quality, project readiness and execution visibility rather than generic deal promotion.",
+  [
+    "Projects and operators that need structure, not only exposure to capital.",
+    "Expansion paths where documentation, milestones and execution control shape investability.",
+    "Opportunities where local operating realities matter as much as the headline growth story.",
+  ],
+  [
+    {
+      icon: "fa-industry",
+      title: "Project framing",
+      text: "Clarify stage, capital need, development logic and the dependencies that determine whether a mining opportunity is genuinely financeable.",
+    },
+    {
+      icon: "fa-helmet-safety",
+      title: "Operational context",
+      text: "Improve visibility on permitting, execution timing, counterparties and the practical realities that shape credibility.",
+    },
+    {
+      icon: "fa-chart-area",
+      title: "Milestone discipline",
+      text: "Support a clearer path from project narrative to investor communication, milestone tracking and transaction readiness.",
+    },
+  ],
+  "/contact/",
+);
+L(
+  "investors-agro",
+  "Agro Business Opportunities",
+  "Agro is one of the strongest sectors for translating growth potential into a concrete investor route. This page focuses on working-capital logic, market access and the operational realities behind scalable agribusiness opportunities.",
+  [
+    "Growth businesses that need better access to working capital and expansion funding.",
+    "Operators balancing seasonality, commercial execution and financing pressure.",
+    "Companies that become more investable when liquidity, reporting and channel logic are clearer.",
+  ],
+  [
+    {
+      icon: "fa-leaf",
+      title: "Commercial expansion",
+      text: "Align production capacity, distribution goals and capital planning so the growth story is credible to outside stakeholders.",
+    },
+    {
+      icon: "fa-money-bill-trend-up",
+      title: "Working-capital logic",
+      text: "Strengthen liquidity planning and financing choices around real operating cycles instead of reactive short-term funding decisions.",
+    },
+    {
+      icon: "fa-earth-americas",
+      title: "Market-facing readiness",
+      text: "Prepare agribusiness operators for clearer lender, investor and partner conversations as they scale into new channels.",
+    },
+  ],
+  "/contact/",
+);
+L(
+  "investors-manufacturing",
+  "Manufacturing Business Opportunities",
+  "Manufacturing turns the platform narrative into an industrial-growth route: better process visibility, stronger reporting and more disciplined expansion planning before capital is deployed.",
+  [
+    "Businesses improving operating scale, margins or installed capacity.",
+    "Teams that need better reporting and clearer justification for growth capital.",
+    "Opportunities where process discipline materially improves investor confidence.",
+  ],
+  [
+    {
+      icon: "fa-gears",
+      title: "Scale planning",
+      text: "Organize investment around process upgrades, capacity decisions and demand assumptions that can withstand external review.",
+    },
+    {
+      icon: "fa-warehouse",
+      title: "Operational clarity",
+      text: "Improve visibility on throughput, costs and where capital can realistically unlock productivity or margin gains.",
+    },
+    {
+      icon: "fa-arrow-up-right-dots",
+      title: "Expansion readiness",
+      text: "Prepare manufacturers for stronger conversations with lenders, investors and strategic partners as scale needs increase.",
+    },
+  ],
+  "/contact/",
+);
+p("sectors", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "sectors",
+  title: "Sectors",
+  description:
+    "Sector pages organize PMI’s investment platform around vertical contexts where readiness, capital logic and execution support matter most.",
+  eyebrow: `${d("fa-layer-group")} Sectors`,
+  intro:
+    "The sector section gives visitors a faster way to understand where PMI can add value. It shows how the platform applies its logic in verticals with real capital, operating and diligence complexity.",
+  glanceTitle: "Current sector focus",
+  glance: [
+    "Mining as the strongest bridge between project readiness and investor scrutiny.",
+    "Agriculture as a sector where liquidity timing and market access shape outcomes.",
+    "Manufacturing as a route where operating visibility improves expansion quality.",
+  ],
+  actions: [
+    a("Mining", "/sectors/mining/"),
+    a("Agriculture", "/sectors/agro/", !0),
+  ],
+  sections: [
+    {
+      title: "Sector Routes",
+      cards: [
+        g(
+          "Mining",
+          "Project framing, operating credibility and capital readiness in a complex execution environment.",
+          "/sectors/mining/",
+        ),
+        g(
+          "Agriculture",
+          "Working-capital pressure, commercial expansion and seasonal operating discipline.",
+          "/sectors/agro/",
+        ),
+        g(
+          "Manufacturing",
+          "Process visibility, scale planning and stronger investor-facing readiness.",
+          "/sectors/manufacturing/",
+        ),
+      ],
+    },
+  ],
+  cta: {
+    title: "Use Sectors for Decisions",
+    text: "This structure helps visitors identify the right operating context before they move into services, investor information or a direct conversation.",
+    actions: [a("Resources", "/resources/")],
+  },
+});
+function $(t, e, i, n, o) {
+  p(t, {
+    title: e,
+    description: `${e} sector focus for PMI Investment, framed around capital readiness, operating discipline and strategic execution.`,
+    eyebrow: `${d("fa-location-dot")} ${e}`,
+    intro: i,
+    glanceTitle: "Sector priorities",
+    glance: n,
+    actions: [a("Sectors", "/sectors/"), a("Contact", "/contact/", !0)],
+    sections: [{ title: "PMI Value by Sector", cards: o }],
+    cta: {
+      title: "Need Sector Guidance?",
+      text: "Each sector page is built to show where PMI can improve decision quality, capital readiness and execution alignment in that vertical.",
+      actions: [a("Contact", "/contact/")],
+    },
+  });
+}
+$(
+  "sectors-mining",
+  "Mining",
+  "Mining is the clearest vertical for showing how PMI supports structured growth conversations. This page frames the sector around project readiness, milestone discipline and the operating realities investors need to understand early.",
+  [
+    "Project readiness and execution visibility matter as much as the capital request itself.",
+    "Growth decisions need tighter alignment between the operational path and the financing story.",
+    "Investability improves when milestones, documentation and risk framing are more disciplined.",
+  ],
+  [
+    {
+      icon: "fa-mountain",
+      title: "Project positioning",
+      text: "Sharpen the framing of projects, operators and development pathways before wider investor engagement begins.",
+    },
+    {
+      icon: "fa-helmet-un",
+      title: "Execution awareness",
+      text: "Build a more grounded view of timing, dependencies and the operational factors that shape mining credibility.",
+    },
+    {
+      icon: "fa-signal",
+      title: "Capital readiness",
+      text: "Prepare stronger materials, planning logic and communication for lenders, investors and strategic partners.",
+    },
+  ],
+);
+$(
+  "sectors-agro",
+  "Agriculture",
+  "Agriculture is a natural fit for the platform narrative because capital timing, market access and operating discipline are tightly connected. This page explains where PMI can help make agribusiness growth more financeable and more credible.",
+  [
+    "Seasonality and liquidity timing have direct impact on decision quality.",
+    "Market access and operating visibility matter before scale capital can be deployed well.",
+    "Many businesses become more investable when reporting and capital logic are better structured.",
+  ],
+  [
+    {
+      icon: "fa-tractor",
+      title: "Growth planning",
+      text: "Translate production potential into clearer commercial priorities, channel choices and funding needs.",
+    },
+    {
+      icon: "fa-droplet",
+      title: "Liquidity structure",
+      text: "Support timing-sensitive cash and financing decisions tied to real harvesting, inventory and sales cycles.",
+    },
+    {
+      icon: "fa-shop",
+      title: "Market positioning",
+      text: "Improve how agribusiness operators present their route to lenders, investors and distribution partners.",
+    },
+  ],
+);
+$(
+  "sectors-manufacturing",
+  "Manufacturing",
+  "Manufacturing businesses often sit between operational complexity and growth ambition. This page shows where PMI can improve expansion quality through better process visibility, staged scale planning and stronger financing logic.",
+  [
+    "Capacity decisions need stronger financial and operating visibility.",
+    "Process improvements can materially improve investability and margin quality.",
+    "Capital conversations land better when the operating logic behind expansion is clear.",
+  ],
+  [
+    {
+      icon: "fa-microchip",
+      title: "Operational improvement",
+      text: "Identify where process discipline, reporting and cost visibility can materially strengthen growth decisions.",
+    },
+    {
+      icon: "fa-boxes-stacked",
+      title: "Scale sequencing",
+      text: "Support staged expansion rather than undisciplined leaps into larger cost or capacity commitments.",
+    },
+    {
+      icon: "fa-file-invoice-dollar",
+      title: "Readiness for funding",
+      text: "Prepare stronger business material for lenders, investors and strategic counterparties evaluating expansion.",
+    },
+  ],
+);
+p("events", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "events",
+  title: "Events",
+  description:
+    "Event pages create a public layer for briefings, sector sessions and capital-focused convenings that can qualify interest and extend platform visibility.",
+  eyebrow: `${d("fa-calendar-days")} Events`,
+  intro:
+    "Events are part of PMI’s platform strategy, not decorative marketing pages. They create a structured way to publish briefings, sector sessions and capital-oriented conversations that qualify leads and deepen trust.",
+  glanceTitle: "Event structure",
+  glance: [
+    "International briefings for cross-border context and partner visibility.",
+    "Financial sessions focused on capital structure, readiness and investor education.",
+    "Mining roundtables and sector-specific convenings tied to real opportunity themes.",
+  ],
+  actions: [
+    a("International", "/events/international/"),
+    a("Financial", "/events/financial/", !0),
+  ],
+  sections: [
+    {
+      title: "Event Routes",
+      cards: [
+        g(
+          "International",
+          "Cross-border briefings and partner-facing sessions around expansion and investment.",
+          "/events/international/",
+        ),
+        g(
+          "Financial",
+          "Sessions centered on capital access, readiness and funding structures.",
+          "/events/financial/",
+        ),
+        g(
+          "Mining",
+          "Industry-specific meetings and opportunity discussions with a mining focus.",
+          "/events/mining/",
+        ),
+      ],
+    },
+  ],
+  cta: {
+    title: "Events with Clear Purpose",
+    text: "These pages can evolve into registration, recap and lead-generation routes that reinforce PMI’s market and investor positioning.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+function O(t, e, i, n, o) {
+  p(t, {
+    title: e,
+    description: `${e} event track for PMI Investment, designed to support briefing, education and structured follow-up.`,
+    eyebrow: `${d("fa-bullhorn")} ${e}`,
+    intro: i,
+    glanceTitle: "What these sessions cover",
+    glance: n,
+    actions: [a("Events", "/events/"), a("Contact", "/contact/", !0)],
+    sections: [{ title: "Event Formats", cards: o }],
+    cta: {
+      title: "Start Event Program",
+      text: "This route is structured to support future event publishing, registration and recap content without needing a redesign.",
+      actions: [a("Contact", "/contact/")],
+    },
+  });
+}
+O(
+  "events-international",
+  "International",
+  "International events are the natural place to publish PMI’s cross-border market-opening narrative and connect it to future briefings, investor sessions and partner conversations with regional or global audiences.",
+  [
+    "Cross-border opportunity briefings.",
+    "Market-opening and expansion sessions.",
+    "Partner-facing updates for regional and global audiences.",
+  ],
+  [
+    {
+      icon: "fa-earth-americas",
+      title: "Market briefings",
+      text: "Short-format sessions on Peru-facing growth themes, access barriers and the commercial context external audiences need first.",
+    },
+    {
+      icon: "fa-user-group",
+      title: "Partner sessions",
+      text: "Convenings designed for ecosystem mapping, qualified introductions and structured follow-up afterward.",
+    },
+    {
+      icon: "fa-book-open",
+      title: "Recap publishing",
+      text: "A route ready for post-event summaries, recordings and follow-up materials that extend the value of each session.",
+    },
+  ],
+);
+O(
+  "events-financial",
+  "Financial",
+  "Financial events give PMI a place to organize webinars, briefings and workshops around capital structure, readiness and investor communication for issuers and partners that need education before action.",
+  [
+    "Capital-readiness workshops.",
+    "Funding structure explainers.",
+    "Finance sessions for growth-stage operators.",
+  ],
+  [
+    {
+      icon: "fa-chart-line",
+      title: "Capital sessions",
+      text: "Focused explainers on how to prepare for debt, equity or blended funding conversations with more credibility.",
+    },
+    {
+      icon: "fa-file-circle-question",
+      title: "Readiness workshops",
+      text: "Practical sessions on reporting, documentation and the financing gaps that most often delay investor confidence.",
+    },
+    {
+      icon: "fa-comments",
+      title: "Q&A formats",
+      text: "A route to host recurring briefings and turn recurring questions into reusable guidance content later.",
+    },
+  ],
+);
+O(
+  "events-mining",
+  "Mining",
+  "Mining events can anchor sector-specific roundtables, investor briefings and operator discussions that fit PMI’s strongest current vertical narrative and help build credibility through repeated market presence.",
+  [
+    "Mining-focused growth and capital conversations.",
+    "Opportunity roundtables and operator briefings.",
+    "Sector-facing sessions that can later host agenda and registration blocks.",
+  ],
+  [
+    {
+      icon: "fa-hill-rockslide",
+      title: "Sector roundtables",
+      text: "A page ready for future invite-only or public mining forums built around real sector issues, not generic promotion.",
+    },
+    {
+      icon: "fa-hard-hat",
+      title: "Operator briefings",
+      text: "A route for practical sessions focused on project readiness, execution risk and capital logic.",
+    },
+    {
+      icon: "fa-network-wired",
+      title: "Ecosystem visibility",
+      text: "A place to connect investors, operators and partners around shared mining themes and next-step conversations.",
+    },
+  ],
+);
+p("resources", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "resources",
+  title: "Resources",
+  description:
+    "Resources organize market-facing knowledge into public pages instead of leaving it embedded inside presentation slides.",
+  eyebrow: `${d("fa-book-open-reader")} Resources`,
+  intro:
+    "Resources turns presentation content into a public knowledge layer. It gives PMI a place to publish insight-led content before visitors engage directly.",
+  glanceTitle: "Resource pillars",
+  glance: [
+    "Why capital readiness should start before the pitch deck is shared.",
+    "How better process design improves issuer and investor outcomes.",
+    "Where technology and reporting make advisory more scalable and trustworthy.",
+    "A stronger editorial base for guides, reports and public thought leadership.",
+  ],
+  spotlight: {
+    badge: "Editorial Layer",
+    title: "Context first, commercial routing second",
+    text: "The resources hub works as a knowledge surface for market briefings and insight-led qualification rather than a leftover slide appendix.",
+    tiles: [
+      {
+        icon: "fa-clipboard-list",
+        value: "Readiness",
+        label: "Preparation themes",
+      },
+      {
+        icon: "fa-chart-simple",
+        value: "Market",
+        label: "Context and signals",
+      },
+      { icon: "fa-compass", value: "Routing", label: "Guided next steps" },
+    ],
+  },
+  actions: [
+    a("Insights", "/resources/insights/"),
+    a("Market", "/resources/peruvian-market/", !0),
+  ],
+  sections: [
+    {
+      title: "Resource Routes",
+      cards: [
+        g(
+          "Peruvian Market",
+          "Macro and business context on financing gaps, growth opportunity and expansion conditions in Peru.",
+          "/resources/peruvian-market/",
+        ),
+        g(
+          "Insights",
+          "Content on readiness, capital structuring, execution quality and scaling themes.",
+          "/resources/insights/",
+        ),
+        g(
+          "Prototype PRD",
+          "Requirements summary for the static prototype architecture, route model and build workflow.",
+          "/resources/prd/",
+        ),
+      ],
+    },
+    {
+      title: "Editorial Directions",
+      cards: [
+        {
+          icon: "fa-clipboard-list",
+          title: "Readiness insights",
+          text: "Explain why diagnostics, reporting quality and disciplined preparation materially improve capital outcomes.",
+        },
+        {
+          icon: "fa-robot",
+          title: "Platform and technology insights",
+          text: "Explore how workflow design, data visibility and digital coordination support a scalable investment platform.",
+        },
+        {
+          icon: "fa-wave-square",
+          title: "Execution insights",
+          text: "Publish practical takes on accountability, mandate management and what keeps deals from stalling.",
+        },
+      ],
+    },
+    {
+      title: "High-Value Tracks",
+      proofs: [
+        {
+          value: "01",
+          label: "Investor readiness",
+          text: "Content that helps founders and operators understand what investors expect before deeper engagement.",
+        },
+        {
+          value: "02",
+          label: "Capital process design",
+          text: "Articles on sequencing, information flow and why many raises fail operationally rather than strategically.",
+        },
+        {
+          value: "03",
+          label: "Peru opportunity signals",
+          text: "Insight that helps external audiences understand where PMI sees traction, friction and near-term growth potential.",
+        },
+      ],
+    },
+  ],
+  conversion: {
+    title: "From Insight to Dialogue",
+    text: "Resources work best when they help visitors move from orientation to action. This block converts readers who need more than self-serve context.",
+    signals: [
+      {
+        icon: "fa-chart-simple",
+        title: "Market briefing",
+        text: "For visitors who want a more directed explanation of the market context.",
+      },
+      {
+        icon: "fa-pen-ruler",
+        title: "Content-led qualification",
+        text: "Useful when readers are not ready for a service sale but are ready for a guided conversation.",
+      },
+      {
+        icon: "fa-compass",
+        title: "Next-step guidance",
+        text: "Helps route readers into services, sectors or investor pages based on what they read.",
+      },
+    ],
+    form: {
+      title: "Request a market briefing",
+      text: "Leave a short note on the topic you want to discuss and PMI can suggest the best next page or conversation path.",
+      type: "Resource inquiry",
+      buttonLabel: "Request Briefing",
+    },
+  },
+  cta: {
+    title: "Build Thought Leadership",
+    text: "The resources section gives PMI a place to publish context, analysis and practical guidance without overloading service or investor pages.",
+    actions: [a("Contact", "/contact/")],
+  },
+});
+p("resources-peruvian-market", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "resources",
+  title: "Peruvian Market",
+  description:
+    "An overview of capital-access conditions, business constraints and growth opportunity in Peru.",
+  eyebrow: `${d("fa-map")} Peruvian Market`,
+  intro:
+    "This page captures the strongest macro and SME access material from the deck, but translates it into a public market-context page rather than a pitch slide.",
+  glanceTitle: "Why the market matters",
+  glance: [
+    "Large financing gaps create space for better structuring and support.",
+    "Many growth businesses still lack reporting clarity and capital readiness.",
+    "Opportunity is strong where advisory quality meets practical execution needs.",
+  ],
+  actions: [
+    a("Resources", "/resources/"),
+    a("Insights", "/resources/insights/", !0),
+  ],
+  sections: [
+    {
+      title: "Market signals",
+      proofs: [
+        {
+          value: "94%",
+          label: "Access challenge",
+          text: "The deck emphasizes how many smaller businesses remain outside formal financing pathways.",
+        },
+        {
+          value: "$8B",
+          label: "Financing gap",
+          text: "The public site can use this as context for why structured capital support matters.",
+        },
+        {
+          value: "2.2M",
+          label: "Enterprise base",
+          text: "Peru’s business landscape creates a large need for better advisory and scalable readiness support.",
+        },
+      ],
+    },
+    {
+      title: "Visitor Takeaways",
+      body: "The market page should orient, not overwhelm. Its job is to show that the need is real, the opportunity is significant and PMI’s service model responds to a visible structural gap.",
+    },
+  ],
+  cta: {
+    title: "Need Clear Peru Market View?",
+    text: "Use this page as a public anchor for market context, then move visitors into services, sectors or investor information.",
+    actions: [a("Sectors", "/sectors/")],
+  },
+});
+p("resources-insights", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "resources",
+  title: "Insights",
+  description:
+    "Public-facing insight pages around capital readiness, scaling discipline and execution quality.",
+  eyebrow: `${d("fa-lightbulb")} Insights`,
+  intro:
+    "The deck contains a lot of strong interpretive material. This page turns that into a proper insight hub for public content, future articles and structured thought leadership.",
+  glanceTitle: "Insight themes",
+  glance: [
+    "Capital readiness before outreach begins.",
+    "Scalable advisory and operating discipline.",
+    "How technology, structure and follow-through reduce friction.",
+  ],
+  actions: [a("Resources", "/resources/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Editorial directions already available",
+      cards: [
+        {
+          icon: "fa-clipboard-list",
+          title: "Readiness insights",
+          text: "Content on diagnostics, reporting gaps and why fragmented preparation weakens growth decisions.",
+        },
+        {
+          icon: "fa-robot",
+          title: "Scalability insights",
+          text: "Public discussion of how digital systems and structured workflows improve advisory scale.",
+        },
+        {
+          icon: "fa-wave-square",
+          title: "Execution insights",
+          text: "Short explainers on follow-through, accountability and what turns advisory into real progress.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Build Content Layer",
+    text: "Insights is where PMI can continue publishing without forcing every piece of thinking into a service page.",
+    actions: [a("Market", "/resources/peruvian-market/")],
+  },
+});
+p("resources-prd", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "resources",
+  title: "Prototype PRD",
+  description: "Project requirements for the PMI static prototype.",
+  eyebrow: `${d("fa-file-lines")} Product Requirements`,
+  intro:
+    "This page turns the repository PRD into a browsable prototype artifact. It summarizes what the static PMI prototype is supposed to include, how the route model works and what the build pipeline is expected to guarantee.",
+  glanceTitle: "PRD focus",
+  glance: [
+    "Static-site replacement for fragile exported WordPress pages.",
+    "Clean route structure with shared navigation and reusable components.",
+    "Build and deployment flow centered on validated dist output.",
+  ],
+  actions: [a("Resources", "/resources/"), a("Contact", "/contact/", !0)],
+  sections: [
+    {
+      title: "Prototype Scope",
+      cards: [
+        {
+          icon: "fa-house",
+          title: "Core page families",
+          text: "The prototype must maintain home, services, portfolio, consultoria, company, memberships, investors, sectors, events, resources and contact sections.",
+        },
+        {
+          icon: "fa-route",
+          title: "Clean route model",
+          text: "Visitors should be able to use stable public paths such as /, /services/, /portfolio/, /resources/ and other direct section URLs.",
+        },
+        {
+          icon: "fa-layer-group",
+          title: "Shared structure",
+          text: "Header, footer, styles and modular JavaScript should support page reuse rather than page-by-page duplication.",
+        },
+      ],
+    },
+    {
+      title: "Operational Flow",
+      steps: [
+        {
+          step: "1",
+          title: "Build all HTML entries",
+          text: "Vite should collect index.html files across src and emit them into dist as a multi-page static build.",
+        },
+        {
+          step: "2",
+          title: "Preserve link integrity",
+          text: "The deployment preparation flow should validate required pages, internal links and emitted assets before release.",
+        },
+        {
+          step: "3",
+          title: "Preview production output",
+          text: "The team should be able to serve dist locally and review the generated site before publishing.",
+        },
+        {
+          step: "4",
+          title: "Extend safely",
+          text: "New pages should fit the same route, component and validation model instead of bypassing it.",
+        },
+      ],
+    },
+    {
+      title: "Current Priorities",
+      proofs: [
+        {
+          value: "25",
+          label: "Functional requirements",
+          text: "The repository PRD currently defines twenty-five functional requirements for the prototype.",
+        },
+        {
+          value: "7+",
+          label: "Major section groups",
+          text: "The prototype already spans multiple top-level content families beyond the original migrated home and services pages.",
+        },
+        {
+          value: "1 flow",
+          label: "Deploy discipline",
+          text: "Clean build, validation and dist preview are treated as part of the product workflow, not an afterthought.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    title: "Use PRD as Guardrail",
+    text: "When new pages or routes are added, this PRD should stay aligned with the actual prototype so the site structure does not drift away from documented intent.",
+    actions: [a("Resources", "/resources/"), a("Home", "/", !0)],
+  },
+});
+p("contact", {
+  heroBg: "/images/web/header/exploracion-mienra%20(1).jpeg",
+  theme: "contact",
+  title: "Contact PMI",
+  description:
+    "Contact PMI Investment to discuss services, memberships, investor pathways or sector-specific opportunities.",
+  eyebrow: `${d("fa-paper-plane")} Contact PMI`,
+  intro:
+    "This page consolidates the public next step for all the new routes created from the deck: services, memberships, investors, sectors, resources and company pages.",
+  glanceTitle: "Best reasons to reach out",
+  glance: [
+    "You need help preparing for capital access or market expansion.",
+    "You want to understand which membership or support model fits best.",
+    "You are exploring a sector or investor pathway and want a direct conversation.",
+  ],
+  spotlight: {
+    badge: "Conversion Hub",
+    title: "One shared entry point across the new site architecture",
+    text: "Contact now works as the common routing layer for company, services, memberships, investors, sectors and resources, keeping conversion logic consistent across the prototype.",
+    tiles: [
+      { icon: "fa-paper-plane", value: "1 Form", label: "Shared intake point" },
+      {
+        icon: "fa-diagram-next",
+        value: "6 Tracks",
+        label: "Routed into the right section",
+      },
+      {
+        icon: "fa-comments",
+        value: "Fast",
+        label: "Lower-friction first contact",
+      },
+    ],
+  },
+  actions: [a("Services", "/services/"), a("Memberships", "/memberships/", !0)],
+  sections: [
+    {
+      title: "Before You Contact PMI",
+      cards: [
+        {
+          icon: "fa-building",
+          title: "Business context",
+          text: "A short description of the company, sector and the decision you are trying to move forward.",
+        },
+        {
+          icon: "fa-money-check-dollar",
+          title: "Capital need",
+          text: "If relevant, the kind of financing, timing or growth objective currently on the table.",
+        },
+        {
+          icon: "fa-list",
+          title: "Current constraints",
+          text: "The reporting, market, documentation or execution issues that are making progress harder.",
+        },
+      ],
+    },
+    {
+      title: "Next Steps",
+      steps: [
+        {
+          step: "1",
+          title: "Initial review",
+          text: "PMI reviews your inquiry and identifies the most relevant route or support model.",
+        },
+        {
+          step: "2",
+          title: "Fit conversation",
+          text: "A follow-up discussion clarifies urgency, readiness and likely next steps.",
+        },
+        {
+          step: "3",
+          title: "Recommended path",
+          text: "You are directed toward the most relevant service, membership tier or strategic workstream.",
+        },
+        {
+          step: "4",
+          title: "Execution start",
+          text: "Once scope is clear, the work can move into a practical engagement structure.",
+        },
+      ],
+    },
+  ],
+  conversion: {
+    title: "Send a direct inquiry",
+    text: "This form is the shared conversion point for the new content architecture. It captures intent cleanly and keeps the next step simple.",
+    signals: [
+      {
+        icon: "fa-arrow-up-right-dots",
+        title: "Growth and capital",
+        text: "For companies exploring market expansion, capital readiness or investor-facing support.",
+      },
+      {
+        icon: "fa-crown",
+        title: "Membership support",
+        text: "For visitors who want help selecting the right ongoing support model.",
+      },
+      {
+        icon: "fa-users-viewfinder",
+        title: "Investor and sector inquiry",
+        text: "For partners, investors or sector-specific visitors who need guidance on where to begin.",
+      },
+    ],
+    form: {
+      title: "Tell PMI what you need",
+      text: "Leave a short message and PMI can route your request into the right workstream.",
+      type: "General inquiry",
+      buttonLabel: "Send Inquiry",
+    },
+  },
+  cta: {
+    title: "Move from Narrative to Action",
+    text: "This contact route becomes the common next step across the newly integrated company, investor, membership, sector and resource pages.",
+    actions: [a("Services", "/services/"), a("Investors", "/investors/", !0)],
+  },
+});
+function r(t) {
+  return String(t)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+function T(t = []) {
+  return t.length
+    ? `<div class="pmi-content-actions">${t.map((e) => `<a class="pmi-content-button${e.secondary ? " pmi-content-button-secondary" : ""}" href="${r(e.href)}">${r(e.label)}</a>`).join("")}</div>`
+    : "";
+}
+function G(t) {
+  if (!t) return "";
+  const e = (t.tiles || [])
+    .map(
+      (i) =>
+        `<article class="pmi-content-spotlight-tile"><div class="pmi-content-spotlight-icon"><i class="fas ${r(i.icon)}"></i></div><div><strong>${r(i.value)}</strong><span>${r(i.label)}</span></div></article>`,
+    )
+    .join("");
+  return `<div class="pmi-content-spotlight"><span class="pmi-content-spotlight-badge">${r(t.badge)}</span><h3>${r(t.title)}</h3><p>${r(t.text)}</p><div class="pmi-content-spotlight-grid">${e}</div></div>`;
+}
+function U(t = []) {
+  return t.length
+    ? `<div class="pmi-content-card-grid">${t
+        .map((e) => {
+          const i = e.icon
+              ? `<div class="pmi-content-icon"><i class="fas ${r(e.icon)}"></i></div>`
+              : "",
+            n = e.href
+              ? `<a class="pmi-content-link-label" href="${r(e.href)}">${r(e.linkLabel || "Learn more")} <i class="fas fa-arrow-right"></i></a>`
+              : "";
+          return `<article class="pmi-content-card">${i}<h3>${r(e.title)}</h3><p>${r(e.text)}</p>${n}</article>`;
+        })
+        .join("")}</div>`
+    : "";
+}
+function Y(t = []) {
+  return t.length
+    ? `<div class="pmi-content-proof-grid">${t.map((e) => `<article class="pmi-content-proof"><strong>${r(e.value)}</strong><span>${r(e.label)}</span><p>${r(e.text)}</p></article>`).join("")}</div>`
+    : "";
+}
+function _(t = []) {
+  return t.length
+    ? `<div class="pmi-content-step-grid">${t.map((e) => `<article class="pmi-content-step"><div class="pmi-content-step-number">${r(e.step)}</div><h3>${r(e.title)}</h3><p>${r(e.text)}</p></article>`).join("")}</div>`
+    : "";
+}
+function D(t, e, i = []) {
+  return i.length
+    ? `<section class="pmi-reuse-outcomes"><div class="pmi-container"><h2 class="pmi-reuse-outcomes-title">${r(t)}</h2>${e ? `<p class="pmi-reuse-outcomes-intro">${r(e)}</p>` : ""}<div class="pmi-reuse-outcomes-grid">${i.map((n) => `<article class="pmi-reuse-outcome-card"><div class="pmi-reuse-outcome-kpi"><i class="fas ${r(n.icon)}"></i>${r(n.value)}</div><h3>${r(n.title)}</h3><p>${r(n.text)}</p></article>`).join("")}</div></div></section>`
+    : "";
+}
+function K(t) {
+  const e = t.body
+      ? `<div class="pmi-content-panel"><h2 class="pmi-content-section-title">${r(t.title)}</h2><p>${r(t.body)}</p></div>`
+      : "",
+    i = t.cards
+      ? `<div><h2 class="pmi-content-section-title">${r(t.title)}</h2>${U(t.cards)}</div>`
+      : "",
+    n = t.proofs
+      ? `<div><h2 class="pmi-content-section-title">${r(t.title)}</h2>${Y(t.proofs)}</div>`
+      : "",
+    o = t.steps
+      ? `<div><h2 class="pmi-content-section-title">${r(t.title)}</h2>${_(t.steps)}</div>`
+      : "",
+    s = t.outcomes ? D(t.title, t.intro, t.outcomes) : "";
+  return (
+    s ||
+    `<section class="pmi-content-section"><div class="pmi-container">${e || i || n || o}</div></section>`
+  );
+}
+function J(t) {
+  return t
+    ? `<section class="pmi-reuse-final-cta"><div class="pmi-container"><div class="pmi-reuse-final-cta-inner"><h2>${r(t.title)}</h2><p>${r(t.text)}</p><div class="pmi-reuse-final-cta-actions">${T(t.actions)}</div></div></div></section>`
+    : "";
+}
+function Q(t, e) {
+  if (!t) return "";
+  const i = t.signals
+    .map(
+      (n) =>
+        `<article class="pmi-content-signal"><div class="pmi-content-icon"><i class="fas ${r(n.icon)}"></i></div><div><h3>${r(n.title)}</h3><p>${r(n.text)}</p></div></article>`,
+    )
+    .join("");
+  return `<section class="pmi-content-section"><div class="pmi-container"><div class="pmi-content-conversion"><div class="pmi-content-conversion-panel"><h2>${r(t.title)}</h2><p>${r(t.text)}</p><div class="pmi-content-signal-list">${i}</div></div><div class="pmi-content-form-wrap"><h2>${r(t.form.title)}</h2><p>${r(t.form.text)}</p><form class="pmi-form pmi-content-form-grid"><input type="hidden" name="page" value="${r(e)}"><input type="hidden" name="inquiryType" value="${r(t.form.type)}"><div class="pmi-form-group"><label for="content-name">Full Name</label><input id="content-name" name="fullName" type="text" placeholder="Your name" required></div><div class="pmi-form-group"><label for="content-email">Email</label><input id="content-email" name="email" type="email" placeholder="your@email.com" required></div><div class="pmi-form-group"><label for="content-focus">Area of Interest</label><select id="content-focus" name="focus"><option value="">Select one</option><option value="services">Services</option><option value="memberships">Memberships</option><option value="investors">Investors</option><option value="sectors">Sectors</option><option value="resources">Resources</option><option value="company">Company</option></select></div><div class="pmi-form-group"><label for="content-company">Company</label><input id="content-company" name="company" type="text" placeholder="Company or organization"></div><div class="pmi-form-group pmi-form-group-full"><label for="content-message">Message</label><textarea id="content-message" name="message" rows="5" placeholder="Tell PMI what you want to discuss" required></textarea></div><div class="pmi-form-group pmi-form-group-full"><button class="pmi-content-button" type="submit">${r(t.form.buttonLabel)}</button><p class="pmi-content-form-note">The current prototype simulates successful delivery and is ready for backend wiring later.</p></div></form></div></div></div></section>`;
+}
+function X(t) {
+  const e = t.theme || "default",
+    i = t.finalCta
+      ? J(t.finalCta)
+      : `<section class="pmi-content-section"><div class="pmi-container"><div class="pmi-content-cta"><h2>${r(t.cta.title)}</h2><p>${r(t.cta.text)}</p>${T(t.cta.actions)}</div></div></section>`,
+    n = t.heroBg
+      ? `style="background-image: url('${r(t.heroBg)}'); background-size: cover; background-position: center; position: relative;"`
+      : "";
+  return `
+    <section class="pmi-content-hero pmi-content-hero-${r(e)}" ${n}>
+      ${t.heroBg ? '<div style="position:absolute;inset:0;background:rgba(0,0,0,0.45);z-index:0;"></div>' : ""}
+      <div class="pmi-container" style="${t.heroBg ? "position:relative;z-index:1;" : ""}">
+        <div class="pmi-content-hero-grid">
+          <div>
+            <span class="pmi-content-eyebrow">${t.eyebrow}</span>
+            <h1 class="pmi-content-title">${r(t.title)}</h1>
+            <p class="pmi-content-lead">${r(t.intro)}</p>
+            ${T(t.actions)}
+          </div>
+        </div>
+      </div>
+    </section>
+    ${t.sections.map(K).join("")}
+    ${Q(t.conversion, t.title)}
+    ${i}
+  `;
+}
+function F() {
+  const t = document.getElementById("pmi-content-page"),
+    e = document.body.dataset.contentPage;
+  if (!t || !e || !E[e]) return;
+  const i = E[e],
+    n = i.theme || e.split("-")[0] || "default";
+  ((document.body.className = document.body.className
+    .split(" ")
+    .filter((s) => s && !s.startsWith("pmi-content-theme-"))
+    .join(" ")),
+    document.body.classList.add(`pmi-content-theme-${n}`),
+    (t.innerHTML = X(i)),
+    (document.title = `${i.title} | PMI Investment S.A.C`));
+  const o = document.querySelector('meta[name="description"]');
+  o && o.setAttribute("content", i.description);
+}
+document.readyState === "loading"
+  ? document.addEventListener("DOMContentLoaded", F)
+  : F();
+function Z() {
+  console.log(
+    "[PMI Home] setupHomeStats() - Inicializando animación de contadores",
+  );
+  const t = document.querySelectorAll(".pmi-home-stat-number");
+  if (!t.length) {
+    console.log("[PMI Home] No se encontraron contadores");
+    return;
+  }
+  console.log(`[PMI Home] Encontrados ${t.length} contadores`);
+  const e = () => {
+      (console.log("[PMI Home] animateCounters() - Iniciando animación"),
+        t.forEach((n) => {
+          const o = parseInt(n.getAttribute("data-count"), 10),
+            c = o / (2e3 / 16);
+          let l = 0;
+          const h = () => {
+            ((l += c),
+              l < o
+                ? ((n.textContent = Math.floor(l)), requestAnimationFrame(h))
+                : ((n.textContent = o),
+                  console.log(`[PMI Home] Contador completado: ${o}`)));
+          };
+          h();
+        }));
+    },
+    i = document.querySelector(".pmi-home-stats");
+  if (i) {
+    console.log(
+      "[PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver",
+    );
+    const n = new IntersectionObserver(
+      (o) => {
+        o.forEach((s) => {
+          (console.log(
+            `[PMI Home] IntersectionObserver: isIntersecting = ${s.isIntersecting}`,
+          ),
+            s.isIntersecting &&
+              (e(),
+              n.disconnect(),
+              console.log(
+                "[PMI Home] Observer desconectado después de activación",
+              )));
+        });
+      },
+      { threshold: 0.4 },
+    );
+    (n.observe(i),
+      console.log(
+        "[PMI Home] Observer configurado para sección de estadísticas",
+      ));
+  } else console.log("[PMI Home] No se encontró la sección .pmi-home-stats");
+}
+function ee() {
+  console.log(
+    "[PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel",
+  );
+  const t = document.querySelector(".pmi-home-slider");
+  if (!t) {
+    console.log("[PMI Home] No se encontró el carrusel .pmi-home-slider");
+    return;
+  }
+  const e = t.querySelectorAll(".pmi-home-slide"),
+    i = t.querySelector(".pmi-home-slider-prev"),
+    n = t.querySelector(".pmi-home-slider-next"),
+    o = t.querySelectorAll(".pmi-home-slider-dot");
+  let s = 0;
+  console.log(
+    `[PMI Home] Carrusel encontrado: ${e.length} slides, ${o.length} dots`,
+  );
+  const c = (l) => {
+    (console.log(`[PMI Home] showSlide(${l}) - Cambiando a slide ${l + 1}`),
+      e.forEach((h) => h.classList.remove("active")),
+      o.forEach((h) => h.classList.remove("active")),
+      e[l].classList.add("active"),
+      o[l].classList.add("active"),
+      (s = l));
+  };
+  (i &&
+    (i.addEventListener("click", () => {
+      (console.log("[PMI Home] Botón anterior clickeado"),
+        c((s - 1 + e.length) % e.length));
+    }),
+    console.log("[PMI Home] Botón anterior configurado")),
+    n &&
+      (n.addEventListener("click", () => {
+        (console.log("[PMI Home] Botón siguiente clickeado"),
+          c((s + 1) % e.length));
+      }),
+      console.log("[PMI Home] Botón siguiente configurado")),
+    o.forEach((l, h) => {
+      l.addEventListener("click", () => {
+        (console.log(`[PMI Home] Dot ${h} clickeado`), c(h));
+      });
+    }),
+    console.log("[PMI Home] Dots configurados"),
+    t.getAttribute("data-autoplay") === "true"
+      ? (console.log("[PMI Home] Autoplay activado (5000ms)"),
+        setInterval(() => {
+          (console.log("[PMI Home] Autoplay: Cambiando slide automáticamente"),
+            c((s + 1) % e.length));
+        }, 5e3))
+      : console.log("[PMI Home] Autoplay desactivado"),
+    console.log("[PMI Home] Carrusel configurado exitosamente"));
+}
+function te() {
+  console.log("[PMI Home] setupHomeContactForm() - Configurando formulario");
+  const t = document.getElementById("homeContactForm");
+  if (!t) {
+    console.log("[PMI Home] No se encontró el formulario #homeContactForm");
+    return;
+  }
+  (console.log("[PMI Home] Formulario encontrado, configurando evento submit"),
+    t.addEventListener("submit", function (e) {
+      (console.log("[PMI Home] Formulario enviado"), e.preventDefault());
+      const i = this.querySelector('button[type="submit"]'),
+        n = i.textContent;
+      (console.log("[PMI Home] Deshabilitando botón de envío"),
+        (i.disabled = !0),
+        (i.textContent = "Sending..."),
+        setTimeout(() => {
+          (console.log("[PMI Home] Simulación de envío completada"),
+            alert(
+              "Thank you for your message! We will contact you within 1-2 business days.",
+            ),
+            t.reset(),
+            (i.disabled = !1),
+            (i.textContent = n),
+            console.log("[PMI Home] Formulario reseteado, botón habilitado"));
+        }, 1e3));
+    }),
+    console.log("[PMI Home] Formulario configurado exitosamente"));
+}
+function N() {
+  (console.log("[PMI Home] ========================================"),
+    console.log("[PMI Home] initHomePage() - INICIANDO"),
+    console.log("[PMI Home] ========================================"),
+    console.log("[PMI Home] Configurando estadísticas..."),
+    Z(),
+    console.log("[PMI Home] Configurando carrusel de testimonios..."),
+    ee(),
+    console.log("[PMI Home] Configurando formulario de contacto..."),
+    te(),
+    console.log("[PMI Home] ========================================"),
+    console.log("[PMI Home] initHomePage() - COMPLETADO"),
+    console.log("[PMI Home] ========================================"));
+}
+document.body.classList.contains("pmi-home-body") &&
+  document.addEventListener("DOMContentLoaded", N);
+const ie = `<!-- PMI Header Component - Three Level Navigation -->
+<header class="pmi-header pmi-sticky-navigation" data-sticky-navigation>
+  
+  <!-- LEVEL 1: TOP BAR (white background, height: 48px) -->
+  <div class="pmi-top-bar">
+    <div class="pmi-container pmi-top-bar-inner">
+
+      <!-- LEFT: address + phone -->
+      <div class="pmi-top-bar-left">
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-map-marker pmi-top-bar-icon"></i>
+          Jr. Verrochio 222 San Borja | Lima - Peru
+        </span>
+        <span class="pmi-top-bar-divider"></span>
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-phone pmi-top-bar-icon"></i>
+          +51-925038820
+        </span>
+      </div>
+
+      <!-- RIGHT: email | social icons | Portfolio | Contact | lang switcher -->
+      <div class="pmi-top-bar-right">
+
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-envelope-o pmi-top-bar-icon"></i>
+          <a href="mailto:alxmalaga@hispeed.ch" class="pmi-top-bar-link">
+            alxmalaga@hispeed.ch
+          </a>
+        </span>
+
+        <span class="pmi-top-bar-divider"></span>
+
+        <div class="pmi-top-bar-social">
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Facebook (coming soon)" disabled>
+            <i class="fa fa-facebook"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="LinkedIn (coming soon)" disabled>
+            <i class="fa fa-linkedin"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Twitter (coming soon)" disabled>
+            <i class="fa fa-twitter"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Instagram (coming soon)" disabled>
+            <i class="fa fa-instagram"></i>
+          </button>
+        </div>
+
+        <span class="pmi-top-bar-divider"></span>
+
+        <a href="/portfolio/" class="pmi-top-bar-link pmi-top-bar-portfolio">
+          <i class="fa fa-briefcase pmi-top-bar-icon"></i> Portfolio
+        </a>
+
+        <span class="pmi-top-bar-divider"></span>
+
+        <!-- Contact lives here in the top bar — NOT in the main nav -->
+        <a href="/contact/" class="pmi-top-bar-link pmi-top-bar-contact">
+          <i class="fa fa-envelope pmi-top-bar-icon"></i> Contact
+        </a>
+
+        <span class="pmi-top-bar-divider"></span>
+
+        <!-- Language switcher — flag icons -->
+        <div class="pmi-lang-switcher">
+          <button class="pmi-lang-current-btn" id="pmi-lang-current-btn" aria-haspopup="listbox" aria-label="Select language">
+            <img src="https://flagcdn.com/w40/pe.png" alt="ES" class="pmi-lang-flag" id="pmi-lang-current-flag" width="24" height="24">
+            <span class="pmi-lang-current-label" id="pmi-lang-current-label">ES</span>
+            <i class="fa fa-caret-down pmi-lang-caret"></i>
+          </button>
+          <div class="pmi-lang-dropdown-menu" role="listbox">
+            <button class="pmi-lang-option pmi-lang-option--active" data-lang="es" data-flag="https://flagcdn.com/w40/pe.png" data-label="Español" role="option">
+              <img src="https://flagcdn.com/w40/pe.png" alt="Perú" class="pmi-lang-flag" width="22" height="22">
+              <span>Español</span>
+            </button>
+            <button class="pmi-lang-option" data-lang="en" data-flag="https://flagcdn.com/w40/gb.png" data-label="English" role="option">
+              <img src="https://flagcdn.com/w40/gb.png" alt="UK" class="pmi-lang-flag" width="22" height="22">
+              <span>English</span>
+            </button>
+            <button class="pmi-lang-option" data-lang="de" data-flag="https://flagcdn.com/w40/de.png" data-label="Deutsch" role="option">
+              <img src="https://flagcdn.com/w40/de.png" alt="DE" class="pmi-lang-flag" width="22" height="22">
+              <span>Deutsch</span>
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /.pmi-top-bar-right -->
+    </div><!-- /.pmi-container -->
+  </div><!-- /.pmi-top-bar -->
+
+  <!-- LEVEL 2: MIDDLE BAR (transparent over hero, min-height: 152px) -->
+  <div class="pmi-middle-bar" id="pmi-middle-bar">
+    <div class="pmi-container">
+      <div class="pmi-middle-bar-inner">
+        
+        <!-- LEFT: PMI logo -->
+        <div class="pmi-logo">
+          <a href="/" aria-label="PMI Investment home">
+            <img src="/assets/images/pmi-logo.png" alt="PMI Investment">
+          </a>
+        </div>
+
+        <!-- RIGHT: Three stat boxes + CTA button -->
+        <div class="pmi-middle-bar-right">
+          <div class="pmi-stat-boxes">
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Number #1</div>
+              <div class="pmi-stat-label">in Peru</div>
+            </div>
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Industry Standard</div>
+              <div class="pmi-stat-label">ISO 20022</div>
+            </div>
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Trusted By</div>
+              <div class="pmi-stat-label">20,000 Customers</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- LEVEL 3: MAIN NAV BAR (blue background) -->
+  <div class="pmi-header-main" id="pmi-header-main">
+    <div class="pmi-container">
+      <nav class="pmi-navigation">
+
+        <!-- Mobile Toggle -->
+        <button class="pmi-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Menu -->
+        <ul class="pmi-nav-menu">
+
+          <!-- Home -->
+          <li class="pmi-nav-item">
+            <a href="/" class="pmi-nav-link">Home</a>
+          </li>
+
+          <!-- Our Company -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/company/" class="pmi-nav-link">Our Company <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/company/profile/">Company Profile</a></li>
+              <li><a href="/company/team/">About Our Team</a></li>
+              <li><a href="/company/mission-vision/">Mission and Vision</a></li>
+              <li><a href="/company/value-proposition/">Value Proposition</a></li>
+            </ul>
+          </li>
+
+          <!-- Our Services -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/services/" class="pmi-nav-link">Our Services <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/services/opening-markets/">Opening Markets</a></li>
+              <li><a href="/services/capital-raising/">Capital Raising</a></li>
+              <li><a href="/services/strategy-development/">Strategy Development</a></li>
+            </ul>
+          </li>
+
+          <!-- Memberships -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/memberships/" class="pmi-nav-link">Memberships <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/memberships/how-it-works/">How does it work</a></li>
+              <li><a href="/memberships/gold/">Gold Services</a></li>
+              <li><a href="/memberships/silver/">Silver Services</a></li>
+              <li><a href="/memberships/copper/">Copper Services</a></li>
+            </ul>
+          </li>
+
+          <!-- Investors -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/investors/" class="pmi-nav-link">Investors <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/investors/information/">Information for Investors</a></li>
+              <li><a href="/investors/support/">Investor Support</a></li>
+              <li><a href="/investors/mining-opportunities/">Mining Business Opportunities</a></li>
+              <li><a href="/investors/agro/">Agro Business Opportunities</a></li>
+              <li><a href="/investors/manufacturing/">Manufacturing Business Opportunities</a></li>
+            </ul>
+          </li>
+
+          <!-- Sectors -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/sectors/" class="pmi-nav-link">Sectors <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/sectors/mining/">Mining</a></li>
+              <li><a href="/sectors/agro/">Agriculture</a></li>
+              <li><a href="/sectors/manufacturing/">Manufacturing</a></li>
+            </ul>
+          </li>
+
+          <!-- Events -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/events/" class="pmi-nav-link">Events <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/events/international/">International</a></li>
+              <li><a href="/events/financial/">Financial</a></li>
+              <li><a href="/events/mining/">Mining</a></li>
+            </ul>
+          </li>
+
+          <!-- Resources -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/resources/" class="pmi-nav-link">Resources <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/resources/peruvian-market/">Peruvian Market</a></li>
+              <li><a href="/resources/insights/">Insights</a></li>
+              <li><a href="/resources/prd/">Prototype PRD</a></li>
+            </ul>
+          </li>
+
+          <!-- NOTE: Contact has been moved to the top bar (pmi-top-bar-contact) -->
+          <!-- It should NOT appear in the main nav menu -->
+
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>`,
+  ne = `<!-- PMI Footer Component -->
+<footer class="pmi-footer">
+  <div class="pmi-container">
+    <div class="pmi-footer-content">
+      <div class="pmi-footer-column pmi-footer-column-brand">
+        <div class="pmi-footer-brand pmi-mb-3">
+          <div class="pmi-footer-brand-mark">
+            <i class="fa fa-mountain"></i>
+          </div>
+          <div>
+            <span class="pmi-footer-kicker">Peru Investment Management</span>
+            <span class="pmi-footer-brand-name">PMI INVESTMENT</span>
+          </div>
+        </div>
+        <p class="pmi-footer-description pmi-mb-3">
+          PMI Investment S.A.C. estructura conversaciones de crecimiento,
+          apertura de mercados y preparación de capital para empresas,
+          inversionistas y aliados estratégicos en Perú.
+        </p>
+        <div class="pmi-footer-tags pmi-mb-3">
+          <span>Growth Advisory</span>
+          <span>Capital Readiness</span>
+          <span>Market Entry</span>
+        </div>
+        <a class="pmi-footer-primary-link" href="/contact/">Open a Conversation</a>
+        <div class="pmi-social-links">
+          <button type="button" class="pmi-social-link" aria-label="Facebook (coming soon)" disabled>
+            <i class="fa fa-facebook"></i>
+          </button>
+          <button type="button" class="pmi-social-link" aria-label="LinkedIn (coming soon)" disabled>
+            <i class="fa fa-linkedin"></i>
+          </button>
+          <button type="button" class="pmi-social-link" aria-label="Twitter (coming soon)" disabled>
+            <i class="fa fa-twitter"></i>
+          </button>
+          <button type="button" class="pmi-social-link" aria-label="Instagram (coming soon)" disabled>
+            <i class="fa fa-instagram"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="pmi-footer-column">
+        <h3 class="pmi-footer-title">Navigate</h3>
+        <ul class="pmi-footer-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/company/">Our Company</a></li>
+          <li><a href="/services/">Our Services</a></li>
+          <li><a href="/memberships/">Memberships</a></li>
+          <li><a href="/investors/">Investors</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+        <div class="pmi-footer-mini-card">
+          <span class="pmi-footer-mini-label">Best next step</span>
+          <strong>Use the contact route to qualify the right service, membership or investor track.</strong>
+        </div>
+      </div>
+
+      <div class="pmi-footer-column">
+        <h3 class="pmi-footer-title">Contact</h3>
+        <div class="pmi-contact-info">
+          <div class="pmi-contact-item pmi-mb-2">
+            <i class="fa fa-map-marker"></i>
+            <div>
+              <strong>Oficina Principal</strong>
+              <span>Lima, Perú</span>
+            </div>
+          </div>
+          <div class="pmi-contact-item pmi-mb-2">
+            <i class="fa fa-phone"></i>
+            <div>
+              <strong>Teléfono</strong>
+              <span>+51-925038820</span>
+            </div>
+          </div>
+          <div class="pmi-contact-item pmi-mb-2">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <span>info@pmi-investment.com</span>
+            </div>
+          </div>
+          <div class="pmi-contact-item">
+            <i class="fa fa-clock-o"></i>
+            <div>
+              <strong>Horario de Atención</strong>
+              <span>Lun - Vie: 10:00 - 18:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="pmi-footer-contact-actions">
+          <a href="mailto:info@pmi-investment.com">Email PMI</a>
+          <a href="tel:+51925038820">Call PMI</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="pmi-footer-bottom">
+      <div class="pmi-footer-copyright">
+        <p>&copy; 2026 PMI Investment S.A.C. Todos los derechos reservados.</p>
+      </div>
+      <div class="pmi-footer-legal">
+        <a href="tel:+51925038820">Llámanos</a>
+        <a href="mailto:info@pmi-investment.com">Escríbenos</a>
+      </div>
+    </div>
+  </div>
+</footer>`;
+function oe() {
+  return (
+    document.getElementById("pmi-header-root") ||
+    document.getElementById("pmi-header")
+  );
+}
+function ae() {
+  return window.location.pathname.endsWith("/")
+    ? window.location.pathname
+    : `${window.location.pathname}/`;
+}
+function se(t) {
+  const e = new URL(t, window.location.origin).pathname;
+  return e.endsWith("/") ? e : `${e}/`;
+}
+function q() {
+  const t = document.querySelector(".pmi-header");
+  if (!t) return;
+  /* Home page: full header (top bar + middle bar + nav) offsets hero content.
+     Other pages: only the visible header (typically just nav bar). */
+  const isHome = document.body.classList.contains("pmi-home-body");
+  const offset = isHome
+    ? t.offsetHeight
+    : (t.querySelector(".pmi-header-main")?.offsetHeight || t.offsetHeight);
+  document.documentElement.style.setProperty("--pmi-header-offset", `${offset}px`);
+}
+function re() {
+  try {
+    const t = document.querySelector(".pmi-header-main"),
+      e = document.querySelector(".pmi-header");
+    if (!t) return;
+    if (t.dataset.stickyBound === "true") {
+      /* already initialized */
+    } else {
+      t.dataset.stickyBound = "true";
+    }
+    const i = document.querySelector(".pmi-middle-bar"),
+      n = () => {
+        if (!i) return 16;
+        const rect = i.getBoundingClientRect();
+        return rect.top + window.scrollY + i.offsetHeight;
+      };
+    const s = () => {
+      try {
+        const c = t.classList.contains("pmi-header-scrolled"),
+          o = n(),
+          l = o + 24,
+          h = o - 24;
+        if (!c && window.scrollY >= l) {
+          t.classList.add("pmi-header-scrolled");
+          e && e.classList.add("pmi-header-condensed");
+          document.body.classList.add("pmi-nav-is-fixed");
+          return;
+        }
+        c &&
+          window.scrollY <= h &&
+          (t.classList.remove("pmi-header-scrolled"),
+          e && e.classList.remove("pmi-header-condensed"),
+          document.body.classList.remove("pmi-nav-is-fixed"));
+      } catch (err) {
+        console.error("[PMI Sticky] Error in scroll handler:", err);
+      }
+    }; // Store s on window so we can remove it later
+    if (window._pmiStickyScrollHandler) {
+      window.removeEventListener("scroll", window._pmiStickyScrollHandler);
+      window.removeEventListener("resize", window._pmiStickyScrollHandler);
+    }
+    window._pmiStickyScrollHandler = s;
+    (window.addEventListener("scroll", s, { passive: !0 }),
+      window.addEventListener("resize", s, { passive: !0 }),
+      s(),
+      q());
+  } catch (err) {
+    console.error("[PMI Sticky] Error initializing sticky navigation:", err);
+  }
+}
+function ce() {
+  const t = document.querySelector(".pmi-menu-toggle"),
+    e = document.querySelector(".pmi-nav-menu");
+  !t ||
+    !e ||
+    t.dataset.bound === "true" ||
+    ((t.dataset.bound = "true"),
+    t.addEventListener("click", () => {
+      e.classList.toggle("pmi-nav-open");
+    }),
+    document
+      .querySelectorAll(".pmi-nav-dropdown > .pmi-nav-link")
+      .forEach((i) => {
+        i.dataset.bound !== "true" &&
+          ((i.dataset.bound = "true"),
+          i.addEventListener("click", (n) => {
+            if (window.innerWidth > 767) return;
+            n.preventDefault();
+            const o = i.closest(".pmi-nav-dropdown"),
+              s = o.classList.contains("pmi-mobile-open");
+            (document
+              .querySelectorAll(".pmi-nav-dropdown.pmi-mobile-open")
+              .forEach((c) => {
+                c !== o && c.classList.remove("pmi-mobile-open");
+              }),
+              o.classList.toggle("pmi-mobile-open", !s));
+          }));
+      }),
+    window.addEventListener("resize", () => {
+      window.innerWidth > 767 &&
+        (e.classList.remove("pmi-nav-open"),
+        document
+          .querySelectorAll(".pmi-nav-dropdown.pmi-mobile-open")
+          .forEach((i) => {
+            i.classList.remove("pmi-mobile-open");
+          }));
+    }));
+}
+function le() {
+  const t = document.getElementById("pmi-lang-current-label"),
+    e = document.querySelectorAll(".pmi-lang-option");
+  if (!t || !e.length) return;
+  const i = (o) => {
+    const s = ["es", "en", "de"].includes(o) ? o : "es";
+    try {
+      localStorage.setItem("pmi-lang", s);
+    } catch {}
+    ((t.textContent = s.toUpperCase()),
+      e.forEach((c) => {
+        c.classList.toggle("pmi-lang-option--active", c.dataset.lang === s);
+      }));
+  };
+  let n = "es";
+  try {
+    n = localStorage.getItem("pmi-lang") || "es";
+  } catch {}
+  (i(n),
+    e.forEach((o) => {
+      o.dataset.bound !== "true" &&
+        ((o.dataset.bound = "true"),
+        o.addEventListener("click", () => i(o.dataset.lang)));
+    }));
+}
+function pe() {
+  const t = ae();
+  document.querySelectorAll(".pmi-nav-link, .pmi-submenu a").forEach((e) => {
+    const i = se(e.href);
+    if (i !== "/" ? t === i || t.startsWith(i) : t === "/") {
+      (e.classList.add("active"), e.setAttribute("aria-current", "page"));
+      const o = e.closest(".pmi-nav-dropdown");
+      if (o) {
+        const s = o.querySelector(":scope > .pmi-nav-link");
+        s && s.classList.add("active");
+      }
+    }
+  });
+}
+async function de() {
+  const t = oe();
+  if (!t) return;
+  const i = new DOMParser().parseFromString(ie, "text/html");
+  (t.replaceChildren(...i.body.childNodes),
+    re(),
+    ce(),
+    le(),
+    pe(),
+    window.__pmiHeaderOffsetResizeBound !== !0 &&
+      (window.addEventListener("resize", q, { passive: !0 }),
+      (window.__pmiHeaderOffsetResizeBound = !0)),
+    q());
+}
+async function ue() {
+  const t = document.getElementById("pmi-footer");
+  if (!t) return;
+  const i = new DOMParser().parseFromString(ne, "text/html");
+  t.replaceChildren(...i.body.childNodes);
+}
+const j = {
+  "/": {
+    title:
+      "PMI Investment S.A.C - Consultoría Financiera y Gestión de Inversiones",
+    description:
+      "PMI Investment S.A.C ofrece consultoría financiera, gestión de inversiones y servicios empresariales en Perú. Especialistas en mercados de capital, desarrollo estratégico y blockchain.",
+    file: "index.html",
+  },
+  "/pages/home/": {
+    title:
+      "PMI Investment S.A.C - Consultoría Financiera y Gestión de Inversiones",
+    description:
+      "PMI Investment S.A.C ofrece consultoría financiera, gestión de inversiones y servicios empresariales en Perú. Especialistas en mercados de capital, desarrollo estratégico y blockchain.",
+    file: "index.html",
+  },
+  "/services/": {
+    title: "Our Services – PMP Investment S.A.C | PMI Investment S.A.C",
+    description: "Descripción de la página services",
+    file: "pages/services/index.html",
+  },
+  "/pages/services/": {
+    title: "Our Services – PMP Investment S.A.C | PMI Investment S.A.C",
+    description: "Descripción de la página services",
+    file: "pages/services/index.html",
+  },
+  "/portfolio/": {
+    title: "Portafolio de Casos | PMI Investment S.A.C",
+    description:
+      "Casos seleccionados de PMI Investment sobre fundraising, gobierno de capital y control financiero",
+    file: "pages/portfolio/index.html",
+  },
+  "/pages/portfolio/": {
+    title: "Portafolio de Casos | PMI Investment S.A.C",
+    description:
+      "Casos seleccionados de PMI Investment sobre fundraising, gobierno de capital y control financiero",
+    file: "pages/portfolio/index.html",
+  },
+  "/resources/": {
+    title: "Resources | PMI Investment S.A.C",
+    description: "Resources at PMI Investment S.A.C",
+    file: "resources/index.html",
+  },
+  "/resources/peruvian-market/": {
+    title: "Peruvian Market | PMI Investment S.A.C",
+    description: "Peruvian Market resource at PMI Investment S.A.C",
+    file: "resources/peruvian-market/index.html",
+  },
+  "/resources/insights/": {
+    title: "Insights | PMI Investment S.A.C",
+    description: "Insights at PMI Investment S.A.C",
+    file: "resources/insights/index.html",
+  },
+  "/resources/prd/": {
+    title: "Prototype PRD | PMI Investment S.A.C",
+    description: "Project requirements for the PMI static prototype.",
+    file: "resources/prd/index.html",
+  },
+  "/consultoria-financiera/": {
+    title: "Consultoría Financiera para MiPyMEs | PMI Investment S.A.C",
+    description:
+      "Orden financiero, control de caja, presupuestos y acompañamiento gerencial para micro y pequeñas empresas en Perú",
+    file: "pages/consultoria-financiera/index.html",
+  },
+  "/pages/consultoria-financiera/": {
+    title: "Consultoría Financiera para MiPyMEs | PMI Investment S.A.C",
+    description:
+      "Orden financiero, control de caja, presupuestos y acompañamiento gerencial para micro y pequeñas empresas en Perú",
+    file: "pages/consultoria-financiera/index.html",
+  },
+  "/consultoria-financiera/servicios/": {
+    title: "Servicios de Consultoría Financiera | PMI Investment S.A.C",
+    description:
+      "Servicios detallados de consultoría financiera para MiPyMEs: flujo de caja, costos, presupuestos, financiamiento y control gerencial",
+    file: "pages/consultoria-financiera/servicios/index.html",
+  },
+  "/pages/consultoria-financiera/servicios/": {
+    title: "Servicios de Consultoría Financiera | PMI Investment S.A.C",
+    description:
+      "Servicios detallados de consultoría financiera para MiPyMEs: flujo de caja, costos, presupuestos, financiamiento y control gerencial",
+    file: "pages/consultoria-financiera/servicios/index.html",
+  },
+  "/consultoria-financiera/contacto/": {
+    title: "Contacto - Consultoría Financiera | PMI Investment S.A.C",
+    description:
+      "Solicita información sobre nuestros servicios de consultoría financiera para MiPyMEs. Diagnóstico inicial sin costo",
+    file: "pages/consultoria-financiera/contacto/index.html",
+  },
+  "/pages/consultoria-financiera/contacto/": {
+    title: "Contacto - Consultoría Financiera | PMI Investment S.A.C",
+    description:
+      "Solicita información sobre nuestros servicios de consultoría financiera para MiPyMEs. Diagnóstico inicial sin costo",
+    file: "pages/consultoria-financiera/contacto/index.html",
+  },
+};
+function k(t) {
+  return !t || t === "/index.html" ? "/" : t.endsWith("/") ? t : `${t}/`;
+}
+function me(t) {
+  return t != null && t.file
+    ? t.file.startsWith("/")
+      ? t.file
+      : `/${t.file.replace(/index\.html$/, "")}`
+    : null;
+}
+function ge(t) {
+  const e = k(t),
+    i = j[e];
+  if (i) {
+    document.title = i.title;
+    const n = document.querySelector('meta[name="description"]');
+    n && n.setAttribute("content", i.description);
+    const o = me(i) || e;
+    window.location.href = o;
+  } else console.warn(`Ruta no encontrada: ${t}`);
+}
+function W() {
+  window.location.protocol !== "file:" &&
+    document.addEventListener("click", function (t) {
+      const e = t.target.closest("a");
+      if (!e) return;
+      const i = e.getAttribute("href");
+      if (
+        i &&
+        i.startsWith("/") &&
+        !i.startsWith("//") &&
+        !i.includes("mailto:") &&
+        !i.includes("tel:")
+      ) {
+        const n = k(i);
+        j[n] && (t.preventDefault(), ge(n));
+      }
+    });
+}
+function he() {
+  W();
+  const t = k(window.location.pathname);
+  document.querySelectorAll("a[href]").forEach((e) => {
+    k(e.getAttribute("href")) === t && e.classList.add("active");
+  });
+}
+function B(t) {
+  return String(t)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+const C = {
+  title: "Case Outcomes Framework",
+  intro:
+    "Reusable outcome cards designed to be replicated on Investors, Services, and Sectors pages with the same visual language and conversion intent.",
+  outcomes: [
+    {
+      icon: "fa-line-chart",
+      value: "28%",
+      title: "Faster qualification cycles",
+      text: "Opportunity screening and investor-fit alignment reduce wasted cycles and improve mandate quality before formal diligence starts.",
+    },
+    {
+      icon: "fa-handshake-o",
+      value: "3x",
+      title: "Stronger partner conversion",
+      text: "Structured narratives and clear execution checkpoints improve confidence for family offices, funds, and strategic partners.",
+    },
+    {
+      icon: "fa-shield",
+      value: "40%",
+      title: "Better risk visibility",
+      text: "Governance, reporting readiness, and documentation standards deliver clearer downside visibility across transaction phases.",
+    },
+    {
+      icon: "fa-globe",
+      value: "24/7",
+      title: "Market narrative continuity",
+      text: "Consistent positioning across channels keeps issuer, investor, and advisory conversations synchronized from first contact to close.",
+    },
+  ],
+};
+class fe {
+  constructor() {
+    ((this.components = {}), this.init());
+  }
+  init() {
+    document.readyState === "loading"
+      ? document.addEventListener("DOMContentLoaded", () => this.setup())
+      : this.setup();
+  }
+  async setup() {
+    (console.log("PMI Static Prototype - Inicializando..."),
+      await de(),
+      await ue(),
+      he(),
+      W(),
+      this.setupLazyLoading(),
+      this.setupAnimations(),
+      this.setupForms(),
+      this.setupLightbox(),
+      this.setupSliders(),
+      this.setupHomeHeroCarousel(),
+      this.setupBackToTop(),
+      this.setupGlobalEvents(),
+      document.getElementById("pmi-home-outcomes-mount") &&
+        (document.getElementById("pmi-home-outcomes-mount").outerHTML = D(
+          C.title,
+          C.intro,
+          C.outcomes,
+        )),
+      document.body.classList.contains("pmi-home-body") && N());
+  }
+  setupLazyLoading() {
+    if ("IntersectionObserver" in window) {
+      const e = new IntersectionObserver((i, n) => {
+        i.forEach((o) => {
+          if (o.isIntersecting) {
+            const s = o.target,
+              c = s.getAttribute("data-src");
+            (c && ((s.src = c), s.removeAttribute("data-src")), n.unobserve(s));
+          }
+        });
+      });
+      document.querySelectorAll("img[data-src]").forEach((i) => {
+        e.observe(i);
+      });
+    } else
+      document.querySelectorAll("img[data-src]").forEach((e) => {
+        e.src = e.getAttribute("data-src");
+      });
+  }
+  setupAnimations() {
+    if ("IntersectionObserver" in window) {
+      const e = new IntersectionObserver(
+        (i) => {
+          i.forEach((n) => {
+            n.isIntersecting && n.target.classList.add("animate-in");
+          });
+        },
+        { threshold: 0.1, rootMargin: "0px 0px -50px 0px" },
+      );
+      document.querySelectorAll(".pmi-animate").forEach((i) => {
+        e.observe(i);
+      });
+    }
+  }
+  setupHomeHeroCarousel() {
+    const e = document.querySelector("[data-hero-carousel]");
+    if (!e) return;
+    const i = e.querySelectorAll("[data-hero-slide]"),
+      n = e.querySelectorAll("[data-hero-dot]"),
+      o = e.querySelector("[data-hero-prev]"),
+      s = e.querySelector("[data-hero-next]"),
+      c = e.querySelector("[data-hero-copy]"),
+      l = e.querySelector("[data-hero-kicker]"),
+      h = e.querySelector("[data-hero-title]"),
+      m = e.querySelector("[data-hero-intro]"),
+      v = e.querySelector("[data-hero-actions]"),
+      y = e.querySelector("[data-hero-primary]"),
+      w = e.querySelector("[data-hero-secondary]"),
+      P = [
+        "./assets/images/sliders/slider-1-1-1.jpg",
+        "./assets/images/sliders/slider-2-1.jpg",
+      ],
+      H = [
+        {
+          kicker: "investment platform",
+          title: "Peru Opening Markets",
+          subtitle:
+            "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+          titleMode: "default",
+          primary: { label: "Investors", href: "/investors/" },
+          secondary: { label: "Contact", href: "/contact/" },
+        },
+        {
+          kicker: "execution model",
+          title: "Acces to Capital",
+          subtitle:
+            "PMI combines advisory, investor communication, and reporting support so mandates move forward with better signal quality and less friction.",
+          titleMode: "default",
+          primary: { label: "Services", href: "/services/" },
+          secondary: { label: "Contact", href: "/contact/" },
+        },
+      ];
+    let b = 0,
+      M;
+    if (
+      i.length !== P.length ||
+      i.length !== H.length ||
+      !o ||
+      !s ||
+      n.length !== P.length ||
+      !c ||
+      !l ||
+      !h ||
+      !m ||
+      !v ||
+      !y ||
+      !w
+    )
+      return;
+    i.forEach((f, u) => {
+      f.style.backgroundImage = `linear-gradient(135deg, rgba(11, 18, 43, 0.12), rgba(11, 18, 43, 0.28)), url(${P[u]})`;
+    });
+    const z = () => {
+        const f = [l, h, m, v];
+        (f.forEach((u) => {
+          u.classList.remove("is-animating");
+        }),
+          h.offsetWidth,
+          f.forEach((u) => {
+            u.classList.add("is-animating");
+          }));
+      },
+      V = (f) => {
+        const u = H[f];
+        ((l.textContent = u.kicker),
+          (h.textContent = u.title),
+          h.classList.toggle("is-display", u.titleMode === "display"),
+          (m.textContent = u.subtitle),
+          (y.textContent = u.primary.label),
+          y.setAttribute("href", u.primary.href),
+          u.secondary
+            ? ((w.hidden = !1),
+              (w.textContent = u.secondary.label),
+              w.setAttribute("href", u.secondary.href))
+            : (w.hidden = !0),
+          z());
+      },
+      x = (f) => {
+        ((b = (f + i.length) % i.length),
+          i.forEach((u, S) => {
+            u.classList.toggle("is-active", S === b);
+          }),
+          n.forEach((u, S) => {
+            const R = S === b;
+            (u.classList.toggle("is-active", R),
+              u.setAttribute("aria-selected", String(R)));
+          }),
+          V(b));
+      },
+      I = () => {
+        (window.clearInterval(M),
+          (M = window.setInterval(() => {
+            x(b + 1);
+          }, 6e3)));
+      };
+    (o.addEventListener("click", () => {
+      (x(b - 1), I());
+    }),
+      s.addEventListener("click", () => {
+        (x(b + 1), I());
+      }),
+      n.forEach((f, u) => {
+        f.addEventListener("click", () => {
+          (x(u), I());
+        });
+      }),
+      e.addEventListener("mouseenter", () => {
+        window.clearInterval(M);
+      }),
+      e.addEventListener("mouseleave", () => {
+        I();
+      }),
+      x(0),
+      I());
+  }
+  setupBackToTop() {
+    let e = document.querySelector("[data-back-to-top]");
+    if (!e) {
+      ((e = document.createElement("button")),
+        (e.type = "button"),
+        (e.className = "pmi-back-to-top"),
+        e.setAttribute("data-back-to-top", ""),
+        e.setAttribute("aria-label", "Volver arriba"));
+      const n = document.createElement("span");
+      (n.setAttribute("aria-hidden", "true"),
+        (n.textContent = "↑"),
+        e.appendChild(n),
+        document.body.appendChild(e));
+    }
+    const i = () => {
+      const n = window.scrollY > 360;
+      (e.classList.toggle("is-visible", n),
+        (e.style.opacity = n ? "1" : "0"),
+        (e.style.visibility = n ? "visible" : "hidden"),
+        (e.style.transform = n
+          ? "translateY(0) scale(1)"
+          : "translateY(16px) scale(0.92)"));
+    };
+    (e.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }),
+      i(),
+      window.addEventListener("scroll", i, { passive: !0 }),
+      document.addEventListener("scroll", i, { passive: !0 }));
+  }
+  setupForms() {
+    document.querySelectorAll(".pmi-form").forEach((e) => {
+      e.addEventListener("submit", async (i) => {
+        i.preventDefault();
+        const n = e.querySelector('button[type="submit"]'),
+          o = n.textContent;
+        ((n.disabled = !0), (n.textContent = "Enviando..."));
+        try {
+          const s = new FormData(e),
+            c = await this.submitForm(s);
+          c.success
+            ? this.showFormSuccess(e, c.message)
+            : this.showFormError(e, c.message);
+        } catch (s) {
+          (console.error("Error al enviar formulario:", s),
+            this.showFormError(
+              e,
+              "Error de conexión. Por favor, intente nuevamente.",
+            ));
+        } finally {
+          ((n.disabled = !1), (n.textContent = o));
+        }
+      });
+    });
+  }
+  async submitForm(e) {
+    return (
+      await new Promise((i) => setTimeout(i, 1e3)),
+      {
+        success: !0,
+        message:
+          "¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.",
+      }
+    );
+  }
+  showFormSuccess(e, i) {
+    const n = document.createElement("div");
+    ((n.className = "pmi-form-success"),
+      (n.textContent = i),
+      e.parentNode.insertBefore(n, e.nextSibling),
+      e.reset(),
+      setTimeout(() => {
+        n.remove();
+      }, 5e3));
+  }
+  showFormError(e, i) {
+    const n = document.createElement("div");
+    ((n.className = "pmi-form-error"),
+      (n.textContent = i),
+      e.parentNode.insertBefore(n, e.nextSibling),
+      setTimeout(() => {
+        n.remove();
+      }, 5e3));
+  }
+  setupLightbox() {
+    (document.querySelectorAll("[data-lightbox]").forEach((e) => {
+      e.addEventListener("click", (i) => {
+        i.preventDefault();
+        const n = e.getAttribute("href"),
+          o = e.getAttribute("data-caption") || "";
+        this.openLightbox(n, o);
+      });
+    }),
+      document.addEventListener("keydown", (e) => {
+        e.key === "Escape" && this.closeLightbox();
+      }));
+  }
+  openLightbox(e, i) {
+    const n = document.createElement("div");
+    n.className = "pmi-lightbox";
+    const o = B(e),
+      s = i ? B(i) : "";
+    ((n.innerHTML = `
+      <div class="pmi-lightbox-overlay"></div>
+      <div class="pmi-lightbox-content">
+        <button class="pmi-lightbox-close">&times;</button>
+        <img src="${o}" alt="${s}">
+        ${s ? `<div class="pmi-lightbox-caption">${s}</div>` : ""}
+      </div>
+    `),
+      document.body.appendChild(n),
+      (document.body.style.overflow = "hidden"),
+      n.querySelector(".pmi-lightbox-overlay").addEventListener("click", () => {
+        this.closeLightbox();
+      }),
+      n.querySelector(".pmi-lightbox-close").addEventListener("click", () => {
+        this.closeLightbox();
+      }));
+  }
+  closeLightbox() {
+    const e = document.querySelector(".pmi-lightbox");
+    e && (e.remove(), (document.body.style.overflow = ""));
+  }
+  setupSliders() {
+    document.querySelectorAll(".pmi-slider").forEach((e) => {
+      this.initSlider(e);
+    });
+  }
+  initSlider(e) {
+    const i = e.querySelectorAll(".pmi-slide"),
+      n = e.querySelector(".pmi-slider-prev"),
+      o = e.querySelector(".pmi-slider-next"),
+      s = e.querySelectorAll(".pmi-slider-dot");
+    let c = 0;
+    const l = (m) => {
+      (i.forEach((v) => {
+        v.classList.remove("active");
+      }),
+        i[m].classList.add("active"),
+        s.forEach((v, y) => {
+          v.classList.toggle("active", y === m);
+        }),
+        (c = m));
+    };
+    (n &&
+      n.addEventListener("click", () => {
+        let m = c - 1;
+        (m < 0 && (m = i.length - 1), l(m));
+      }),
+      o &&
+        o.addEventListener("click", () => {
+          let m = c + 1;
+          (m >= i.length && (m = 0), l(m));
+        }),
+      s.forEach((m, v) => {
+        m.addEventListener("click", () => {
+          l(v);
+        });
+      }),
+      e.getAttribute("data-autoplay") === "true" &&
+        setInterval(() => {
+          let m = c + 1;
+          (m >= i.length && (m = 0), l(m));
+        }, 5e3),
+      l(0));
+  }
+  setupGlobalEvents() {
+    (document.addEventListener("click", (e) => {
+      !e.target.closest(".pmi-nav-item") &&
+        !e.target.closest(".pmi-menu-toggle") &&
+        document.querySelectorAll(".pmi-submenu").forEach((i) => {
+          i.style.display = "none";
+        });
+    }),
+      document.querySelectorAll('a[href="#"]').forEach((e) => {
+        e.addEventListener("click", (i) => i.preventDefault());
+      }));
+  }
+}
+window.addEventListener("DOMContentLoaded", () => {
+  window.pmiApp = new fe();
+});

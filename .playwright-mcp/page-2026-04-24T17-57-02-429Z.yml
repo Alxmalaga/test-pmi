@@ -1,0 +1,283 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7]: 
+          - text: Jr. Verrochio 222 San Borja | Lima - Peru
+        - generic [ref=e8]:
+          - generic [ref=e9]: 
+          - text: +51-925038820
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: 
+          - link "alxmalaga@hispeed.ch" [ref=e13] [cursor=pointer]:
+            - /url: mailto:alxmalaga@hispeed.ch
+        - generic [ref=e15]:
+          - button "Facebook (coming soon)" [disabled] [ref=e16]:
+            - generic [ref=e17]: 
+          - button "LinkedIn (coming soon)" [disabled] [ref=e18]:
+            - generic [ref=e19]: 
+          - button "Twitter (coming soon)" [disabled] [ref=e20]:
+            - generic [ref=e21]: 
+          - button "Instagram (coming soon)" [disabled] [ref=e22]:
+            - generic [ref=e23]: 
+        - link " Portfolio" [ref=e25] [cursor=pointer]:
+          - /url: /portfolio/
+          - generic [ref=e26]: 
+          - text: Portfolio
+        - link " Contact" [ref=e28] [cursor=pointer]:
+          - /url: /contact/
+          - generic [ref=e29]: 
+          - text: Contact
+        - button "Select language" [ref=e32] [cursor=pointer]:
+          - img "ES" [ref=e33]
+          - generic [ref=e34]: ES
+          - generic [ref=e35]: 
+    - generic [ref=e38]:
+      - link "PMI Investment home" [ref=e40] [cursor=pointer]:
+        - /url: /
+        - img "PMI Investment" [ref=e41]
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: "Number #1"
+          - generic [ref=e46]: in Peru
+        - generic [ref=e47]:
+          - generic [ref=e48]: Industry Standard
+          - generic [ref=e49]: ISO 20022
+        - generic [ref=e50]:
+          - generic [ref=e51]: Trusted By
+          - generic [ref=e52]: 20,000 Customers
+    - navigation [ref=e55]:
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - link "Home" [ref=e58] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e59]:
+          - link "Our Company " [ref=e60] [cursor=pointer]:
+            - /url: /company/
+            - text: Our Company
+            - generic [ref=e61]: 
+        - listitem [ref=e62]:
+          - link "Our Services " [ref=e63] [cursor=pointer]:
+            - /url: /services/
+            - text: Our Services
+            - generic [ref=e64]: 
+        - listitem [ref=e65]:
+          - link "Memberships " [ref=e66] [cursor=pointer]:
+            - /url: /memberships/
+            - text: Memberships
+            - generic [ref=e67]: 
+        - listitem [ref=e68]:
+          - link "Investors " [ref=e69] [cursor=pointer]:
+            - /url: /investors/
+            - text: Investors
+            - generic [ref=e70]: 
+        - listitem [ref=e71]:
+          - link "Sectors " [ref=e72] [cursor=pointer]:
+            - /url: /sectors/
+            - text: Sectors
+            - generic [ref=e73]: 
+        - listitem [ref=e74]:
+          - link "Events " [ref=e75] [cursor=pointer]:
+            - /url: /events/
+            - text: Events
+            - generic [ref=e76]: 
+        - listitem [ref=e77]:
+          - link "Resources " [ref=e78] [cursor=pointer]:
+            - /url: /resources/
+            - text: Resources
+            - generic [ref=e79]: 
+  - main [ref=e80]:
+    - generic [ref=e85]:
+      - generic [ref=e86]: Memberships
+      - 'heading "Preview: Memberships" [level=1] [ref=e87]'
+      - paragraph [ref=e88]: Memberships translates the deck into a clearer commercial offer. Instead of presenting abstract service ideas, PMI now has a tiered model that helps visitors quickly understand what level of support fits their business stage, urgency and ambition.
+      - generic [ref=e89]:
+        - link "How It Works" [ref=e90] [cursor=pointer]:
+          - /url: /memberships/how-it-works/
+        - link "Contact" [ref=e91] [cursor=pointer]:
+          - /url: /contact/
+    - generic [ref=e94]:
+      - heading "Tier Options" [level=2] [ref=e95]
+      - generic [ref=e96]:
+        - article [ref=e97]:
+          - heading "Gold Services" [level=3] [ref=e98]
+          - paragraph [ref=e99]: For companies that need high-touch support, stronger accountability and deeper capital-readiness work.
+          - link "Explore " [ref=e100] [cursor=pointer]:
+            - /url: /memberships/gold/
+            - text: Explore
+            - generic [ref=e101]: 
+        - article [ref=e102]:
+          - heading "Silver Services" [level=3] [ref=e103]
+          - paragraph [ref=e104]: For businesses that need structure, visibility and recurring guidance without a heavy support model.
+          - link "Explore " [ref=e105] [cursor=pointer]:
+            - /url: /memberships/silver/
+            - text: Explore
+            - generic [ref=e106]: 
+        - article [ref=e107]:
+          - heading "Copper Services" [level=3] [ref=e108]
+          - paragraph [ref=e109]: For companies that need a lower-friction entry point and a clear diagnostic before committing further.
+          - link "Explore " [ref=e110] [cursor=pointer]:
+            - /url: /memberships/copper/
+            - text: Explore
+            - generic [ref=e111]: 
+    - generic [ref=e114]:
+      - heading "Program Flow" [level=2] [ref=e115]
+      - generic [ref=e116]:
+        - article [ref=e117]:
+          - generic [ref=e118]: "1"
+          - heading "Diagnose" [level=3] [ref=e119]
+          - paragraph [ref=e120]: Clarify current financial reality, readiness and immediate gaps.
+        - article [ref=e121]:
+          - generic [ref=e122]: "2"
+          - heading "Structure" [level=3] [ref=e123]
+          - paragraph [ref=e124]: Organize reporting, priorities and the right support tier.
+        - article [ref=e125]:
+          - generic [ref=e126]: "3"
+          - heading "Advance" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Move into recurring support, capital preparation and decision follow-through.
+        - article [ref=e129]:
+          - generic [ref=e130]: "4"
+          - heading "Scale" [level=3] [ref=e131]
+          - paragraph [ref=e132]: Use the membership as a base for stronger growth conversations and execution rhythm.
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - heading "Choose a Tier" [level=2] [ref=e137]
+        - paragraph [ref=e138]: Use this section to reduce hesitation for prospects who understand the offer but still need help choosing the right tier.
+        - generic [ref=e139]:
+          - article [ref=e140]:
+            - generic [ref=e142]:
+              - heading "Tier recommendation" [level=3] [ref=e143]
+              - paragraph [ref=e144]: A quick way to match business maturity with the right level of support.
+          - article [ref=e145]:
+            - generic [ref=e147]:
+              - heading "Faster qualification" [level=3] [ref=e148]
+              - paragraph [ref=e149]: Helps visitors convert before they bounce between multiple tier pages.
+          - article [ref=e150]:
+            - generic [ref=e152]:
+              - heading "Lower-friction entry" [level=3] [ref=e153]
+              - paragraph [ref=e154]: Useful for companies that are interested but not yet sure how deep the engagement should be.
+      - generic [ref=e155]:
+        - heading "Find the right tier" [level=2] [ref=e156]
+        - paragraph [ref=e157]: Tell PMI where your business is today and which decision you are trying to move forward.
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - generic [ref=e160]: Full Name
+            - textbox "Full Name" [ref=e161]:
+              - /placeholder: Your name
+          - generic [ref=e162]:
+            - generic [ref=e163]: Email
+            - textbox "Email" [ref=e164]:
+              - /placeholder: your@email.com
+          - generic [ref=e165]:
+            - generic [ref=e166]: Area of Interest
+            - combobox "Area of Interest" [ref=e167]:
+              - option "Select one" [selected]
+              - option "Services"
+              - option "Memberships"
+              - option "Investors"
+              - option "Sectors"
+              - option "Resources"
+              - option "Company"
+          - generic [ref=e168]:
+            - generic [ref=e169]: Company
+            - textbox "Company" [ref=e170]:
+              - /placeholder: Company or organization
+          - generic [ref=e171]:
+            - generic [ref=e172]: Message
+            - textbox "Message" [ref=e173]:
+              - /placeholder: Tell PMI what you want to discuss
+          - generic [ref=e174]:
+            - button "Get Recommendation" [ref=e175] [cursor=pointer]
+            - paragraph [ref=e176]: The current prototype simulates successful delivery and is ready for backend wiring later.
+    - generic [ref=e179]:
+      - heading "Choose Support Level" [level=2] [ref=e180]
+      - paragraph [ref=e181]: This section is designed to shorten the path between visitor interest and a concrete engagement path, especially for companies that are still deciding how much support they need.
+      - link "How It Works" [ref=e183] [cursor=pointer]:
+        - /url: /memberships/how-it-works/
+  - contentinfo [ref=e185]:
+    - generic [ref=e186]:
+      - generic [ref=e187]:
+        - generic [ref=e188]:
+          - generic [ref=e191]:
+            - generic [ref=e192]: Peru Investment Management
+            - generic [ref=e193]: PMI INVESTMENT
+          - paragraph [ref=e194]: PMI Investment S.A.C. estructura conversaciones de crecimiento, apertura de mercados y preparación de capital para empresas, inversionistas y aliados estratégicos en Perú.
+          - generic [ref=e195]:
+            - generic [ref=e196]: Growth Advisory
+            - generic [ref=e197]: Capital Readiness
+            - generic [ref=e198]: Market Entry
+          - link "Open a Conversation" [ref=e199] [cursor=pointer]:
+            - /url: /contact/
+          - generic [ref=e200]:
+            - button "Facebook (coming soon)" [disabled] [ref=e201]:
+              - generic [ref=e202]: 
+            - button "LinkedIn (coming soon)" [disabled] [ref=e203]:
+              - generic [ref=e204]: 
+            - button "Twitter (coming soon)" [disabled] [ref=e205]:
+              - generic [ref=e206]: 
+            - button "Instagram (coming soon)" [disabled] [ref=e207]:
+              - generic [ref=e208]: 
+        - generic [ref=e209]:
+          - heading "Navigate" [level=3] [ref=e210]
+          - list [ref=e211]:
+            - listitem [ref=e212]:
+              - link "Home" [ref=e213] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e214]:
+              - link "Our Company" [ref=e215] [cursor=pointer]:
+                - /url: /company/
+            - listitem [ref=e216]:
+              - link "Our Services" [ref=e217] [cursor=pointer]:
+                - /url: /services/
+            - listitem [ref=e218]:
+              - link "Memberships" [ref=e219] [cursor=pointer]:
+                - /url: /memberships/
+            - listitem [ref=e220]:
+              - link "Investors" [ref=e221] [cursor=pointer]:
+                - /url: /investors/
+            - listitem [ref=e222]:
+              - link "Resources" [ref=e223] [cursor=pointer]:
+                - /url: /resources/
+            - listitem [ref=e224]:
+              - link "Contact" [ref=e225] [cursor=pointer]:
+                - /url: /contact/
+          - generic [ref=e226]:
+            - generic [ref=e227]: Best next step
+            - strong [ref=e228]: Use the contact route to qualify the right service, membership or investor track.
+        - generic [ref=e229]:
+          - heading "Contact" [level=3] [ref=e230]
+          - generic [ref=e231]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: 
+              - generic [ref=e234]:
+                - strong [ref=e235]: Oficina Principal
+                - generic [ref=e236]: Lima, Perú
+            - generic [ref=e237]:
+              - generic [ref=e238]: 
+              - generic [ref=e239]:
+                - strong [ref=e240]: Teléfono
+                - generic [ref=e241]: +51-925038820
+            - generic [ref=e242]:
+              - generic [ref=e243]: 
+              - generic [ref=e244]:
+                - strong [ref=e245]: Email
+                - generic [ref=e246]: info@pmi-investment.com
+            - generic [ref=e247]:
+              - generic [ref=e248]: 
+              - generic [ref=e249]:
+                - strong [ref=e250]: Horario de Atención
+                - generic [ref=e251]: "Lun - Vie: 10:00 - 18:00"
+          - generic [ref=e252]:
+            - link "Email PMI" [ref=e253] [cursor=pointer]:
+              - /url: mailto:info@pmi-investment.com
+            - link "Call PMI" [ref=e254] [cursor=pointer]:
+              - /url: tel:+51925038820
+      - generic [ref=e255]:
+        - paragraph [ref=e257]: © 2026 PMI Investment S.A.C. Todos los derechos reservados.
+        - generic [ref=e258]:
+          - link "Llámanos" [ref=e259] [cursor=pointer]:
+            - /url: tel:+51925038820
+          - link "Escríbenos" [ref=e260] [cursor=pointer]:
+            - /url: mailto:info@pmi-investment.com

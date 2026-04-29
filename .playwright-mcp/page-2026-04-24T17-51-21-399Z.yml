@@ -1,0 +1,262 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - generic [ref=e7]: 
+          - text: Jr. Verrochio 222 San Borja | Lima - Peru
+        - generic [ref=e8]:
+          - generic [ref=e9]: 
+          - text: +51-925038820
+      - generic [ref=e10]:
+        - generic [ref=e11]:
+          - generic [ref=e12]: 
+          - link "alxmalaga@hispeed.ch" [ref=e13] [cursor=pointer]:
+            - /url: mailto:alxmalaga@hispeed.ch
+        - generic [ref=e15]:
+          - button "Facebook (coming soon)" [disabled] [ref=e16]:
+            - generic [ref=e17]: 
+          - button "LinkedIn (coming soon)" [disabled] [ref=e18]:
+            - generic [ref=e19]: 
+          - button "Twitter (coming soon)" [disabled] [ref=e20]:
+            - generic [ref=e21]: 
+          - button "Instagram (coming soon)" [disabled] [ref=e22]:
+            - generic [ref=e23]: 
+        - link " Portfolio" [ref=e25] [cursor=pointer]:
+          - /url: /portfolio/
+          - generic [ref=e26]: 
+          - text: Portfolio
+        - link " Contact" [ref=e28] [cursor=pointer]:
+          - /url: /contact/
+          - generic [ref=e29]: 
+          - text: Contact
+        - button "Select language" [ref=e32] [cursor=pointer]:
+          - img "ES" [ref=e33]
+          - generic [ref=e34]: ES
+          - generic [ref=e35]: 
+    - generic [ref=e38]:
+      - link "PMI Investment home" [ref=e40] [cursor=pointer]:
+        - /url: /
+        - img "PMI Investment" [ref=e41]
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: "Number #1"
+          - generic [ref=e46]: in Peru
+        - generic [ref=e47]:
+          - generic [ref=e48]: Industry Standard
+          - generic [ref=e49]: ISO 20022
+        - generic [ref=e50]:
+          - generic [ref=e51]: Trusted By
+          - generic [ref=e52]: 20,000 Customers
+    - navigation [ref=e55]:
+      - list [ref=e56]:
+        - listitem [ref=e57]:
+          - link "Home" [ref=e58] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e59]:
+          - link "Our Company " [ref=e60] [cursor=pointer]:
+            - /url: /company/
+            - text: Our Company
+            - generic [ref=e61]: 
+        - listitem [ref=e62]:
+          - link "Our Services " [ref=e63] [cursor=pointer]:
+            - /url: /services/
+            - text: Our Services
+            - generic [ref=e64]: 
+          - list [ref=e65]:
+            - listitem [ref=e66]:
+              - link "Opening Markets" [ref=e67] [cursor=pointer]:
+                - /url: /services/opening-markets/
+            - listitem [ref=e68]:
+              - link "Capital Raising" [ref=e69] [cursor=pointer]:
+                - /url: /services/capital-raising/
+            - listitem [ref=e70]:
+              - link "Strategy Development" [ref=e71] [cursor=pointer]:
+                - /url: /services/strategy-development/
+        - listitem [ref=e72]:
+          - link "Memberships " [ref=e73] [cursor=pointer]:
+            - /url: /memberships/
+            - text: Memberships
+            - generic [ref=e74]: 
+        - listitem [ref=e75]:
+          - link "Investors " [ref=e76] [cursor=pointer]:
+            - /url: /investors/
+            - text: Investors
+            - generic [ref=e77]: 
+        - listitem [ref=e78]:
+          - link "Sectors " [ref=e79] [cursor=pointer]:
+            - /url: /sectors/
+            - text: Sectors
+            - generic [ref=e80]: 
+        - listitem [ref=e81]:
+          - link "Events " [ref=e82] [cursor=pointer]:
+            - /url: /events/
+            - text: Events
+            - generic [ref=e83]: 
+        - listitem [ref=e84]:
+          - link "Resources " [ref=e85] [cursor=pointer]:
+            - /url: /resources/
+            - text: Resources
+            - generic [ref=e86]: 
+  - main [ref=e87]:
+    - generic [ref=e92]:
+      - 'heading "Preview: Our Company" [level=1] [ref=e94]'
+      - paragraph
+    - generic [ref=e97]:
+      - heading "Company Pages" [level=2] [ref=e98]
+      - paragraph [ref=e99]: Instead of exposing presentation logic directly on the site, PMI now has a clearer institutional section. This makes the company easier to understand for external audiences and creates a better base for future growth, team and credibility content.
+    - generic [ref=e102]:
+      - heading "Why It Works" [level=2] [ref=e103]
+      - generic [ref=e104]:
+        - article [ref=e105]:
+          - strong [ref=e106]: "3"
+          - generic [ref=e107]: Core layers
+          - paragraph [ref=e108]: Advisory, capital access and follow-through are separated clearly instead of being buried across slides.
+        - article [ref=e109]:
+          - strong [ref=e110]: "4"
+          - generic [ref=e111]: Subpages
+          - paragraph [ref=e112]: The company section is now ready to support both navigation and future content expansion.
+        - article [ref=e113]:
+          - strong [ref=e114]: "1"
+          - generic [ref=e115]: Source narrative
+          - paragraph [ref=e116]: The deck remains the content source, but the website gets cleaner public positioning.
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - heading "Start Here" [level=2] [ref=e121]
+        - paragraph [ref=e122]: If you are evaluating PMI as a strategic partner, investor interface or growth advisory platform, this is the place to open the right type of conversation.
+        - generic [ref=e123]:
+          - article [ref=e124]:
+            - generic [ref=e126]:
+              - heading "Institutional inquiries" [level=3] [ref=e127]
+              - paragraph [ref=e128]: For partnership, corporate profile or strategic positioning conversations.
+          - article [ref=e129]:
+            - generic [ref=e131]:
+              - heading "Management introductions" [level=3] [ref=e132]
+              - paragraph [ref=e133]: For teams that want to understand capability fit before deeper discussions.
+          - article [ref=e134]:
+            - generic [ref=e136]:
+              - heading "Navigation guidance" [level=3] [ref=e137]
+              - paragraph [ref=e138]: For visitors who need to be directed into the most relevant service or track.
+      - generic [ref=e139]:
+        - heading "Start a company conversation" [level=2] [ref=e140]
+        - paragraph [ref=e141]: Share the kind of conversation you want to have and PMI can route you to the right next step.
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - generic [ref=e144]: Full Name
+            - textbox "Full Name" [ref=e145]:
+              - /placeholder: Your name
+          - generic [ref=e146]:
+            - generic [ref=e147]: Email
+            - textbox "Email" [ref=e148]:
+              - /placeholder: your@email.com
+          - generic [ref=e149]:
+            - generic [ref=e150]: Area of Interest
+            - combobox "Area of Interest" [ref=e151]:
+              - option "Select one" [selected]
+              - option "Services"
+              - option "Memberships"
+              - option "Investors"
+              - option "Sectors"
+              - option "Resources"
+              - option "Company"
+          - generic [ref=e152]:
+            - generic [ref=e153]: Company
+            - textbox "Company" [ref=e154]:
+              - /placeholder: Company or organization
+          - generic [ref=e155]:
+            - generic [ref=e156]: Message
+            - textbox "Message" [ref=e157]:
+              - /placeholder: Tell PMI what you want to discuss
+          - generic [ref=e158]:
+            - button "Send Inquiry" [ref=e159] [cursor=pointer]
+            - paragraph [ref=e160]: The current prototype simulates successful delivery and is ready for backend wiring later.
+    - generic [ref=e163]:
+      - heading "Build Institutional Presence" [level=2] [ref=e164]
+      - paragraph [ref=e165]: This company section gives PMI a cleaner public face for clients, investors and partners without diluting confidential business-development material.
+      - link "Contact" [ref=e167] [cursor=pointer]:
+        - /url: /contact/
+  - contentinfo [ref=e169]:
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - generic [ref=e175]:
+            - generic [ref=e176]: Peru Investment Management
+            - generic [ref=e177]: PMI INVESTMENT
+          - paragraph [ref=e178]: PMI Investment S.A.C. estructura conversaciones de crecimiento, apertura de mercados y preparación de capital para empresas, inversionistas y aliados estratégicos en Perú.
+          - generic [ref=e179]:
+            - generic [ref=e180]: Growth Advisory
+            - generic [ref=e181]: Capital Readiness
+            - generic [ref=e182]: Market Entry
+          - link "Open a Conversation" [ref=e183] [cursor=pointer]:
+            - /url: /contact/
+          - generic [ref=e184]:
+            - button "Facebook (coming soon)" [disabled] [ref=e185]:
+              - generic [ref=e186]: 
+            - button "LinkedIn (coming soon)" [disabled] [ref=e187]:
+              - generic [ref=e188]: 
+            - button "Twitter (coming soon)" [disabled] [ref=e189]:
+              - generic [ref=e190]: 
+            - button "Instagram (coming soon)" [disabled] [ref=e191]:
+              - generic [ref=e192]: 
+        - generic [ref=e193]:
+          - heading "Navigate" [level=3] [ref=e194]
+          - list [ref=e195]:
+            - listitem [ref=e196]:
+              - link "Home" [ref=e197] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e198]:
+              - link "Our Company" [ref=e199] [cursor=pointer]:
+                - /url: /company/
+            - listitem [ref=e200]:
+              - link "Our Services" [ref=e201] [cursor=pointer]:
+                - /url: /services/
+            - listitem [ref=e202]:
+              - link "Memberships" [ref=e203] [cursor=pointer]:
+                - /url: /memberships/
+            - listitem [ref=e204]:
+              - link "Investors" [ref=e205] [cursor=pointer]:
+                - /url: /investors/
+            - listitem [ref=e206]:
+              - link "Resources" [ref=e207] [cursor=pointer]:
+                - /url: /resources/
+            - listitem [ref=e208]:
+              - link "Contact" [ref=e209] [cursor=pointer]:
+                - /url: /contact/
+          - generic [ref=e210]:
+            - generic [ref=e211]: Best next step
+            - strong [ref=e212]: Use the contact route to qualify the right service, membership or investor track.
+        - generic [ref=e213]:
+          - heading "Contact" [level=3] [ref=e214]
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - generic [ref=e217]: 
+              - generic [ref=e218]:
+                - strong [ref=e219]: Oficina Principal
+                - generic [ref=e220]: Lima, Perú
+            - generic [ref=e221]:
+              - generic [ref=e222]: 
+              - generic [ref=e223]:
+                - strong [ref=e224]: Teléfono
+                - generic [ref=e225]: +51-925038820
+            - generic [ref=e226]:
+              - generic [ref=e227]: 
+              - generic [ref=e228]:
+                - strong [ref=e229]: Email
+                - generic [ref=e230]: info@pmi-investment.com
+            - generic [ref=e231]:
+              - generic [ref=e232]: 
+              - generic [ref=e233]:
+                - strong [ref=e234]: Horario de Atención
+                - generic [ref=e235]: "Lun - Vie: 10:00 - 18:00"
+          - generic [ref=e236]:
+            - link "Email PMI" [ref=e237] [cursor=pointer]:
+              - /url: mailto:info@pmi-investment.com
+            - link "Call PMI" [ref=e238] [cursor=pointer]:
+              - /url: tel:+51925038820
+      - generic [ref=e239]:
+        - paragraph [ref=e241]: © 2026 PMI Investment S.A.C. Todos los derechos reservados.
+        - generic [ref=e242]:
+          - link "Llámanos" [ref=e243] [cursor=pointer]:
+            - /url: tel:+51925038820
+          - link "Escríbenos" [ref=e244] [cursor=pointer]:
+            - /url: mailto:info@pmi-investment.com

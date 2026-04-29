@@ -1,0 +1,40 @@
+{
+  "theme": "testting",
+  "title": "Strategy Development ",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "Peru carajo",
+  "intro": "Peru",
+  "description": "Strategy Development para crecimiento, expansión comercial y priorización de iniciativas con criterio financiero.",
+  "glance": [
+    "PMI"
+  ],
+  "sections": [
+    "Services"
+  ],
+  "blocks": [
+    {
+      "columns": 3,
+      "heading": "Key Features",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature. trrettwt"
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature. wertwetwertwet retertwe"
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature  erttrewtw wertwe wet we tewrtwe."
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

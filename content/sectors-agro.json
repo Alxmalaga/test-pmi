@@ -1,0 +1,60 @@
+{
+  "title": "Agriculture",
+  "eyebrow": {
+    "icon": "fa-location-dot",
+    "label": "Agriculture"
+  },
+  "intro": "Agriculture is a natural fit for the platform narrative because capital timing, market access and operating discipline are tightly connected. This page explains where PMI can help make agribusiness growth more financeable and more credible.",
+  "description": "Agriculture sector focus for PMI Investment, framed around capital readiness, operating discipline and strategic execution.",
+  "glanceTitle": "Sector priorities",
+  "glance": [
+    "Seasonality and liquidity timing have direct impact on decision quality.",
+    "Market access and operating visibility matter before scale capital can be deployed well.",
+    "Many businesses become more investable when reporting and capital logic are better structured."
+  ],
+  "actions": [
+    {
+      "href": "/sectors/",
+      "label": "Sectors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "PMI Value by Sector",
+      "cards": [
+        {
+          "title": "Growth planning",
+          "icon": "fa-tractor",
+          "text": "Translate production potential into clearer commercial priorities, channel choices and funding needs."
+        },
+        {
+          "title": "Liquidity structure",
+          "icon": "fa-droplet",
+          "text": "Support timing-sensitive cash and financing decisions tied to real harvesting, inventory and sales cycles."
+        },
+        {
+          "title": "Market positioning",
+          "icon": "fa-shop",
+          "text": "Improve how agribusiness operators present their route to lenders, investors and distribution partners."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Sector Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "Each sector page is built to show where PMI can improve decision quality, capital readiness and execution alignment in that vertical."
+  }
+}

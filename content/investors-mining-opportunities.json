@@ -1,0 +1,65 @@
+{
+  "title": "Mining Business Opportunities",
+  "eyebrow": {
+    "icon": "fa-seedling",
+    "label": "Mining Business Opportunities"
+  },
+  "intro": "Mining is the clearest bridge between PMI’s current positioning and a disciplined investment-platform narrative. This page frames the sector around screening quality, project readiness and execution visibility rather than generic deal promotion.",
+  "description": "Mining Business Opportunities within the PMI investment platform, with emphasis on screening quality, readiness and execution visibility.",
+  "glanceTitle": "Opportunity lens",
+  "glance": [
+    "Projects and operators that need structure, not only exposure to capital.",
+    "Expansion paths where documentation, milestones and execution control shape investability.",
+    "Opportunities where local operating realities matter as much as the headline growth story."
+  ],
+  "actions": [
+    {
+      "href": "/investors/",
+      "label": "Investors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Opportunity Structure",
+      "cards": [
+        {
+          "title": "Project framing",
+          "icon": "fa-industry",
+          "text": "Clarify stage, capital need, development logic and the dependencies that determine whether a mining opportunity is genuinely financeable."
+        },
+        {
+          "title": "Operational context",
+          "icon": "fa-helmet-safety",
+          "text": "Improve visibility on permitting, execution timing, counterparties and the practical realities that shape credibility."
+        },
+        {
+          "title": "Milestone discipline",
+          "icon": "fa-chart-area",
+          "text": "Support a clearer path from project narrative to investor communication, milestone tracking and transaction readiness."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Explore Opportunity Track",
+    "actions": [
+      {
+        "href": "/investors/information/",
+        "label": "Investor Info",
+        "secondary": false
+      },
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": true
+      }
+    ],
+    "text": "Each opportunity page is a public qualification layer designed to reduce noise early and support stronger investor conversations later."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Mineria",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-bullhorn",
+    "label": "Mining"
+  },
+  "intro": "Minas",
+  "description": "Mining event track for PMI Investment, designed to support briefing, education and structured follow-up.",
+  "glanceTitle": "What these sessions cover",
+  "glance": [
+    "Mining-focused growth and capital conversations.",
+    "Opportunity roundtables and operator briefings.",
+    "Sector-facing sessions that can later host agenda and registration blocks."
+  ],
+  "actions": [
+    {
+      "href": "/events/",
+      "label": "Events",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Event Formats",
+      "cards": [
+        {
+          "title": "Sector roundtables",
+          "icon": "fa-hill-rockslide",
+          "text": "A page ready for future invite-only or public mining forums built around real sector issues, not generic promotion."
+        },
+        {
+          "title": "Operator briefings",
+          "icon": "fa-hard-hat",
+          "text": "A route for practical sessions focused on project readiness, execution risk and capital logic."
+        },
+        {
+          "title": "Ecosystem visibility",
+          "icon": "fa-network-wired",
+          "text": "A place to connect investors, operators and partners around shared mining themes and next-step conversations."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Start Event Program",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This route is structured to support future event publishing, registration and recap content without needing a redesign."
+  },
+  "slug": "mineria"
+}

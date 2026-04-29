@@ -1,0 +1,21 @@
+{
+  "name": "gold-div1",
+  "kind": "section",
+  "tags": [],
+  "blocks": [
+    {
+      "type": "textImage",
+      "heading": "Capitalización y Expansión Estratégica",
+      "body": "Las nuevas políticas de formalización en Perú han creado un déficit crítico de capacidad de procesamiento. Buscamos socios estratégicos para capitalizar esta demanda insatisfecha mediante la expansión de nuestra planta a 150 TPD.\n\nBuscamos una inyección de capital de $4,197,945 destinada a:\n\nEsta inversión estratégica asegura una producción mensual constante estimada en 135 kg de oro.\n\nBasado en nuestro modelo financiero integral a 72 meses (6 años) que abarca las 3 fases de expansión (40 → 150 → 250 TPD):\n\nNuestro modelo de procesamiento permite rotar el inventario de oro cada 3-4 semanas. Esta alta velocidad de rotación permite reinvertir el capital de trabajo hasta 12 veces al año, maximizando el retorno sobre el capital invertido (ROIC) y reduciendo la exposición a la volatilidad del mercado.\n\n\"El sector de oro emergente de América Latina ofrece algunas de las oportunidades de inversión más prometedoras del mercado actual, con claridad regulatoria y ricos depósitos minerales creando condiciones ideales para retornos robustos.\"",
+      "image": "/images/web/invest-summit.jpg",
+      "imageAlt": "capital",
+      "imagePosition": "right",
+      "ctaLabel": "/contact",
+      "ctaHref": "#"
+    }
+  ],
+  "id": "gold-div1",
+  "createdAt": "2026-04-27T22:57:14.104Z",
+  "updatedAt": "2026-04-27T22:57:14.105Z",
+  "thumbHash": "68cf65dc310e5073"
+}

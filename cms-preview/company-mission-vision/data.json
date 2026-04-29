@@ -1,0 +1,203 @@
+{
+  "theme": "company",
+  "title": "Gold Processing Plant ·Investment Financial Dashboard",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-bullseye",
+    "label": "Mission and Vision"
+  },
+  "intro": "This page turns the strongest narrative from the deck into a public-facing statement of purpose: inclusive capital access, better execution and stronger local growth outcomes.",
+  "description": "Learn about PMP Investment S.A.C, Peru's premier mining investment promotion and advisory company.",
+  "glanceTitle": "Strategic direction",
+  "glance": [
+    "Mission: facilitate capital flow to high-potential businesses with structure and supervision.",
+    "Vision: unlock more inclusive growth by improving how smaller companies access opportunity.",
+    "Positioning: practical, disciplined and execution-oriented rather than purely aspirational."
+  ],
+  "actions": [
+    {
+      "href": "/company/profile/",
+      "label": "Profile",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mission in practice",
+      "cards": [
+        {
+          "title": "Better capital access",
+          "icon": "fa-hand-holding-dollar",
+          "text": "Reduce friction between promising companies and the funding structures they actually need."
+        },
+        {
+          "title": "Execution support",
+          "icon": "fa-sitemap",
+          "text": "Pair advisory with governance, tracking and operating discipline so funding decisions hold up after closing."
+        },
+        {
+          "title": "Local growth impact",
+          "icon": "fa-earth-americas",
+          "text": "Support business expansion in Peru through stronger readiness, clearer planning and more resilient decision-making."
+        }
+      ]
+    },
+    {
+      "title": "Vision in Practice",
+      "body": "The long-term ambition is not only more capital moving into growth businesses, but better use of that capital. That means more structure, more transparency and a more scalable path from local potential to credible expansion."
+    }
+  ],
+  "cta": {
+    "title": "Align Company Narrative",
+    "actions": [
+      {
+        "href": "/company/value-proposition/",
+        "label": "Value Proposition",
+        "secondary": false
+      }
+    ],
+    "text": "This mission-and-vision page gives PMI a cleaner institutional layer that can anchor services, investor pages and future resources."
+  },
+  "blocks": [
+    {
+      "_id": "08404a25-6ae1-4995-9524-4eaf7e5f67c1",
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "_id": "d16d5198-0d52-4539-8ce1-427c429a9b52",
+      "columns": 4,
+      "heading": "",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "45383703-48cc-4997-84e2-d79f6528f8a0",
+      "columns": 4,
+      "heading": "",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "609599b8-ec0c-4c1b-b379-d3cffd65c6c9",
+      "columns": 4,
+      "heading": "",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "962251e5-71af-4b1d-a844-03ba68446718",
+      "columns": 4,
+      "heading": "",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

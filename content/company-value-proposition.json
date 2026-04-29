@@ -1,0 +1,76 @@
+{
+  "theme": "company",
+  "title": "Value Proposition",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-gem",
+    "label": "Value Proposition"
+  },
+  "intro": "PMI is positioned as a platform model, not a generic advisory boutique. It helps issuers, investors and partners move through a cleaner path from qualification to execution.",
+  "description": "PMI differentiates itself through a platform model that combines curated access, readiness discipline and execution continuity.",
+  "glanceTitle": "Differentiation pillars",
+  "glance": [
+    "A multi-sided model serving issuers, investors and commercial partners at the same time.",
+    "Readiness before outreach, so capital conversations start with stronger signals.",
+    "Execution support after first contact, reducing drop-off between interest and mandate."
+  ],
+  "actions": [
+    {
+      "href": "/services/",
+      "label": "Services",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Core Differentiators",
+      "cards": [
+        {
+          "title": "Platform coordination",
+          "icon": "fa-diagram-project",
+          "text": "PMI connects sourcing, structuring, investor communication and execution oversight instead of leaving each step fragmented across vendors."
+        },
+        {
+          "title": "Stage-matched capital logic",
+          "icon": "fa-filter-circle-dollar",
+          "text": "Funding conversations are shaped around business maturity, use of proceeds and investor fit rather than generic fundraising language."
+        },
+        {
+          "title": "Readiness discipline",
+          "icon": "fa-list-check",
+          "text": "The model prioritizes qualification, materials and data quality before teams spend time in low-probability investor conversations."
+        },
+        {
+          "title": "Repeatable monetization",
+          "icon": "fa-arrows-turn-to-dots",
+          "text": "Advisory fees, membership logic, investor services and partnership channels make the model more scalable than one-off consulting projects."
+        }
+      ]
+    },
+    {
+      "title": "Why It Matters",
+      "body": "This page should answer one practical question fast. Issuers need better readiness, investors need better screening, and partners need a more structured path from introduction to execution."
+    }
+  ],
+  "cta": {
+    "title": "From Positioning to Offers",
+    "actions": [
+      {
+        "href": "/services/opening-markets/",
+        "label": "Opening Markets",
+        "secondary": false
+      },
+      {
+        "href": "/services/capital-raising/",
+        "label": "Capital Raising",
+        "secondary": true
+      }
+    ],
+    "text": "Once the platform logic is clear, the next step is to see how PMI applies it through capital raising, opening markets, memberships and investor-facing routes."
+  }
+}

@@ -1,0 +1,80 @@
+<h2>Section-merge: visual click-to-pick flow</h2>
+<p class="subtitle">Three steps. Tell me if any step should be different.</p>
+
+<div class="section">
+  <div class="label">Step 1 — Source</div>
+  <div class="mockup">
+    <div class="mockup-header">Pick source page or upload HTML</div>
+    <div class="mockup-body" style="padding:12px;">
+      <div style="display:flex;gap:8px;">
+        <input class="mock-input" placeholder="🔍 Search any page or content..." style="flex:1;">
+        <button class="mock-button">+ Upload HTML</button>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <div class="placeholder" style="height:80px;flex:1;">Home</div>
+        <div class="placeholder" style="height:80px;flex:1;background:#e0f0ff;border:2px solid #0a84ff;">Services ✓</div>
+        <div class="placeholder" style="height:80px;flex:1;">Company</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">Step 2 — Click the section in live preview</div>
+  <div class="mockup">
+    <div class="mockup-header">Sandboxed iframe — hover outlines, click selects</div>
+    <div class="mockup-body" style="padding:0;">
+      <div style="background:#f0f0f0;height:60px;display:flex;align-items:center;padding:0 16px;border-bottom:1px solid #ddd;">
+        <span style="font-weight:600;">PMI</span>
+        <span style="margin-left:auto;font-size:12px;color:#888;">Header (excluded)</span>
+      </div>
+      <div style="padding:12px;border:2px dashed #ccc;margin:8px;">
+        <div style="font-size:11px;color:#888;">Hero section</div>
+        <div class="placeholder" style="height:90px;">Hero — Strategy Development</div>
+      </div>
+      <div style="padding:12px;border:3px solid #0a84ff;background:#e0f0ff;margin:8px;position:relative;">
+        <div style="position:absolute;top:-12px;right:8px;background:#0a84ff;color:white;font-size:11px;padding:2px 8px;border-radius:3px;">SELECTED — &lt;section.cards-3col&gt;</div>
+        <div style="font-size:11px;color:#0a84ff;font-weight:600;">Cards · 3 columns · 4 dependencies</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:6px;">
+          <div class="placeholder" style="height:50px;">Card A</div>
+          <div class="placeholder" style="height:50px;">Card B</div>
+          <div class="placeholder" style="height:50px;">Card C</div>
+        </div>
+      </div>
+      <div style="padding:12px;border:2px dashed #ccc;margin:8px;">
+        <div style="font-size:11px;color:#888;">CTA banner</div>
+        <div class="placeholder" style="height:50px;">Get in touch</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="label">Step 3 — Sanitization report + visual drop zone on destination</div>
+  <div class="split">
+    <div class="mockup">
+      <div class="mockup-header">Strict rewrite — what will change</div>
+      <div class="mockup-body" style="padding:10px;font-size:12px;line-height:1.7;">
+        <div>✓ Renamed <code>.gdlr-cards</code> → <code>.pmi-cards</code></div>
+        <div>✓ Mapped color <code>#3a8dff</code> → <code>var(--pmi-primary)</code></div>
+        <div>✓ Copied 3 images → <code>/assets/images/imported/</code></div>
+        <div>✓ Dropped inline jQuery hover (replaced with CSS)</div>
+        <div>⚠ Font <code>Roboto Slab</code> not in project — using <code>--pmi-font-heading</code></div>
+        <div>✓ Stripped 2 unused CSS rules</div>
+        <button class="mock-button" style="margin-top:8px;">Continue →</button>
+      </div>
+    </div>
+    <div class="mockup">
+      <div class="mockup-header">Drop on destination page</div>
+      <div class="mockup-body" style="padding:0;">
+        <div class="placeholder" style="margin:6px;height:40px;">Hero</div>
+        <div style="margin:6px;height:8px;background:#0a84ff;border-radius:4px;text-align:center;color:white;font-size:10px;line-height:8px;">DROP HERE</div>
+        <div class="placeholder" style="margin:6px;height:50px;">Stats row</div>
+        <div style="margin:6px;height:6px;background:#e8e8e8;border-radius:3px;"></div>
+        <div class="placeholder" style="margin:6px;height:40px;">CTA</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<p class="subtitle">Does this flow match your expectations? Anything to add/remove? Reply in terminal.</p>

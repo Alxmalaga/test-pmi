@@ -1,0 +1,150 @@
+{
+  "name": "company-profile",
+  "kind": "page",
+  "tags": [
+    "Company"
+  ],
+  "blocks": [
+    {
+      "bgImage": "../../assets/startup-funding-CfrSlg27.jpg",
+      "ctaHref": "/",
+      "ctaLabel": "Back to Home",
+      "heading": "Selected client work shaped around capital, governance and financial control.",
+      "overlay": 0.45,
+      "subheading": "These cases summarize the kind of engagements PMI structures for growing businesses and investor-facing operations: fundraising readiness, family capital stewardship and accounting visibility for decision-making.",
+      "type": "hero"
+    },
+    {
+      "body": "Capital readiness and investor narrative work for ventures moving from opportunistic fundraising to a structured process.\n\nGovernance, reporting cadence and portfolio oversight for private capital with long-term preservation goals.\n\nManagement reporting and accounting control work for businesses that need cleaner visibility before scaling.",
+      "ctaHref": "/pages/portfolio/startup-funding/",
+      "ctaLabel": "Open Case",
+      "heading": "Startup Funding",
+      "image": "/images/web/startup-funding-CfrSlg27.webp",
+      "imageAlt": "Startup funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Family Asset Management",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Accounting Advisory",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "bgColor": "#0e2340",
+      "heading": "Ready to invest?",
+      "primaryHref": "/contact/",
+      "primaryLabel": "Contact Us",
+      "secondaryHref": "/prospectus/",
+      "secondaryLabel": "View Prospectus",
+      "subheading": "Join our network of investors and explore verified opportunities.",
+      "type": "cta"
+    },
+    {
+      "columns": 3,
+      "heading": "5 Pasos para Invertir",
+      "items": [
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "Card",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "bgColor": "var(--pmi-dark)",
+      "heading": "Ready to invest?",
+      "primaryHref": "/contact/",
+      "primaryLabel": "Contact Us",
+      "secondaryHref": "/prospectus/",
+      "secondaryLabel": "View Prospectus",
+      "subheading": "Join our network of investors and explore verified opportunities.",
+      "type": "cta"
+    },
+    {
+      "_id": "c9a48ab3-f324-42bb-bf1b-a67ea8d353b5",
+      "bgColor": "#0e2340",
+      "heading": "Â¿Listo para estructurar su siguiente mandato de crecimiento?",
+      "primaryHref": "/consultoria-financiera/contacto/",
+      "primaryLabel": "Solicitar Consulta",
+      "secondaryHref": "/pages/consultoria-financiera/",
+      "secondaryLabel": "Ver ConsultorÃ­a Financiera",
+      "subheading": "PMI Investment S.A.C puede integrar estrategia, capital y ejecuciÃ³n en una sola ruta operativa, con hitos medibles y mayor velocidad de decisiÃ³n.",
+      "type": "cta"
+    }
+  ],
+  "createdFrom": "company-profile",
+  "dependencies": {
+    "images": [],
+    "css": [],
+    "fonts": []
+  },
+  "id": "company-profile",
+  "createdAt": "2026-04-27T23:49:56.962Z",
+  "updatedAt": "2026-04-27T23:49:56.962Z",
+  "thumbHash": "fe9a02e3a2ae9f4b"
+}

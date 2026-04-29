@@ -1,0 +1,48 @@
+{
+  "name": "pasos",
+  "kind": "section",
+  "tags": [],
+  "blocks": [
+    {
+      "type": "cards",
+      "heading": "5 Pasos para Invertir",
+      "columns": 3,
+      "items": [
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        },
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        },
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        },
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        },
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        },
+        {
+          "icon": "fa-star",
+          "title": "Card",
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "id": "pasos",
+  "createdAt": "2026-04-27T23:08:49.330Z",
+  "updatedAt": "2026-04-27T23:08:49.330Z",
+  "thumbHash": "e7ddcf34767dd0d9"
+}

@@ -1,0 +1,140 @@
+{
+  "theme": "company",
+  "title": "Company Profile – PMP Investment S.A.C",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-bullseye",
+    "label": "Mission and Vision"
+  },
+  "intro": "This page turns the strongest narrative from the deck into a public-facing statement of purpose: inclusive capital access, better execution and stronger local growth outcomes.",
+  "description": "Learn about PMP Investment S.A.C, Peru's premier mining investment promotion and advisory company.",
+  "glanceTitle": "Strategic direction",
+  "glance": [
+    "Mission: facilitate capital flow to high-potential businesses with structure and supervision.",
+    "Vision: unlock more inclusive growth by improving how smaller companies access opportunity.",
+    "Positioning: practical, disciplined and execution-oriented rather than purely aspirational."
+  ],
+  "actions": [
+    {
+      "href": "/company/profile/",
+      "label": "Profile",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Mission in practice",
+      "cards": [
+        {
+          "title": "Better capital access",
+          "icon": "fa-hand-holding-dollar",
+          "text": "Reduce friction between promising companies and the funding structures they actually need."
+        },
+        {
+          "title": "Execution support",
+          "icon": "fa-sitemap",
+          "text": "Pair advisory with governance, tracking and operating discipline so funding decisions hold up after closing."
+        },
+        {
+          "title": "Local growth impact",
+          "icon": "fa-earth-americas",
+          "text": "Support business expansion in Peru through stronger readiness, clearer planning and more resilient decision-making."
+        }
+      ]
+    },
+    {
+      "title": "Vision in Practice",
+      "body": "The long-term ambition is not only more capital moving into growth businesses, but better use of that capital. That means more structure, more transparency and a more scalable path from local potential to credible expansion."
+    }
+  ],
+  "cta": {
+    "title": "Align Company Narrative",
+    "actions": [
+      {
+        "href": "/company/value-proposition/",
+        "label": "Value Proposition",
+        "secondary": false
+      }
+    ],
+    "text": "This mission-and-vision page gives PMI a cleaner institutional layer that can anchor services, investor pages and future resources."
+  },
+  "blocks": [
+    {
+      "_id": "a58b1b02-adf9-42d2-b809-4313bc469138",
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Company Profile",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "_id": "142c0fc8-48e0-4fcd-a2c4-f1f6be04372d",
+      "columns": 2,
+      "heading": "Read The Story Behind Our Success",
+      "items": [
+        {
+          "title": "Read The Story Behind Our Success",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": "PMP Investment S.A.C\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\toperates as a specialized mining investment promotion center\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\theadquartered in Lima, Peru, delivering expert guidance on\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tstrategic and financial matters to domestic and\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinternational clients across Peru's mining sector.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tWe recognize that Peru's mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tsector is attracting unprecedented levels of\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tglobal capital investment. Our core focus lies in crafting\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcustomized solutions through strategic analysis and balanced\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tfunding approaches, combining local and international\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tresources to align with our clients' objectives.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tWe specialize in mining\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinvestment promotion and organizational\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdevelopment, delivering strategic advisory services to\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\ttackle complex challenges. Through comprehensive solutions,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twe enable our clients to effectively manage and thrive in\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPeru's dynamic mining capital markets."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "b5b1e7bf-9be7-4955-a308-c0f210b72768",
+      "columns": 3,
+      "heading": "",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "a651f77b-8666-4450-9d6e-6240bed63311",
+      "columns": 2,
+      "heading": "We have more than ten years of experience",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-star",
+          "text": ""
+        },
+        {
+          "title": "We have more than ten years of experience",
+          "icon": "fa-star",
+          "text": "PMP Investment S.A.C has more than a decade of experience in\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPeruvian mining investment promotion, connecting global\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinvestors with exceptional opportunities while ensuring\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tsustainable and responsible mining practices."
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

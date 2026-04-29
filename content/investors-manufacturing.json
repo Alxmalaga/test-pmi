@@ -1,0 +1,65 @@
+{
+  "title": "Manufacturing Business Opportunities",
+  "eyebrow": {
+    "icon": "fa-seedling",
+    "label": "Manufacturing Business Opportunities"
+  },
+  "intro": "Manufacturing turns the platform narrative into an industrial-growth route: better process visibility, stronger reporting and more disciplined expansion planning before capital is deployed.",
+  "description": "Manufacturing Business Opportunities within the PMI investment platform, with emphasis on screening quality, readiness and execution visibility.",
+  "glanceTitle": "Opportunity lens",
+  "glance": [
+    "Businesses improving operating scale, margins or installed capacity.",
+    "Teams that need better reporting and clearer justification for growth capital.",
+    "Opportunities where process discipline materially improves investor confidence."
+  ],
+  "actions": [
+    {
+      "href": "/investors/",
+      "label": "Investors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Opportunity Structure",
+      "cards": [
+        {
+          "title": "Scale planning",
+          "icon": "fa-gears",
+          "text": "Organize investment around process upgrades, capacity decisions and demand assumptions that can withstand external review."
+        },
+        {
+          "title": "Operational clarity",
+          "icon": "fa-warehouse",
+          "text": "Improve visibility on throughput, costs and where capital can realistically unlock productivity or margin gains."
+        },
+        {
+          "title": "Expansion readiness",
+          "icon": "fa-arrow-up-right-dots",
+          "text": "Prepare manufacturers for stronger conversations with lenders, investors and strategic partners as scale needs increase."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Explore Opportunity Track",
+    "actions": [
+      {
+        "href": "/investors/information/",
+        "label": "Investor Info",
+        "secondary": false
+      },
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": true
+      }
+    ],
+    "text": "Each opportunity page is a public qualification layer designed to reduce noise early and support stronger investor conversations later."
+  }
+}

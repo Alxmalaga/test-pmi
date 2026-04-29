@@ -1,0 +1,80 @@
+{
+  "title": "Copper Services",
+  "eyebrow": {
+    "icon": "fa-medal",
+    "label": "Copper Services"
+  },
+  "intro": "Copper is the lightest entry tier. It gives businesses a cleaner starting point through diagnostic clarity, early structure and a path into stronger support if needed.",
+  "description": "Copper Services within the PMI membership model.",
+  "glanceTitle": "Best for",
+  "glance": [
+    "Businesses with limited internal structure today.",
+    "Founders needing a first diagnostic and clear next steps.",
+    "Companies not yet ready for heavier recurring support."
+  ],
+  "actions": [
+    {
+      "href": "/memberships/",
+      "label": "Memberships",
+      "secondary": false
+    },
+    {
+      "href": "/memberships/how-it-works/",
+      "label": "How It Works",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is included",
+      "cards": [
+        {
+          "title": "Initial diagnostic",
+          "icon": "fa-stethoscope",
+          "text": "A focused review of the current situation, risks, blind spots and immediate priorities."
+        },
+        {
+          "title": "Next-step roadmap",
+          "icon": "fa-route",
+          "text": "A practical action path so the company knows what to fix before scaling support."
+        },
+        {
+          "title": "Low-friction entry",
+          "icon": "fa-person-rays",
+          "text": "An accessible way to start engaging with PMI without overcommitting too early."
+        }
+      ]
+    },
+    {
+      "title": "Delivery profile",
+      "proofs": [
+        {
+          "label": "Support depth",
+          "text": "A lightweight offer built for clarity and direction.",
+          "value": "Entry"
+        },
+        {
+          "label": "Engagement model",
+          "text": "Best used to understand readiness before selecting broader support.",
+          "value": "Foundational"
+        },
+        {
+          "label": "Capital posture",
+          "text": "Ideal when the company must first organize itself before external conversations.",
+          "value": "Early"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Tier Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "PMI can direct companies into the level of support that fits their maturity, urgency and capital-readiness needs."
+  }
+}

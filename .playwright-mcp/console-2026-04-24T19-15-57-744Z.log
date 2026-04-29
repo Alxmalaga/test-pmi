@@ -1,0 +1,40 @@
+[     416ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/admin/index.html:68
+[    1248ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/pages' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html:0
+[    1250ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/pages:0
+[    1306ms] [ERROR] TypeError: Failed to fetch
+    at request (http://127.0.0.1:8080/admin/api.js:5:21)
+    at Object.listPages (http://127.0.0.1:8080/admin/api.js:21:20)
+    at Module.render (http://127.0.0.1:8080/admin/views/dashboard.js:17:50)
+    at route (http://127.0.0.1:8080/admin/app.js:18:61)
+    at http://127.0.0.1:8080/admin/app.js:49:1 @ http://127.0.0.1:8080/admin/app.js:26
+[    1329ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/status' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html:0
+[    1329ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/status:0
+[   36845ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/pages' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html#/pages:0
+[   36845ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/pages:0
+[   36845ms] [ERROR] TypeError: Failed to fetch
+    at request (http://127.0.0.1:8080/admin/api.js:5:21)
+    at Object.listPages (http://127.0.0.1:8080/admin/api.js:21:20)
+    at Module.render (http://127.0.0.1:8080/admin/views/pages-list.js:19:31)
+    at route (http://127.0.0.1:8080/admin/app.js:19:51) @ http://127.0.0.1:8080/admin/app.js:26
+[   43128ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/nav' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html#/nav:0
+[   43128ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/nav:0
+[   43128ms] [ERROR] TypeError: Failed to fetch
+    at request (http://127.0.0.1:8080/admin/api.js:5:21)
+    at Object.getNav (http://127.0.0.1:8080/admin/api.js:45:17)
+    at Module.render (http://127.0.0.1:8080/admin/views/nav-editor.js:11:23)
+    at route (http://127.0.0.1:8080/admin/app.js:22:49) @ http://127.0.0.1:8080/admin/app.js:26
+[   44626ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/images' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html#/images:0
+[   44626ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/images:0
+[   44627ms] [ERROR] TypeError: Failed to fetch
+    at request (http://127.0.0.1:8080/admin/api.js:5:21)
+    at Object.listImages (http://127.0.0.1:8080/admin/api.js:35:21)
+    at refresh (http://127.0.0.1:8080/admin/views/images.js:31:33)
+    at Module.render (http://127.0.0.1:8080/admin/views/images.js:28:9)
+    at route (http://127.0.0.1:8080/admin/app.js:21:49) @ http://127.0.0.1:8080/admin/app.js:26
+[   49151ms] [ERROR] Access to fetch at 'http://127.0.0.1:4000/api/status' from origin 'http://127.0.0.1:8080' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: The 'Access-Control-Allow-Origin' header has a value 'http://localhost:8080' that is not equal to the supplied origin. Have the server send the header with a valid value. @ http://127.0.0.1:8080/admin/index.html#/publish:0
+[   49152ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://127.0.0.1:4000/api/status:0
+[   49152ms] [ERROR] TypeError: Failed to fetch
+    at request (http://127.0.0.1:8080/admin/api.js:5:21)
+    at Object.gitStatus (http://127.0.0.1:8080/admin/api.js:49:20)
+    at Module.render (http://127.0.0.1:8080/admin/views/publish.js:8:24)
+    at route (http://127.0.0.1:8080/admin/app.js:24:51) @ http://127.0.0.1:8080/admin/app.js:26

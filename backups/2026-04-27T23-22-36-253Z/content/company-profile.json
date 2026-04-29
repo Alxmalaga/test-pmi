@@ -1,0 +1,158 @@
+{
+  "theme": "company",
+  "title": "Company Profile",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-id-card",
+    "label": "Company Profile"
+  },
+  "intro": "PMI positions itself as a consulting-driven investment platform for companies that need more than introductions: they need structure, clarity and commercial follow-through.",
+  "description": "PMI Investment structures growth opportunities through capital readiness, strategic advisory and execution support.",
+  "glanceTitle": "Profile at a glance",
+  "glance": [
+    "Focus on businesses that need capital access tied to operating discipline.",
+    "Works across Peru-facing growth strategies, investor readiness and market-opening mandates.",
+    "Built to bridge local execution realities with international expectations."
+  ],
+  "actions": [
+    {
+      "href": "/company/value-proposition/",
+      "label": "Value Proposition",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Core Capabilities",
+      "cards": [
+        {
+          "title": "Capital structuring",
+          "icon": "fa-chart-line",
+          "text": "Debt, equity and hybrid pathways shaped around business maturity, documentation and investor expectations."
+        },
+        {
+          "title": "Strategic guidance",
+          "icon": "fa-compass",
+          "text": "Commercial positioning, market logic and decision frameworks that help companies move with more confidence."
+        },
+        {
+          "title": "Execution oversight",
+          "icon": "fa-diagram-project",
+          "text": "Support that continues after the initial strategy, so decisions convert into measurable operating progress."
+        }
+      ]
+    },
+    {
+      "title": "Best Fit",
+      "body": "PMI is best positioned where businesses need a combination of financial logic, commercial orientation and accountability. It is not a passive intermediary and not a pure pitch-deck shop. The emphasis is on getting companies genuinely ready for growth conversations and then helping them sustain those decisions."
+    }
+  ],
+  "cta": {
+    "title": "See Full Company View",
+    "actions": [
+      {
+        "href": "/company/mission-vision/",
+        "label": "Mission",
+        "secondary": false
+      },
+      {
+        "href": "/company/value-proposition/",
+        "label": "Value Proposition",
+        "secondary": true
+      }
+    ],
+    "text": "Continue into mission, vision and value proposition to see how the company narrative fits together."
+  },
+  "blocks": [
+    {
+      "bgImage": "../../assets/startup-funding-CfrSlg27.jpg",
+      "ctaHref": "/",
+      "ctaLabel": "Back to Home",
+      "heading": "Selected client work shaped around capital, governance and financial control.",
+      "overlay": 0.45,
+      "subheading": "These cases summarize the kind of engagements PMI structures for growing businesses and investor-facing operations: fundraising readiness, family capital stewardship and accounting visibility for decision-making.",
+      "type": "hero"
+    },
+    {
+      "body": "Capital readiness and investor narrative work for ventures moving from opportunistic fundraising to a structured process.\n\nGovernance, reporting cadence and portfolio oversight for private capital with long-term preservation goals.\n\nManagement reporting and accounting control work for businesses that need cleaner visibility before scaling.",
+      "ctaHref": "/pages/portfolio/startup-funding/",
+      "ctaLabel": "Open Case",
+      "heading": "Startup Funding",
+      "image": "/images/web/startup-funding-CfrSlg27.webp",
+      "imageAlt": "Startup funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Family Asset Management",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Accounting Advisory",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "bgColor": "#0e2340",
+      "heading": "Ready to invest?",
+      "primaryHref": "/contact/",
+      "primaryLabel": "Contact Us",
+      "secondaryHref": "/prospectus/",
+      "secondaryLabel": "View Prospectus",
+      "subheading": "Join our network of investors and explore verified opportunities.",
+      "type": "cta"
+    },
+    {
+      "bgColor": "var(--pmi-dark)",
+      "heading": "Ready to invest?",
+      "primaryHref": "/contact/",
+      "primaryLabel": "Contact Us",
+      "secondaryHref": "/prospectus/",
+      "secondaryLabel": "View Prospectus",
+      "subheading": "Join our network of investors and explore verified opportunities.",
+      "type": "cta"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

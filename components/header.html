@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<!-- PMI Header Component - Three Level Navigation -->
+<header class="pmi-header pmi-sticky-navigation" data-sticky-navigation>
+  
+  <!-- LEVEL 1: TOP BAR (transparent, with flags) -->
+  <div class="pmi-top-bar">
+    <div class="pmi-container pmi-top-bar-inner">
+      <!-- LEFT: address + phone -->
+      <div class="pmi-top-bar-left">
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-map-marker pmi-top-bar-icon"></i>
+          Jr. Verrochio 222 San Borja | Lima - Peru
+        </span>
+        <span class="pmi-top-bar-divider"></span>
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-phone pmi-top-bar-icon"></i>
+          +51-925038820
+        </span>
+      </div>
+      <!-- RIGHT: email | social icons | Portfolio | Contact | lang switcher -->
+      <div class="pmi-top-bar-right">
+        <span class="pmi-top-bar-item">
+          <i class="fa fa-envelope-o pmi-top-bar-icon"></i>
+          <a href="mailto:alxmalaga@hispeed.ch" class="pmi-top-bar-link">
+            alxmalaga@hispeed.ch
+          </a>
+        </span>
+        <span class="pmi-top-bar-divider"></span>
+        <div class="pmi-top-bar-social">
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Facebook (coming soon)" disabled="">
+            <i class="fa fa-facebook"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="LinkedIn (coming soon)" disabled="">
+            <i class="fa fa-linkedin"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Twitter (coming soon)" disabled="">
+            <i class="fa fa-twitter"></i>
+          </button>
+          <button type="button" class="pmi-top-bar-social-icon" aria-label="Instagram (coming soon)" disabled="">
+            <i class="fa fa-instagram"></i>
+          </button>
+        </div>
+        <span class="pmi-top-bar-divider"></span>
+        <a href="/portfolio/" class="pmi-top-bar-link pmi-top-bar-portfolio">
+          <i class="fa fa-briefcase pmi-top-bar-icon"></i> Portfolio
+        </a>
+        <span class="pmi-top-bar-divider"></span>
+        <!-- Contact lives here in the top bar — NOT in the main nav -->
+        <a href="/contact/" class="pmi-top-bar-link pmi-top-bar-contact">
+          <i class="fa fa-envelope pmi-top-bar-icon"></i> Contact
+        </a>
+        <span class="pmi-top-bar-divider"></span>
+        <!-- Language switcher — flag icons -->
+        <div class="pmi-lang-switcher">
+          <button class="pmi-lang-current-btn" id="pmi-lang-current-btn" aria-haspopup="listbox" aria-label="Select language">
+            <img src="https://flagcdn.com/w40/pe.png" alt="ES" class="pmi-lang-flag" id="pmi-lang-current-flag" width="24" height="24">
+            <span class="pmi-lang-current-label" id="pmi-lang-current-label">ES</span>
+            <i class="fa fa-caret-down pmi-lang-caret"></i>
+          </button>
+          <div class="pmi-lang-dropdown-menu" role="listbox">
+            <button class="pmi-lang-option pmi-lang-option--active" data-lang="pe" data-flag="https://flagcdn.com/w40/pe.png" data-label="Español" role="option">
+              <img src="https://flagcdn.com/w40/pe.png" alt="PE" class="pmi-lang-flag" width="22" height="22">
+              <span>Español</span>
+            </button>
+            <button class="pmi-lang-option" data-lang="en" data-flag="https://flagcdn.com/w40/gb.png" data-label="English" role="option">
+              <img src="https://flagcdn.com/w40/gb.png" alt="UK" class="pmi-lang-flag" width="22" height="22">
+              <span>English</span>
+            </button>
+            <button class="pmi-lang-option" data-lang="de" data-flag="https://flagcdn.com/w40/de.png" data-label="Deutsch" role="option">
+              <img src="https://flagcdn.com/w40/de.png" alt="DE" class="pmi-lang-flag" width="22" height="22">
+              <span>Deutsch</span>
+            </button>
+          </div>
+        </div>
+      </div><!-- /.pmi-top-bar-right -->
+    </div><!-- /.pmi-container -->
+  </div><!-- /.pmi-top-bar -->
+
+  <!-- LEVEL 2: MIDDLE BAR (transparent over hero, min-height: 152px) -->
+  <div class="pmi-middle-bar" id="pmi-middle-bar">
+    <div class="pmi-container">
+      <div class="pmi-middle-bar-inner">
+        
+        <!-- LEFT: PMI logo -->
+        <div class="pmi-logo">
+          <a href="/" aria-label="PMI Investment home">
+            <img src="/assets/images/pmi-logo.png" alt="PMI Investment">
+          </a>
+        </div>
+
+        <!-- RIGHT: Three stat boxes + CTA button -->
+        <div class="pmi-middle-bar-right">
+          <div class="pmi-stat-boxes">
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Number #1</div>
+              <div class="pmi-stat-label">in Peru</div>
+            </div>
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Industry Standard</div>
+              <div class="pmi-stat-label">ISO 20022</div>
+            </div>
+            <div class="pmi-stat-box">
+              <div class="pmi-stat-number">Trusted By</div>
+              <div class="pmi-stat-label">20,000 Customers</div>
+            </div>
+          </div>
+          <div class="pmi-middle-bar-cta">
+            <a href="/contact/" class="pmi-btn-investor">Request Briefing</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- LEVEL 3: MAIN NAV BAR (blue background) -->
+  <div class="pmi-header-main" id="pmi-header-main">
+    <div class="pmi-container">
+      <nav class="pmi-navigation">
+
+        <!-- Menu -->
+        <ul class="pmi-nav-menu">
+
+          <!-- Home -->
+          <li class="pmi-nav-item">
+            <a href="/" class="pmi-nav-link">Home</a>
+          </li>
+
+          <!-- Our Company -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/company/" class="pmi-nav-link">Our Company <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/company/profile/">Company Profile</a></li>
+              <li><a href="/company/team/">About Our Team</a></li>
+              <li><a href="/company/mission-vision/">Mission and Vision</a></li>
+              <li><a href="/company/value-proposition/">Value Proposition</a></li>
+            </ul>
+          </li>
+
+          <!-- Our Services -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/services/" class="pmi-nav-link">Our Services <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/services/opening-markets/">Opening Markets</a></li>
+              <li><a href="/services/capital-raising/">Capital Raising</a></li>
+              <li><a href="/services/strategy-development/">Strategy Development</a></li>
+            </ul>
+          </li>
+
+          <!-- Memberships -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/memberships/" class="pmi-nav-link">Memberships <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/memberships/how-it-works/">How does it work</a></li>
+              <li><a href="/memberships/gold/">Gold Services</a></li>
+              <li><a href="/memberships/silver/">Silver Services</a></li>
+              <li><a href="/memberships/copper/">Copper Services</a></li>
+            </ul>
+          </li>
+
+          <!-- Investors -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/investors/" class="pmi-nav-link">Investors <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/investors/information/">Information for Investors</a></li>
+              <li><a href="/investors/support/">Investor Support</a></li>
+              <li><a href="/investors/mining-opportunities/">Mining Business Opportunities</a></li>
+              <li><a href="/investors/agro/">Agro Business Opportunities</a></li>
+              <li><a href="/investors/manufacturing/">Manufacturing Business Opportunities</a></li>
+            </ul>
+          </li>
+
+          <!-- Sectors -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/sectors/" class="pmi-nav-link">Sectors <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/sectors/mining/">Mining</a></li>
+              <li><a href="/sectors/agro/">Agriculture</a></li>
+              <li><a href="/sectors/manufacturing/">Manufacturing</a></li>
+            </ul>
+          </li>
+
+          <!-- Events -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/events/" class="pmi-nav-link">Events <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/events/international/">International</a></li>
+              <li><a href="/events/financial/">Financial</a></li>
+              <li><a href="/events/mining/">Mining</a></li>
+            </ul>
+          </li>
+
+          <!-- Resources -->
+          <li class="pmi-nav-item pmi-nav-dropdown">
+            <a href="/resources/" class="pmi-nav-link">Resources <i class="fa fa-angle-down pmi-dropdown-arrow"></i></a>
+            <ul class="pmi-submenu">
+              <li><a href="/resources/peruvian-market/">Peruvian Market</a></li>
+              <li><a href="/resources/insights/">Insights</a></li>
+              <li><a href="/resources/prd/">Prototype PRD</a></li>
+            </ul>
+          </li>
+
+          <!-- NOTE: Contact has been moved to the top bar (pmi-top-bar-contact) -->
+          <!-- It should NOT appear in the main nav menu -->
+
+        </ul>
+
+        <!-- Mobile Toggle -->
+        <button class="pmi-menu-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </div>
+</header>
+<!-- PMI HERO CONTENT PLACEHOLDER: Inserted after nav bar for correct stacking order -->
+<section id="pmi-hero-content-root"></section>

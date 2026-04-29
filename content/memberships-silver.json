@@ -1,0 +1,80 @@
+{
+  "title": "Silver Services",
+  "eyebrow": {
+    "icon": "fa-medal",
+    "label": "Silver Services"
+  },
+  "intro": "Silver offers a balanced structure for companies that need order, better visibility and recurring guidance, but are not yet operating at the intensity required for a deeper Gold engagement.",
+  "description": "Silver Services within the PMI membership model.",
+  "glanceTitle": "Best for",
+  "glance": [
+    "Businesses improving control and reporting.",
+    "Teams that need periodic but not constant guidance.",
+    "Companies building toward future financing readiness."
+  ],
+  "actions": [
+    {
+      "href": "/memberships/",
+      "label": "Memberships",
+      "secondary": false
+    },
+    {
+      "href": "/memberships/how-it-works/",
+      "label": "How It Works",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is included",
+      "cards": [
+        {
+          "title": "Core reporting",
+          "icon": "fa-table-cells-large",
+          "text": "Essential visibility across cash, priorities, obligations and operating performance."
+        },
+        {
+          "title": "Structured guidance",
+          "icon": "fa-compass-drafting",
+          "text": "Practical recommendations and review sessions tied to monthly or recurring decision points."
+        },
+        {
+          "title": "Growth preparation",
+          "icon": "fa-seedling",
+          "text": "A stable base for companies that are getting ready for more advanced support later."
+        }
+      ]
+    },
+    {
+      "title": "Delivery profile",
+      "proofs": [
+        {
+          "label": "Support depth",
+          "text": "A middle tier with clear value and manageable intensity.",
+          "value": "Balanced"
+        },
+        {
+          "label": "Engagement model",
+          "text": "Built around steady review cycles instead of constant intervention.",
+          "value": "Periodic"
+        },
+        {
+          "label": "Capital posture",
+          "text": "Useful when financing is not immediate but preparation needs to start.",
+          "value": "Progressive"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Tier Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "PMI can direct companies into the level of support that fits their maturity, urgency and capital-readiness needs."
+  }
+}

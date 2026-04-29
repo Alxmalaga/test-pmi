@@ -1,0 +1,62 @@
+{
+  "theme": "resources",
+  "title": "Insights",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-lightbulb",
+    "label": "Insights"
+  },
+  "intro": "The deck contains a lot of strong interpretive material. This page turns that into a proper insight hub for public content, future articles and structured thought leadership.",
+  "description": "Public-facing insight pages around capital readiness, scaling discipline and execution quality.",
+  "glanceTitle": "Insight themes",
+  "glance": [
+    "Capital readiness before outreach begins.",
+    "Scalable advisory and operating discipline.",
+    "How technology, structure and follow-through reduce friction."
+  ],
+  "actions": [
+    {
+      "href": "/resources/",
+      "label": "Resources",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Editorial directions already available",
+      "cards": [
+        {
+          "title": "Readiness insights",
+          "icon": "fa-clipboard-list",
+          "text": "Content on diagnostics, reporting gaps and why fragmented preparation weakens growth decisions."
+        },
+        {
+          "title": "Scalability insights",
+          "icon": "fa-robot",
+          "text": "Public discussion of how digital systems and structured workflows improve advisory scale."
+        },
+        {
+          "title": "Execution insights",
+          "icon": "fa-wave-square",
+          "text": "Short explainers on follow-through, accountability and what turns advisory into real progress."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Build Content Layer",
+    "actions": [
+      {
+        "href": "/resources/peruvian-market/",
+        "label": "Market",
+        "secondary": false
+      }
+    ],
+    "text": "Insights is where PMI can continue publishing without forcing every piece of thinking into a service page."
+  }
+}

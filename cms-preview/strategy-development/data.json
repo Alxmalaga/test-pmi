@@ -1,0 +1,156 @@
+{
+  "theme": "strategy",
+  "title": "Strategy Development | PMI Investment S.A.C",
+  "heroBg": "/images/portfolio/startup-funding.jpg",
+  "eyebrow": "",
+  "intro": "intro",
+  "description": "Strategy Development para crecimiento, expansión comercial y priorización de iniciativas con criterio financiero.",
+  "glance": [],
+  "sections": [
+    "pmi-nav-bar"
+  ],
+  "blocks": [
+    {
+      "bgImage": "/images/web/strategy-development-CC_Tdr9H.jpg",
+      "ctaHref": "/services/",
+      "ctaLabel": "Back to Services",
+      "heading": "Strategy Development",
+      "overlay": 0.45,
+      "subheading": "This service helps management teams make fewer scattered bets and more deliberate decisions. PMI translates growth intent into a decision framework that connects strategic priorities, operating constraints and measurable financial impact.",
+      "type": "hero"
+    },
+    {
+      "body": "Decision focus\n\nWhen strategy is vague, capital and management attention get diluted. We help teams define a sharper roadmap for growth, partnerships, market entry and operating model improvements so leadership can move with fewer contradictions.\n\nTypical triggers",
+      "ctaHref": "",
+      "ctaLabel": "Peru",
+      "heading": "Clarify what to pursue now, what to postpone and what to stop funding.",
+      "image": "/images/web/pmi-dash1.png",
+      "imageAlt": "funding",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "A concise view of initiatives ordered by strategic value, timing and internal capacity.\n\nTranslation of strategy into governance, reporting cadence and ownership structure.\n\nMilestones, checkpoints and adjustment logic to keep the strategy actionable after approval.\n\nPMI can turn a broad growth agenda into a smaller, more executable set of decisions backed by financial and operating criteria.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Priority map",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "columns": 2,
+      "heading": "Priority map",
+      "items": [
+        {
+          "title": "Card 1",
+          "icon": "fa-map",
+          "text": "tewtwrv"
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Operating model lens",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-th-large",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "columns": 2,
+      "heading": "Execution rhythm",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-bullseye",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "bd4d0945-18ff-46d2-9ad9-07f828231063",
+      "bgImage": "../../../assets/strategy-development-CC_Tdr9H.jpg",
+      "ctaHref": "/services/",
+      "ctaLabel": "Back to Services",
+      "heading": "Strategy Development",
+      "overlay": 0.45,
+      "subheading": "This service helps management teams make fewer scattered bets and more deliberate decisions. PMI translates growth intent into a decision framework that connects strategic priorities, operating constraints and measurable financial impact.",
+      "type": "hero"
+    },
+    {
+      "_id": "d0a454d0-f989-4456-b4ca-5897c264d6b2",
+      "body": "Decision focus\n\nWhen strategy is vague, capital and management attention get diluted. We help teams define a sharper roadmap for growth, partnerships, market entry and operating model improvements so leadership can move with fewer contradictions.\n\nTypical triggers",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Clarify what to pursue now, what to postpone and what to stop funding.",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "_id": "5ac6c66a-842c-4168-ba13-d80a28077031",
+      "body": "A concise view of initiatives ordered by strategic value, timing and internal capacity.\n\nTranslation of strategy into governance, reporting cadence and ownership structure.\n\nMilestones, checkpoints and adjustment logic to keep the strategy actionable after approval.\n\nPMI can turn a broad growth agenda into a smaller, more executable set of decisions backed by financial and operating criteria.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Priority map",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "_id": "237ffcf0-8d6b-4436-8cc0-951914912019",
+      "columns": 2,
+      "heading": "Priority map",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-map",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "cada2e08-f6cb-4938-9e3e-34daa3d3f9aa",
+      "columns": 2,
+      "heading": "Operating model lens",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-th-large",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "_id": "141e1401-397f-410b-a5f9-c1c0829716d6",
+      "columns": 2,
+      "heading": "Execution rhythm",
+      "items": [
+        {
+          "title": "",
+          "icon": "fa-bullseye",
+          "text": ""
+        }
+      ],
+      "type": "cards"
+    }
+  ],
+  "i18n": {
+    "de": {},
+    "en": {},
+    "es": {}
+  },
+  "seo": {}
+}

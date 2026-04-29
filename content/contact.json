@@ -1,0 +1,141 @@
+{
+  "theme": "contact",
+  "title": "Contact PMI",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": {
+    "icon": "fa-paper-plane",
+    "label": "Contact PMI"
+  },
+  "intro": "This page consolidates the public next step for all the new routes created from the deck: services, memberships, investors, sectors, resources and company pages.",
+  "description": "Contact PMI Investment to discuss services, memberships, investor pathways or sector-specific opportunities.",
+  "glanceTitle": "Best reasons to reach out",
+  "glance": [
+    "You need help preparing for capital access or market expansion.",
+    "You want to understand which membership or support model fits best.",
+    "You are exploring a sector or investor pathway and want a direct conversation."
+  ],
+  "spotlight": {
+    "title": "One shared entry point across the new site architecture",
+    "badge": "Conversion Hub",
+    "text": "Contact now works as the common routing layer for company, services, memberships, investors, sectors and resources, keeping conversion logic consistent across the prototype.",
+    "tiles": [
+      {
+        "icon": "fa-paper-plane",
+        "label": "Shared intake point",
+        "value": "1 Form"
+      },
+      {
+        "icon": "fa-diagram-next",
+        "label": "Routed into the right section",
+        "value": "6 Tracks"
+      },
+      {
+        "icon": "fa-comments",
+        "label": "Lower-friction first contact",
+        "value": "Fast"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "href": "/services/",
+      "label": "Services",
+      "secondary": false
+    },
+    {
+      "href": "/memberships/",
+      "label": "Memberships",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Before You Contact PMI",
+      "cards": [
+        {
+          "title": "Business context",
+          "icon": "fa-building",
+          "text": "A short description of the company, sector and the decision you are trying to move forward."
+        },
+        {
+          "title": "Capital need",
+          "icon": "fa-money-check-dollar",
+          "text": "If relevant, the kind of financing, timing or growth objective currently on the table."
+        },
+        {
+          "title": "Current constraints",
+          "icon": "fa-list",
+          "text": "The reporting, market, documentation or execution issues that are making progress harder."
+        }
+      ]
+    },
+    {
+      "title": "Next Steps",
+      "steps": [
+        {
+          "title": "Initial review",
+          "step": "1",
+          "text": "PMI reviews your inquiry and identifies the most relevant route or support model."
+        },
+        {
+          "title": "Fit conversation",
+          "step": "2",
+          "text": "A follow-up discussion clarifies urgency, readiness and likely next steps."
+        },
+        {
+          "title": "Recommended path",
+          "step": "3",
+          "text": "You are directed toward the most relevant service, membership tier or strategic workstream."
+        },
+        {
+          "title": "Execution start",
+          "step": "4",
+          "text": "Once scope is clear, the work can move into a practical engagement structure."
+        }
+      ]
+    }
+  ],
+  "conversion": {
+    "title": "Send a direct inquiry",
+    "form": {
+      "title": "Tell PMI what you need",
+      "buttonLabel": "Send Inquiry",
+      "text": "Leave a short message and PMI can route your request into the right workstream.",
+      "type": "General inquiry"
+    },
+    "signals": [
+      {
+        "title": "Growth and capital",
+        "icon": "fa-arrow-up-right-dots",
+        "text": "For companies exploring market expansion, capital readiness or investor-facing support."
+      },
+      {
+        "title": "Membership support",
+        "icon": "fa-crown",
+        "text": "For visitors who want help selecting the right ongoing support model."
+      },
+      {
+        "title": "Investor and sector inquiry",
+        "icon": "fa-users-viewfinder",
+        "text": "For partners, investors or sector-specific visitors who need guidance on where to begin."
+      }
+    ],
+    "text": "This form is the shared conversion point for the new content architecture. It captures intent cleanly and keeps the next step simple."
+  },
+  "cta": {
+    "title": "Move from Narrative to Action",
+    "actions": [
+      {
+        "href": "/services/",
+        "label": "Services",
+        "secondary": false
+      },
+      {
+        "href": "/investors/",
+        "label": "Investors",
+        "secondary": true
+      }
+    ],
+    "text": "This contact route becomes the common next step across the newly integrated company, investor, membership, sector and resource pages."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "theme": "company",
+  "title": "Our Company | PMI Investment S.A.C",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "PMI Investment S.A.C â€” institutional platform for growth, capital structuring and execution support in Peru.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "columns": 3,
+      "heading": "Accounting Advisory",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    }
+  ]
+}

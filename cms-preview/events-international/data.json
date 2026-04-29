@@ -1,0 +1,63 @@
+{
+  "title": "International",
+  "eyebrow": {
+    "icon": "fa-bullhorn",
+    "label": "International"
+  },
+  "intro": "International events are the natural place to publish PMI’s cross-border market-opening narrative and connect it to future briefings, investor sessions and partner conversations with regional or global audiences.",
+  "description": "International event track for PMI Investment, designed to support briefing, education and structured follow-up.",
+  "glanceTitle": "What these sessions cover",
+  "glance": [
+    "Cross-border opportunity briefings.",
+    "Market-opening and expansion sessions.",
+    "Partner-facing updates for regional and global audiences."
+  ],
+  "actions": [
+    {
+      "href": "/events/",
+      "label": "Events",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Event Formats",
+      "cards": [
+        {
+          "title": "Market briefings",
+          "icon": "fa-earth-americas",
+          "text": "Short-format sessions on Peru-facing growth themes, access barriers and the commercial context external audiences need first."
+        },
+        {
+          "title": "Partner sessions",
+          "icon": "fa-user-group",
+          "text": "Convenings designed for ecosystem mapping, qualified introductions and structured follow-up afterward."
+        },
+        {
+          "title": "Recap publishing",
+          "icon": "fa-book-open",
+          "text": "A route ready for post-event summaries, recordings and follow-up materials that extend the value of each session."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Start Event Program",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This route is structured to support future event publishing, registration and recap content without needing a redesign."
+  },
+  "blocks": [],
+  "i18n": {},
+  "seo": {}
+}

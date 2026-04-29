@@ -1,0 +1,61 @@
+{
+  "theme": "minerias",
+  "title": "Mining",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "Mining event track for PMI Investment, designed to support briefing, education and structured follow-up.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "bgImage": "/images/web/header/exploracion-mienra%20(1).jpeg",
+      "ctaHref": "/contact/",
+      "ctaLabel": "Get Started",
+      "heading": "Your Headline Here",
+      "overlay": 0.45,
+      "subheading": "A compelling subtitle that supports your main message.",
+      "type": "hero"
+    },
+    {
+      "columns": 3,
+      "heading": "Key Features",
+      "items": [
+        {
+          "title": "Feature One",
+          "icon": "fa-star",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Two",
+          "icon": "fa-bolt",
+          "text": "Short description of this feature."
+        },
+        {
+          "title": "Feature Three",
+          "icon": "fa-shield",
+          "text": "Short description of this feature."
+        }
+      ],
+      "type": "cards"
+    },
+    {
+      "heading": "What Our Partners Say",
+      "items": [
+        {
+          "author": "John Smith",
+          "quote": "An outstanding opportunity with a solid team behind it.",
+          "role": "CEO, Acme Capital"
+        },
+        {
+          "author": "María Rodríguez",
+          "quote": "The due diligence and financial modeling gave us confidence.",
+          "role": "CFO, Inversiones Andinas"
+        }
+      ],
+      "type": "testimonial"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

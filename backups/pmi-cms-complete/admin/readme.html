@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PMI CMS — Usage Guide</title>
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ===== RESET ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  background: #f0f2f5;
+  color: #1e293b;
+  line-height: 1.7;
+}
+
+/* ===== LAYOUT ===== */
+.wrapper {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #0c1f3a 0%, #0e2340 100%);
+  color: #cbd5e1;
+  padding: 1.5rem 0;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-brand {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  padding: 0 1.5rem 1rem;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.sidebar-brand span { color: #3cb0c9; }
+.sidebar-brand small { font-weight: 400; font-size: .7rem; color: #94a3b8; margin-left: auto; }
+
+/* --- Section label --- */
+.sidebar-section {
+  padding: .75rem 1.5rem .35rem;
+  font-size: .65rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* --- Plain nav links --- */
+.sidebar-nav { flex: 1; }
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .55rem 1.5rem;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: .875rem;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: all .15s;
+}
+.sidebar-nav a:hover { background: rgba(255,255,255,.06); color: #e2e8f0; }
+.sidebar-nav a.is-active { background: rgba(255,255,255,.08); color: #fff; border-left-color: #3cb0c9; }
+.sidebar-nav a i { width: 1.1rem; text-align: center; font-size: .95rem; }
+
+/* --- Accordion group --- */
+.sidebar-group { border-bottom: 1px solid rgba(255,255,255,.05); }
+.sidebar-group-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .6rem 1.5rem;
+  color: #94a3b8;
+  font-size: .875rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  border-left: 3px solid transparent;
+  font-family: inherit;
+  transition: all .15s;
+}
+.sidebar-group-toggle:hover { background: rgba(255,255,255,.06); color: #e2e8f0; }
+.sidebar-group-toggle.is-open { color: #fff; border-left-color: #3cb0c9; background: rgba(255,255,255,.04); }
+.sidebar-group-toggle i.fa-main { width: 1.1rem; text-align: center; font-size: .95rem; }
+.sidebar-group-toggle .chevron { margin-left: auto; font-size: .7rem; transition: transform .2s; }
+.sidebar-group-toggle.is-open .chevron { transform: rotate(90deg); }
+
+.sidebar-group-items {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .25s ease;
+  background: rgba(0,0,0,.15);
+}
+.sidebar-group-items.is-open { max-height: 600px; }
+.sidebar-group-items a {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  padding: .45rem 1.5rem .45rem 2.75rem;
+  color: #64748b;
+  text-decoration: none;
+  font-size: .8rem;
+  font-weight: 400;
+  border-left: 3px solid transparent;
+  transition: all .15s;
+}
+.sidebar-group-items a:hover { color: #cbd5e1; background: rgba(255,255,255,.04); }
+.sidebar-group-items a.is-active { color: #3cb0c9; border-left-color: #3cb0c9; background: rgba(60,176,201,.06); }
+.sidebar-group-items a i { width: .9rem; text-align: center; font-size: .8rem; }
+
+.sidebar-foot {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid rgba(255,255,255,.08);
+  margin-top: auto;
+}
+.sidebar-foot a {
+  color: #64748b;
+  text-decoration: none;
+  font-size: .8rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+.sidebar-foot a:hover { color: #3cb0c9; }
+
+/* ===== MAIN CONTENT ===== */
+.content {
+  max-width: 960px;
+  padding: 2.5rem 3rem;
+}
+
+/* ===== HEADER BANNER ===== */
+.banner {
+  background: linear-gradient(135deg, #0e2340 0%, #1a3a6b 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 2rem 2.5rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.banner::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 300px;
+  height: 300px;
+  background: rgba(60, 176, 201, .08);
+  border-radius: 50%;
+}
+.banner h1 { font-size: 1.75rem; font-weight: 800; margin-bottom: .35rem; position: relative; z-index: 1; }
+.banner p { font-size: .95rem; color: #94a3b8; position: relative; z-index: 1; }
+.banner-badge {
+  display: inline-block;
+  background: rgba(60, 176, 201, .15);
+  color: #3cb0c9;
+  font-size: .7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  padding: .2rem .6rem;
+  border-radius: 4px;
+  margin-bottom: .75rem;
+}
+.badge-new {
+  display: inline-block;
+  background: rgba(16,185,129,.15);
+  color: #059669;
+  font-size: .65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  padding: .1rem .45rem;
+  border-radius: 3px;
+  margin-left: .4rem;
+  vertical-align: middle;
+}
+
+/* ===== SECTION HEADERS ===== */
+h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+  padding-bottom: .5rem;
+  border-bottom: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+h2:first-of-type { margin-top: 0; }
+h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 1.5rem 0 .5rem;
+  color: #334155;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  margin-bottom: .75rem;
+  color: #fff;
+}
+.card-icon.blue   { background: linear-gradient(135deg, #3b82f6, #2563eb); }
+.card-icon.teal   { background: linear-gradient(135deg, #14b8a6, #0d9488); }
+.card-icon.purple { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+.card-icon.orange { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.card-icon.green  { background: linear-gradient(135deg, #10b981, #059669); }
+.card-icon.red    { background: linear-gradient(135deg, #ef4444, #dc2626); }
+.card-icon.indigo { background: linear-gradient(135deg, #6366f1, #4f46e5); }
+.card h4 { font-size: .95rem; font-weight: 600; margin-bottom: .25rem; }
+.card p  { font-size: .85rem; color: #64748b; }
+
+/* ===== BLOCK TYPES GRID ===== */
+.block-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: .85rem;
+  margin-bottom: 1.5rem;
+}
+.block-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  gap: .85rem;
+  align-items: flex-start;
+}
+.block-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3cb0c9;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.block-card h5 { font-size: .875rem; font-weight: 600; margin-bottom: .2rem; }
+.block-card p  { font-size: .78rem; color: #64748b; line-height: 1.5; }
+
+/* ===== TABLES ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .875rem;
+  margin-bottom: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+thead { background: #f8fafc; }
+th {
+  text-align: left;
+  padding: .65rem .85rem;
+  font-weight: 600;
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #64748b;
+  border-bottom: 2px solid #e2e8f0;
+}
+td {
+  padding: .6rem .85rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: top;
+}
+tr:last-child td { border-bottom: none; }
+td code { font-size: .8rem; }
+tr:hover td { background: #f8fafc; }
+
+/* ===== CODE BLOCKS ===== */
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .82rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+code {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .82rem;
+  background: #f1f5f9;
+  padding: .15rem .35rem;
+  border-radius: 4px;
+  color: #0e2340;
+}
+pre code { background: none; padding: 0; color: inherit; }
+
+/* ===== TIP / NOTE BLOCKS ===== */
+.tip {
+  background: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  font-size: .875rem;
+}
+.tip strong { color: #1e40af; }
+.warning {
+  background: #fefce8;
+  border-left: 4px solid #eab308;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  font-size: .875rem;
+}
+.warning strong { color: #a16207; }
+.success-note {
+  background: #f0fdf4;
+  border-left: 4px solid #22c55e;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  font-size: .875rem;
+}
+.success-note strong { color: #15803d; }
+
+/* ===== FEATURES GRID ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.feature-item {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  text-align: center;
+}
+.feature-item i { font-size: 1.5rem; color: #3cb0c9; margin-bottom: .5rem; }
+.feature-item h4 { font-size: .85rem; font-weight: 600; margin-bottom: .25rem; }
+.feature-item p  { font-size: .78rem; color: #64748b; }
+
+/* ===== LIST STYLING ===== */
+ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+li { margin-bottom: .35rem; font-size: .9rem; }
+
+/* ===== API TABLE ===== */
+.api-method {
+  display: inline-block;
+  font-size: .7rem;
+  font-weight: 700;
+  padding: .15rem .45rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  min-width: 3.5rem;
+  text-align: center;
+}
+.api-get    { background: #dbeafe; color: #1d4ed8; }
+.api-post   { background: #d1fae5; color: #047857; }
+.api-put    { background: #fef3c7; color: #b45309; }
+.api-delete { background: #fee2e2; color: #b91c1c; }
+
+/* ===== DIRECTORY TREE ===== */
+.dir-tree {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .82rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+.dir-tree .comment { color: #94a3b8; font-style: italic; }
+.dir-tree .new-file { color: #059669; font-weight: 600; }
+
+/* ===== FLOW STEPS ===== */
+.flow-steps {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+}
+.flow-step {
+  display: flex;
+  gap: .85rem;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: .85rem 1rem;
+}
+.flow-step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0e2340;
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: .1rem;
+}
+.flow-step-body h5 { font-size: .875rem; font-weight: 600; margin-bottom: .15rem; }
+.flow-step-body p  { font-size: .8rem; color: #64748b; margin: 0; }
+
+/* ===== ACCORDION NOTE ===== */
+.accordion-demo {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+.accordion-demo-header {
+  background: #f8fafc;
+  padding: .75rem 1rem;
+  font-size: .8rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.accordion-demo-body {
+  padding: 1rem 1.25rem;
+  font-size: .85rem;
+  color: #475569;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .wrapper { grid-template-columns: 1fr; }
+  .sidebar { position: relative; height: auto; }
+  .content { padding: 1.5rem; }
+  .banner { padding: 1.5rem; }
+  .card-grid { grid-template-columns: 1fr; }
+  .features { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .features { grid-template-columns: 1fr; }
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- ===== SIDEBAR =====
+       RECOMMENDATION: This standalone sidebar (for readme.html) stays here as-is.
+       For the main CMS sidebar (index.html / cms-nav), add the Block Builder as an
+       accordion group BELOW the Publish link — see the "Sidebar Accordion" section in
+       this guide for the exact HTML snippet to copy into index.html.
+  -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <i class="fa fa-cog"></i> PMI <span>CMS</span>
+      <small>v1.1</small>
+    </div>
+
+    <div class="sidebar-section">Contents</div>
+    <nav class="sidebar-nav">
+      <a href="#architecture" class="is-active"><i class="fa fa-sitemap"></i> Architecture</a>
+      <a href="#requirements"><i class="fa fa-check-circle"></i> Requirements</a>
+      <a href="#setup"><i class="fa fa-rocket"></i> First-time Setup</a>
+      <a href="#workflow"><i class="fa fa-repeat"></i> Daily Workflow</a>
+      <a href="#ui-tour"><i class="fa fa-desktop"></i> Admin UI Tour</a>
+    </nav>
+
+    <!-- Accordion: Block Builder -->
+    <div class="sidebar-group">
+      <button class="sidebar-group-toggle" onclick="toggleGroup(this)">
+        <i class="fa fa-cubes fa-main"></i> Block Builder
+        <i class="fa fa-chevron-right chevron"></i>
+      </button>
+      <div class="sidebar-group-items">
+        <a href="#block-overview"><i class="fa fa-info-circle"></i> Overview</a>
+        <a href="#block-import"><i class="fa fa-upload"></i> Import HTML</a>
+        <a href="#block-library"><i class="fa fa-th-large"></i> Block Library</a>
+        <a href="#block-canvas"><i class="fa fa-paint-brush"></i> Canvas Editor</a>
+        <a href="#block-types"><i class="fa fa-list-ul"></i> Block Types</a>
+        <a href="#block-install"><i class="fa fa-download"></i> Installation</a>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#safety"><i class="fa fa-shield"></i> Safety</a>
+      <a href="#features"><i class="fa fa-star"></i> Key Features</a>
+      <a href="#publish"><i class="fa fa-cloud-upload"></i> Publish Feature</a>
+      <a href="#directory"><i class="fa fa-folder-open"></i> Directory Layout</a>
+      <a href="#api"><i class="fa fa-code"></i> API Reference</a>
+      <a href="#sidebar-accordion"><i class="fa fa-bars"></i> Sidebar Accordion</a>
+      <a href="#troubleshooting"><i class="fa fa-life-ring"></i> Troubleshooting</a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a href="http://127.0.0.1:8080/admin/" target="_blank" rel="noopener">
+        <i class="fa fa-arrow-left"></i> Back to Admin
+      </a>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="content">
+
+    <!-- Banner -->
+    <div class="banner">
+      <div class="banner-badge"><i class="fa fa-book"></i> Documentation</div>
+      <h1><i class="fa fa-file-text-o"></i> PMI CMS — Usage Guide</h1>
+      <p>A modern, file-based CMS for the PMI static site. Every change is reviewed and backed up. Now with visual Block Builder.</p>
+    </div>
+
+    <!-- Architecture -->
+    <h2 id="architecture"><i class="fa fa-sitemap"></i> Architecture Overview</h2>
+    <div class="card">
+      <p>Two servers run side by side. The admin SPA (browser) calls the CMS backend via CORS. The backend is locked to <code>127.0.0.1</code> and only allows origins <code>localhost:8080</code> / <code>127.0.0.1:8080</code>.</p>
+    </div>
+    <table>
+      <thead><tr><th>Server</th><th>Port</th><th>What it does</th><th>Start command</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Site / admin UI</strong> (live-server)</td>
+          <td><code>8080</code></td>
+          <td>Serves the public site, admin SPA at <code>/admin/</code>, and preview iframes</td>
+          <td><code>npm run dev</code></td>
+        </tr>
+        <tr>
+          <td><strong>CMS backend</strong> (Express)</td>
+          <td><code>4000</code></td>
+          <td>REST API at <code>/api/*</code> — reads/writes content, diffs, backups, git status</td>
+          <td><code>npm run cms</code></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Requirements -->
+    <h2 id="requirements"><i class="fa fa-check-circle"></i> Requirements</h2>
+    <div class="card">
+      <ul>
+        <li>Node.js 18+</li>
+        <li>npm</li>
+      </ul>
+    </div>
+
+    <!-- Setup -->
+    <h2 id="setup"><i class="fa fa-rocket"></i> First-time Setup</h2>
+    <pre><code>npm install
+# optional: seed content/*.json from existing HTML pages
+npm run cms:migrate:dry   # preview what would be extracted
+npm run cms:migrate       # actually write content/&lt;slug&gt;.json files</code></pre>
+
+    <!-- Workflow -->
+    <h2 id="workflow"><i class="fa fa-repeat"></i> Daily Workflow</h2>
+    <p style="margin-bottom:.75rem;font-size:.9rem;">Open <strong>two terminals</strong> in the project root:</p>
+    <pre><code># terminal 1 — public site + admin UI
+npm run dev
+
+# terminal 2 — CMS API
+npm run cms</code></pre>
+    <div class="tip">
+      <strong><i class="fa fa-lightbulb-o"></i> Tip:</strong> Keep both running while editing. If either stops, the admin UI will throw <code>Failed to fetch</code> errors.
+    </div>
+    <p style="font-size:.9rem;">Then open: <a href="http://127.0.0.1:8080/admin/" target="_blank"><strong>http://127.0.0.1:8080/admin/</strong></a></p>
+
+    <!-- UI Tour -->
+    <h2 id="ui-tour"><i class="fa fa-desktop"></i> Admin UI Tour</h2>
+    <p style="margin-bottom:1rem;font-size:.9rem;color:#64748b;">The sidebar has seven main views:</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon blue"><i class="fa fa-th-large"></i></div>
+        <h4>Dashboard <code>#/</code></h4>
+        <p>Git repo status (clean / dirty file count) + grid of all content pages with quick-edit links.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon teal"><i class="fa fa-file-text-o"></i></div>
+        <h4>Pages <code>#/pages</code></h4>
+        <p>Filterable list of every <code>content/&lt;slug&gt;.json</code> file. Search by slug, title or theme. Click to open the editor.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon purple"><i class="fa fa-pencil-square-o"></i></div>
+        <h4>Page Editor <code>#/page/&lt;slug&gt;</code></h4>
+        <p>Two-tab view: <strong>Fields</strong> (dynamic form from JSON shape) + <strong>Blocks</strong> (visual block builder). Live iframe preview on the right. Save runs a diff before writing.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon orange"><i class="fa fa-image"></i></div>
+        <h4>Images <code>#/images</code></h4>
+        <p>Browse and upload to <code>assets/images/</code>. Drag-and-drop or click to choose. Uploads are resized/optimized automatically via <code>sharp</code>.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon green"><i class="fa fa-bars"></i></div>
+        <h4>Navigation <code>#/nav</code></h4>
+        <p>Edit the main site menu. Supports labels, hrefs, reordering, nesting and delete. Updates both <code>components/header.html</code> and <code>content/_nav.json</code>.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon red"><i class="fa fa-plus-circle"></i></div>
+        <h4>New Page <code>#/new</code></h4>
+        <p>Create a new page from an archetype (content, detail, opportunity, event, membership-tier). Writes both <code>content/&lt;slug&gt;.json</code> and <code>&lt;slug&gt;/index.html</code> in one diff.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon indigo"><i class="fa fa-cubes"></i></div>
+        <h4>Block Builder <code>#/blocks</code> <span class="badge-new">New</span></h4>
+        <p>Standalone visual block composer. Select a page, import HTML or add blocks from the library, reorder and edit them, then save back to the page JSON via diff review.</p>
+      </div>
+    </div>
+
+    <div class="card" style="border-left:4px solid #3cb0c9;">
+      <h4 style="display:flex;align-items:center;gap:.5rem;"><i class="fa fa-cloud-upload" style="color:#3cb0c9;"></i> Publish <code>#/publish</code></h4>
+      <p style="font-size:.85rem;color:#64748b;">Shows <code>git status</code>, lets you select changed files, write a commit message, and dry-run or publish. Runs <code>git add</code> / <code>git commit</code> / <code>git push</code> on the backend.</p>
+    </div>
+
+    <!-- ====================================================
+         BLOCK BUILDER — NEW SECTION
+         ==================================================== -->
+    <h2 id="block-overview"><i class="fa fa-cubes"></i> Block Builder <span class="badge-new">New in v1.1</span></h2>
+    <p style="font-size:.9rem;color:#475569;margin-bottom:1rem;">
+      The Block Builder lets you compose page content visually using pre-defined content blocks, without editing JSON by hand. It combines two approaches:
+    </p>
+
+    <div class="card" style="border-left:4px solid #8b5cf6;margin-bottom:1.25rem;">
+      <h4><i class="fa fa-upload" style="color:#8b5cf6;"></i> Option A — Import HTML</h4>
+      <p style="font-size:.85rem;color:#64748b;">Drop or open an existing <code>.html</code> file. The parser detects sections automatically and converts them to editable blocks. Ideal for migrating existing pages into the CMS.</p>
+    </div>
+    <div class="card" style="border-left:4px solid #3cb0c9;margin-bottom:1.5rem;">
+      <h4><i class="fa fa-th-large" style="color:#3cb0c9;"></i> Option B — Block Library</h4>
+      <p style="font-size:.85rem;color:#64748b;">Click any block type in the palette to add it to the canvas instantly. Each block has its own property editor and sensible defaults ready to customize.</p>
+    </div>
+
+    <!-- Import HTML -->
+    <h3 id="block-import"><i class="fa fa-upload"></i> A — Importing an HTML File</h3>
+    <p style="font-size:.9rem;margin-bottom:.75rem;">The HTML parser uses three detection strategies in order:</p>
+    <div class="flow-steps">
+      <div class="flow-step">
+        <div class="flow-step-num">1</div>
+        <div class="flow-step-body">
+          <h5>Explicit sections</h5>
+          <p>Looks for <code>&lt;section&gt;</code> or <code>&lt;article&gt;</code> elements inside <code>&lt;main&gt;</code> or <code>&lt;body&gt;</code>.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">2</div>
+        <div class="flow-step-body">
+          <h5>Class-named divs</h5>
+          <p>Top-level <code>&lt;div class="..."&gt;</code> elements that contain headings, images or tables.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-step-num">3</div>
+        <div class="flow-step-body">
+          <h5>Heading groups</h5>
+          <p>Groups content by each <code>&lt;h2&gt;</code> and its following siblings until the next <code>&lt;h2&gt;</code>.</p>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:.9rem;margin-bottom:1rem;">Each detected section is then classified into a block type based on its CSS classes, tag names, and content structure. The result is added to the canvas as editable blocks.</p>
+
+    <div class="tip">
+      <strong><i class="fa fa-lightbulb-o"></i> Tip:</strong> If the parser doesn't detect blocks correctly, check that your HTML uses semantic elements (<code>&lt;section&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;table&gt;</code>) rather than heavily nested, class-only divs.
+    </div>
+
+    <!-- Block Library -->
+    <h3 id="block-library"><i class="fa fa-th-large"></i> B — Block Library Palette</h3>
+    <p style="font-size:.9rem;margin-bottom:.85rem;">Click any block type in the palette bar to add it instantly with pre-filled default content:</p>
+    <div class="block-grid" id="block-types">
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-image"></i></div>
+        <div>
+          <h5>Hero</h5>
+          <p>Full-width section with background image, main headline, supporting subheading and a CTA button. Fields: <code>heading</code>, <code>subheading</code>, <code>ctaLabel</code>, <code>ctaHref</code>, <code>bgImage</code>, <code>overlay</code>.</p>
+        </div>
+      </div>
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-th-large"></i></div>
+        <div>
+          <h5>Cards Grid</h5>
+          <p>Responsive grid of feature cards, each with a FontAwesome icon, title and description. Supports 2–4 columns. Fields: <code>heading</code>, <code>columns</code>, <code>items[]</code> (icon, title, text).</p>
+        </div>
+      </div>
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-columns"></i></div>
+        <div>
+          <h5>Text + Image</h5>
+          <p>Two-column layout with rich text on one side and an image on the other. Image can be positioned left or right. Fields: <code>heading</code>, <code>body</code>, <code>image</code>, <code>imagePosition</code>, optional CTA.</p>
+        </div>
+      </div>
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-table"></i></div>
+        <div>
+          <h5>Data Table</h5>
+          <p>Financial or data table with configurable headers and row data. Ideal for IRR/NPV summaries, production schedules, or pricing tables. Fields: <code>heading</code>, <code>headers[]</code>, <code>rows[][]</code>.</p>
+        </div>
+      </div>
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-quote-left"></i></div>
+        <div>
+          <h5>Testimonials</h5>
+          <p>One or more investor or partner quotes with author name and role/organization. Fields: <code>heading</code>, <code>items[]</code> (quote, author, role).</p>
+        </div>
+      </div>
+      <div class="block-card">
+        <div class="block-card-icon"><i class="fa fa-bullhorn"></i></div>
+        <div>
+          <h5>CTA Banner</h5>
+          <p>Full-width call-to-action panel with heading, subheading, primary button and optional secondary button. Configurable background color. Fields: <code>heading</code>, <code>subheading</code>, <code>primaryLabel/Href</code>, <code>secondaryLabel/Href</code>, <code>bgColor</code>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Canvas -->
+    <h3 id="block-canvas"><i class="fa fa-paint-brush"></i> Canvas Editor</h3>
+    <p style="font-size:.9rem;margin-bottom:.85rem;">Once blocks are on the canvas, you can:</p>
+    <ul>
+      <li><strong>Click</strong> any block card to open its property editor in the right panel</li>
+      <li><strong>↑ ↓</strong> buttons to reorder blocks (changes page section order)</li>
+      <li><strong>Duplicate</strong> <i class="fa fa-copy"></i> to clone a block and edit the copy</li>
+      <li><strong>Delete</strong> <i class="fa fa-trash"></i> to remove a block (with confirmation)</li>
+      <li><strong>Edit panel</strong> on the right shows all fields for the selected block — every change updates the block title in the canvas in real time</li>
+    </ul>
+    <div class="success-note">
+      <strong><i class="fa fa-check-circle"></i> Safe by default:</strong> No changes are written to disk until you click <strong>Save blocks to page…</strong>, which runs through the standard diff-review modal before committing.
+    </div>
+
+    <!-- Installation -->
+    <h3 id="block-install"><i class="fa fa-download"></i> Installation</h3>
+    <p style="font-size:.9rem;margin-bottom:.85rem;">The Block Builder consists of four new files and three modified files:</p>
+
+    <table>
+      <thead><tr><th>File</th><th>Destination</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><code>block-library.js</code></td><td><code>admin/block-library.js</code></td><td>New — block schemas &amp; defaults</td></tr>
+        <tr><td><code>html-parser.js</code></td><td><code>admin/html-parser.js</code></td><td>New — HTML import parser</td></tr>
+        <tr><td><code>block-builder.js</code></td><td><code>admin/views/block-builder.js</code></td><td>New — main UI component</td></tr>
+        <tr><td><code>blocks.js</code></td><td><code>admin/views/blocks.js</code></td><td>New — standalone <code>#/blocks</code> route</td></tr>
+        <tr><td><code>page-editor-modified.js</code></td><td><code>admin/views/page-editor.js</code></td><td>Replace — adds Blocks tab</td></tr>
+        <tr><td><code>app-modified.js</code></td><td><code>admin/app.js</code></td><td>Replace — adds <code>#/blocks</code> route</td></tr>
+        <tr><td><code>index-modified.html</code></td><td><code>admin/index.html</code></td><td>Replace — adds Block Builder nav link</td></tr>
+        <tr><td><code>block-builder.css</code></td><td>Append to <code>admin/app.css</code></td><td>New styles — paste at end of file</td></tr>
+      </tbody>
+    </table>
+
+    <div class="warning">
+      <strong><i class="fa fa-exclamation-triangle"></i> Import paths:</strong> <code>block-builder.js</code> imports from <code>../block-library.js</code> and <code>../html-parser.js</code> (one level up from <code>views/</code>). Make sure <code>block-library.js</code> and <code>html-parser.js</code> are placed in <code>admin/</code>, not in <code>admin/views/</code>.
+    </div>
+
+    <!-- ====================================================
+         SAFETY
+         ==================================================== -->
+    <h2 id="safety"><i class="fa fa-shield"></i> How Edits Stay Safe</h2>
+    <ol>
+      <li><strong>Diff before write</strong> — Every save POSTs to a diff endpoint, returns a <code>token</code> and a list of changes, shows them in a modal, and only commits on confirmation (<code>POST /api/confirm</code>).</li>
+      <li><strong>Automatic backups</strong> — Before any file is overwritten, it's snapshotted into <code>backups/</code>.</li>
+      <li><strong>Previews are isolated</strong> — Draft previews are rendered from <code>cms-preview/&lt;slug&gt;/</code> (ignored by the public site). They don't touch real content until you save.</li>
+      <li><strong>Block changes follow the same flow</strong> — The Block Builder calls <code>POST /api/diff</code> and <code>PUT /api/pages/:slug</code> through the same diff-then-confirm pipeline. No direct writes.</li>
+    </ol>
+
+    <!-- Features -->
+    <h2 id="features"><i class="fa fa-star"></i> Key Features</h2>
+    <div class="features">
+      <div class="feature-item"><i class="fa fa-eye"></i><h4>Live Preview</h4><p>See changes instantly in the page editor</p></div>
+      <div class="feature-item"><i class="fa fa-code-fork"></i><h4>Diff Review</h4><p>Approve line-by-line changes before saving</p></div>
+      <div class="feature-item"><i class="fa fa-database"></i><h4>Backups</h4><p>Every save creates a timestamped backup</p></div>
+      <div class="feature-item"><i class="fa fa-plug"></i><h4>REST API</h4><p>Edit content via <code>/api/*</code> endpoints</p></div>
+      <div class="feature-item"><i class="fa fa-cubes"></i><h4>Block Builder</h4><p>Visual block composer with HTML import</p></div>
+      <div class="feature-item"><i class="fa fa-upload"></i><h4>HTML Import</h4><p>Auto-parse existing HTML into editable blocks</p></div>
+      <div class="feature-item"><i class="fa fa-th-large"></i><h4>Block Library</h4><p>6 pre-built block types ready to customize</p></div>
+      <div class="feature-item"><i class="fa fa-git"></i><h4>Git Integration</h4><p>Commit and push changes from the admin UI</p></div>
+    </div>
+
+    <!-- Publish -->
+    <h2 id="publish"><i class="fa fa-cloud-upload"></i> Enabling the Publish Feature</h2>
+    <div class="warning">
+      <strong><i class="fa fa-exclamation-triangle"></i> Note:</strong> The Publish tab requires your project to be a Git repository.
+    </div>
+    <p style="font-size:.9rem;margin-bottom:.5rem;">If you see:</p>
+    <pre><code>Not a git repository yet — run git init in the project root to enable Publish.</code></pre>
+    <p style="font-size:.9rem;margin-bottom:.5rem;">Run the following in your project root:</p>
+    <pre><code>git init</code></pre>
+    <p style="font-size:.9rem;">This enables version control and allows the CMS to commit and push changes directly from the admin UI.</p>
+
+    <!-- Directory -->
+    <h2 id="directory"><i class="fa fa-folder-open"></i> Directory Layout</h2>
+    <div class="dir-tree">
+      <span class="comment"># Core admin SPA</span><br>
+      admin/<br>
+      &nbsp;&nbsp;index.html&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shell: sidebar + cms-main + modal + toast<br>
+      &nbsp;&nbsp;app.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hash router — dispatches to views<br>
+      &nbsp;&nbsp;api.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fetch wrapper for :4000 API<br>
+      &nbsp;&nbsp;ui.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;DOM helpers, toast, diff modal<br>
+      &nbsp;&nbsp;app.css&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Design system + Block Builder styles<br>
+      &nbsp;&nbsp;<span class="new-file">block-library.js&nbsp;&nbsp;Block schemas, defaults, inferBlockType()</span><br>
+      &nbsp;&nbsp;<span class="new-file">html-parser.js&nbsp;&nbsp;&nbsp;HTML file import + block extraction</span><br>
+      &nbsp;&nbsp;views/<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;dashboard.js&nbsp;&nbsp;&nbsp;&nbsp;Git status + pages grid<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;pages-list.js&nbsp;&nbsp;&nbsp;Filterable page list<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;page-editor.js&nbsp;&nbsp;Fields tab + Blocks tab + live preview<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;images.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Drop zone + image library<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;nav-editor.js&nbsp;&nbsp;&nbsp;Menu editor with drag-reorder<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;new-page.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Archetype-based page creator<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;publish.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Git commit UI<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;<span class="new-file">block-builder.js&nbsp;Block Builder UI component</span><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;<span class="new-file">blocks.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Standalone #/blocks route</span><br><br>
+      <span class="comment"># CMS backend</span><br>
+      cms/<br>
+      &nbsp;&nbsp;server.js&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Express entry, mounts all routes<br>
+      &nbsp;&nbsp;routes/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;pages, diff, images, nav, preview, publish<br>
+      &nbsp;&nbsp;lib/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contentStore, diffEngine, backup, gitOps…<br>
+      &nbsp;&nbsp;migrate/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;one-shot extractor: HTML → content/*.json<br><br>
+      <span class="comment"># Content & assets</span><br>
+      content/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;canonical JSON per page<br>
+      components/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;header.html, footer.html<br>
+      assets/images/&nbsp;&nbsp;uploaded/managed images<br><br>
+      <span class="comment"># Safety</span><br>
+      backups/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;automatic pre-write snapshots<br>
+      cms-preview/&nbsp;&nbsp;&nbsp;&nbsp;ephemeral draft previews (safe to delete)
+    </div>
+
+    <!-- API -->
+    <h2 id="api"><i class="fa fa-code"></i> API Reference</h2>
+    <p style="font-size:.9rem;color:#64748b;margin-bottom:1rem;">All JSON bodies; all mutations are diff-then-confirm except image upload and publish.</p>
+    <table>
+      <thead><tr><th>Method</th><th>Path</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/health</code></td><td>Liveness probe</td></tr>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/pages</code></td><td>List pages</td></tr>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/pages/:slug</code></td><td>Read one page</td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/diff</code></td><td>Diff proposed content → <code>{ token, changes }</code></td></tr>
+        <tr><td><span class="api-method api-put">PUT</span></td><td><code>/api/pages/:slug</code></td><td>Commit a previously-diffed token</td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/pages</code></td><td>Create a new page</td></tr>
+        <tr><td><span class="api-method api-delete">DELETE</span></td><td><code>/api/pages/:slug</code></td><td>Delete a page</td></tr>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/nav</code></td><td>Read navigation</td></tr>
+        <tr><td><span class="api-method api-put">PUT</span></td><td><code>/api/nav</code></td><td>Diff navigation change → <code>{ token, changes }</code></td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/confirm</code></td><td>Commit any pending token</td></tr>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/images</code></td><td>List images</td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/images</code></td><td>Upload (multipart <code>file</code> + <code>subdir</code>)</td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/preview</code></td><td>Write <code>cms-preview/&lt;slug&gt;/{index.html,data.json}</code></td></tr>
+        <tr><td><span class="api-method api-get">GET</span></td><td><code>/api/status</code></td><td><code>git status</code> summary</td></tr>
+        <tr><td><span class="api-method api-post">POST</span></td><td><code>/api/publish</code></td><td>Stage + commit + push (supports <code>dry: true</code>)</td></tr>
+      </tbody>
+    </table>
+
+    <!-- ====================================================
+         SIDEBAR ACCORDION — RECOMMENDATION
+         ==================================================== -->
+    <h2 id="sidebar-accordion"><i class="fa fa-bars"></i> Sidebar Accordion for index.html</h2>
+    <p style="font-size:.9rem;margin-bottom:1rem;">
+      The recommended approach is to place Block Builder as an <strong>accordion group below Publish</strong> in the main CMS sidebar (<code>admin/index.html</code>). This keeps the flat nav items clean while grouping the sub-views under a collapsible toggle. Copy the snippet below into your <code>&lt;nav class="cms-nav"&gt;</code>:
+    </p>
+
+    <pre><code>&lt;!-- In admin/index.html, inside &lt;nav class="cms-nav"&gt; --&gt;
+
+&lt;a href="#/" data-route="/"&gt;&lt;i class="fa fa-th-large"&gt;&lt;/i&gt; Dashboard&lt;/a&gt;
+&lt;a href="#/pages" data-route="/pages"&gt;&lt;i class="fa fa-file-text-o"&gt;&lt;/i&gt; Pages&lt;/a&gt;
+&lt;a href="#/images" data-route="/images"&gt;&lt;i class="fa fa-image"&gt;&lt;/i&gt; Images&lt;/a&gt;
+&lt;a href="#/nav" data-route="/nav"&gt;&lt;i class="fa fa-bars"&gt;&lt;/i&gt; Navigation&lt;/a&gt;
+&lt;a href="#/new" data-route="/new"&gt;&lt;i class="fa fa-plus-circle"&gt;&lt;/i&gt; New page&lt;/a&gt;
+&lt;a href="#/publish" data-route="/publish"&gt;&lt;i class="fa fa-cloud-upload"&gt;&lt;/i&gt; Publish&lt;/a&gt;
+
+&lt;!-- ▼ Block Builder accordion (add after Publish) --&gt;
+&lt;div class="cms-nav-group" id="nav-group-blocks"&gt;
+  &lt;button class="cms-nav-group-toggle" onclick="cmsNavToggle(this)"
+          aria-expanded="false" aria-controls="nav-group-blocks-items"&gt;
+    &lt;i class="fa fa-cubes"&gt;&lt;/i&gt;
+    &lt;span&gt;Block Builder&lt;/span&gt;
+    &lt;i class="fa fa-chevron-right cms-nav-chevron"&gt;&lt;/i&gt;
+  &lt;/button&gt;
+  &lt;div class="cms-nav-group-items" id="nav-group-blocks-items" hidden&gt;
+    &lt;a href="#/blocks" data-route="/blocks"&gt;
+      &lt;i class="fa fa-th-large"&gt;&lt;/i&gt; Block Manager
+    &lt;/a&gt;
+    &lt;a href="#/blocks" data-subroute="import"&gt;
+      &lt;i class="fa fa-upload"&gt;&lt;/i&gt; Import HTML
+    &lt;/a&gt;
+    &lt;a href="#/blocks" data-subroute="library"&gt;
+      &lt;i class="fa fa-list"&gt;&lt;/i&gt; Block Library
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+
+    <p style="font-size:.9rem;margin-bottom:.85rem;">Then add these CSS rules to <code>app.css</code> and this JS snippet to <code>index.html</code>:</p>
+
+    <pre><code>/* app.css — accordion nav group */
+.cms-nav-group { display: flex; flex-direction: column; }
+.cms-nav-group-toggle {
+  display: flex; align-items: center; gap: .75rem;
+  padding: .625rem 1.25rem;
+  background: none; border: none; border-left: 3px solid transparent;
+  color: #cbd5e1; font-size: .9rem; font-family: inherit;
+  cursor: pointer; width: 100%; text-align: left;
+}
+.cms-nav-group-toggle:hover { background: #1e3a5f; color: #fff; }
+.cms-nav-group-toggle[aria-expanded="true"] {
+  background: #1e3a5f; color: #fff; border-left-color: #3cb0c9;
+}
+.cms-nav-chevron { margin-left: auto; font-size: .7rem; transition: transform .2s; }
+.cms-nav-group-toggle[aria-expanded="true"] .cms-nav-chevron { transform: rotate(90deg); }
+.cms-nav-group-items { display: flex; flex-direction: column; background: rgba(0,0,0,.15); }
+.cms-nav-group-items[hidden] { display: none; }
+.cms-nav-group-items a {
+  padding: .5rem 1.25rem .5rem 2.5rem;
+  color: #94a3b8; font-size: .82rem;
+  text-decoration: none; display: flex; align-items: center; gap: .65rem;
+  border-left: 3px solid transparent;
+}
+.cms-nav-group-items a:hover { color: #fff; background: rgba(255,255,255,.04); }
+.cms-nav-group-items a.is-active { color: #3cb0c9; border-left-color: #3cb0c9; }</code></pre>
+
+    <pre><code>/* index.html — add before &lt;/body&gt; */
+&lt;script&gt;
+function cmsNavToggle(btn) {
+  const expanded = btn.getAttribute('aria-expanded') === 'true';
+  btn.setAttribute('aria-expanded', String(!expanded));
+  const items = document.getElementById(btn.getAttribute('aria-controls'));
+  if (items) items.hidden = expanded;
+}
+// Auto-open if current hash matches group routes
+(function() {
+  const hash = location.hash;
+  if (hash.startsWith('#/blocks')) {
+    const btn = document.querySelector('.cms-nav-group-toggle');
+    if (btn) cmsNavToggle(btn);
+  }
+})();
+&lt;/script&gt;</code></pre>
+
+    <div class="success-note">
+      <strong><i class="fa fa-check-circle"></i> Why this approach?</strong> Keeping Block Builder as an accordion sub-group avoids cluttering the main nav with too many top-level links, while still making all three entry points (Block Manager, Import HTML, Block Library) discoverable. The accordion auto-opens when the user navigates to <code>#/blocks</code>.
+    </div>
+
+    <!-- Troubleshooting -->
+    <h2 id="troubleshooting"><i class="fa fa-life-ring"></i> Troubleshooting</h2>
+
+    <div class="card">
+      <h4><code>Failed to fetch</code> / <code>ERR_CONNECTION_REFUSED</code> on 127.0.0.1:4000</h4>
+      <p>CMS backend isn't running. Run <code>npm run cms</code>.</p>
+    </div>
+    <div class="card">
+      <h4><code>Cannot GET /</code> when opening http://127.0.0.1:4000/</h4>
+      <p>Expected — the CMS serves <code>/api/*</code> only. The admin UI is on port 8080.</p>
+    </div>
+    <div class="card">
+      <h4><code>Cannot GET /cms-preview/...</code> in the preview iframe</h4>
+      <p>live-server on 8080 isn't running. Make sure <code>npm run dev</code> is up.</p>
+    </div>
+    <div class="card">
+      <h4>Save fails with "token expired or invalid"</h4>
+      <p>Tokens are short-lived. Click <strong>Save</strong> again to get a fresh diff.</p>
+    </div>
+    <div class="card">
+      <h4>Block Builder: "No blocks detected" after HTML import</h4>
+      <p>The parser didn't find recognizable sections. Verify the HTML uses <code>&lt;section&gt;</code>, <code>&lt;h2&gt;</code>, and semantic elements. Heavily nested divs without meaningful class names may not be detected.</p>
+    </div>
+    <div class="card">
+      <h4>Block Builder: import paths error in console (<code>Cannot find module '../block-library.js'</code>)</h4>
+      <p>Ensure <code>block-library.js</code> and <code>html-parser.js</code> are in <code>admin/</code> (not <code>admin/views/</code>). The views import them with <code>../</code> prefix.</p>
+    </div>
+    <div class="card">
+      <h4>Image upload 500s</h4>
+      <p>Check that <code>sharp</code> installed correctly (<code>npm rebuild sharp</code>). Native binary — sometimes needs a rebuild after Node upgrades.</p>
+    </div>
+
+    <div style="text-align:center;margin-top:3rem;padding-top:2rem;border-top:1px solid #e2e8f0;color:#94a3b8;font-size:.8rem;">
+      PMI CMS v1.1 — Built with <i class="fa fa-heart" style="color:#ef4444;"></i> for the PMI Investment static site
+    </div>
+
+  </main>
+</div>
+
+<script>
+// ===== Sidebar accordion (readme sidebar) =====
+function toggleGroup(btn) {
+  const isOpen = btn.classList.contains('is-open');
+  const items = btn.nextElementSibling;
+  btn.classList.toggle('is-open', !isOpen);
+  items.classList.toggle('is-open', !isOpen);
+}
+
+// ===== Active link highlighting on scroll =====
+(function() {
+  const links = document.querySelectorAll('.sidebar-nav a[href^="#"], .sidebar-group-items a[href^="#"]');
+  const headings = [];
+  links.forEach(a => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) headings.push({ el, a });
+  });
+  function onScroll() {
+    let current = headings[0];
+    for (const h of headings) {
+      if (h.el.getBoundingClientRect().top <= 120) current = h;
+    }
+    links.forEach(a => a.classList.remove('is-active'));
+    if (current) {
+      current.a.classList.add('is-active');
+      // Auto-open parent group if child is active
+      const group = current.a.closest('.sidebar-group-items');
+      if (group && !group.classList.contains('is-open')) {
+        group.classList.add('is-open');
+        group.previousElementSibling?.classList.add('is-open');
+      }
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+{
+  "title": "Agro Business Opportunities",
+  "eyebrow": {
+    "icon": "fa-seedling",
+    "label": "Agro Business Opportunities"
+  },
+  "intro": "Agro is one of the strongest sectors for translating growth potential into a concrete investor route. This page focuses on working-capital logic, market access and the operational realities behind scalable agribusiness opportunities.",
+  "description": "Agro Business Opportunities within the PMI investment platform, with emphasis on screening quality, readiness and execution visibility.",
+  "glanceTitle": "Opportunity lens",
+  "glance": [
+    "Growth businesses that need better access to working capital and expansion funding.",
+    "Operators balancing seasonality, commercial execution and financing pressure.",
+    "Companies that become more investable when liquidity, reporting and channel logic are clearer."
+  ],
+  "actions": [
+    {
+      "href": "/investors/",
+      "label": "Investors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Opportunity Structure",
+      "cards": [
+        {
+          "title": "Commercial expansion",
+          "icon": "fa-leaf",
+          "text": "Align production capacity, distribution goals and capital planning so the growth story is credible to outside stakeholders."
+        },
+        {
+          "title": "Working-capital logic",
+          "icon": "fa-money-bill-trend-up",
+          "text": "Strengthen liquidity planning and financing choices around real operating cycles instead of reactive short-term funding decisions."
+        },
+        {
+          "title": "Market-facing readiness",
+          "icon": "fa-earth-americas",
+          "text": "Prepare agribusiness operators for clearer lender, investor and partner conversations as they scale into new channels."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Explore Opportunity Track",
+    "actions": [
+      {
+        "href": "/investors/information/",
+        "label": "Investor Info",
+        "secondary": false
+      },
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": true
+      }
+    ],
+    "text": "Each opportunity page is a public qualification layer designed to reduce noise early and support stronger investor conversations later."
+  }
+}

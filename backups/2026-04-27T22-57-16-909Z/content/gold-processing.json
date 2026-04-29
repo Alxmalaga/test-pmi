@@ -1,0 +1,364 @@
+{
+  "theme": "gold",
+  "title": "Gold Processing Plant",
+  "heroBg": "/images/web/gold-biz/maxresdefault.jpg",
+  "eyebrow": "Gold",
+  "intro": "oro",
+  "description": "Propuesta de inversión para planta de procesamiento de oro en Perú con modelo de negocio sostenible",
+  "glance": [
+    "sdggsdg",
+    "ññjñlkjlñj"
+  ],
+  "sections": [
+    "plan"
+  ],
+  "blocks": [
+    {
+      "bgImage": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Peru Opening Markets",
+      "overlay": 0.45,
+      "subheading": "We connect investors, issuers, and strategic partners with a clearer path from opportunity sourcing to structured execution.",
+      "type": "hero"
+    },
+    {
+      "body": "Las nuevas políticas de formalización en Perú han creado un déficit crítico de capacidad de procesamiento. Buscamos socios estratégicos para capitalizar esta demanda insatisfecha mediante la expansión de nuestra planta a 150 TPD.\n\nBuscamos una inyección de capital de $4,197,945 destinada a:\n\nEsta inversión estratégica asegura una producción mensual constante estimada en 135 kg de oro.\n\nBasado en nuestro modelo financiero integral a 72 meses (6 años) que abarca las 3 fases de expansión (40 → 150 → 250 TPD):\n\nNuestro modelo de procesamiento permite rotar el inventario de oro cada 3-4 semanas. Esta alta velocidad de rotación permite reinvertir el capital de trabajo hasta 12 veces al año, maximizando el retorno sobre el capital invertido (ROIC) y reduciendo la exposición a la volatilidad del mercado.\n\n\"El sector de oro emergente de América Latina ofrece algunas de las oportunidades de inversión más prometedoras del mercado actual, con claridad regulatoria y ricos depósitos minerales creando condiciones ideales para retornos robustos.\"",
+      "ctaHref": "",
+      "ctaLabel": "/contact",
+      "heading": "Capitalización y Expansión Estratégica",
+      "image": "/images/web/invest-summit.jpg",
+      "imageAlt": "capital",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un proceso claro y transparente para tomar la mejor decisión de inversión.\n\nExplora las proyecciones interactivas a 48 meses y los KPIs del proyecto.\n\nSimula con el precio actual del oro y tus propios supuestos de recuperación.\n\nRecibe el paquete completo de documentación legal, técnica y financiera.\n\nOpcional: visita presencial a la planta en Chaparra, Arequipa, Perú.\n\nFormaliza tu participación y asegura tu posición como inversor estratégico.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "5 Pasos para Invertir",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Factor de Riesgo",
+        "Minera Tradicional",
+        "Royalty Company",
+        "Nuestra Planta ✓",
+        "Exploración y Desarrollo",
+        "ALTO",
+        "BAJO",
+        "BAJO"
+      ],
+      "heading": "Un Modelo de Negocio de Bajo Riesgo",
+      "rows": [
+        [
+          "Exploración y Desarrollo",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Construcción de Mina",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Permisos Ambientales",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Volatilidad Precio Oro",
+          "ALTO",
+          "MEDIO",
+          "BAJO (hedge natural)"
+        ],
+        [
+          "Tiempo a Flujo de Caja",
+          "5–10 años",
+          "2–3 años",
+          "25 días (1er ciclo)"
+        ],
+        [
+          "Vida Útil Limitada",
+          "SÍ",
+          "NO",
+          "NO (proveedores rotativos)"
+        ],
+        [
+          "Capex de Mantenimiento",
+          "ALTO",
+          "BAJO",
+          "MODERADO"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "body": "Un enfoque escalonado para maximizar la eficiencia y minimizar riesgos durante la expansión operativa.\n\nOperación existente con producción estable y sistemas probados.\n\nExpansión de capacidad de procesamiento post-inversión inicial.\n\nExpansión completa a 250 TPD con economías de escala y máxima generación de valor.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cronograma de Producción",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un ciclo eficiente de 6 pasos que garantiza transparencia, rapidez en la rotación de inventario y maximización del valor desde la entrega del mineral hasta la exportación.\n\nEl minero entrega el mineral directamente en nuestra planta de procesamiento para su admisión inicial.\n\nSe realizan pruebas sistemáticas y cuidadosas antes de la compra para determinar con precisión la ley y la recuperación.\n\nEl mineral se compra con un descuento sobre el precio spot y se acopia inmediatamente para su procesamiento.\n\nEl mineral es procesado mediante lixiviación. El inventario de oro rota aproximadamente cada 3 a 4 semanas.\n\nSe cosecha el carbón activado, se desorbe el concentrado y se funde para obtener barras de oro doré.\n\nEl oro doré producido es vendido y exportado a mercados internacionales (Europa/EE.UU.) para su refinación final.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "El Modelo de Procesamiento",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "Proyección financiera por períodos — 3 fases",
+      "headers": [
+        "Período",
+        "Ingresos Totales",
+        "Costos Operativos",
+        "Utilidad Neta",
+        "Retorno Inversor (80%)"
+      ],
+      "heading": "Análisis Financiero Detallado",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "body": "Nuestra Planta de Procesamiento de Oro es completamente legítima, con todos los permisos, licencias y aprobaciones necesarias obtenidas de las autoridades gubernamentales mineras peruanas correspondientes.\n\nMantenemos estricta adherencia a todas las regulaciones mineras locales, regionales e internacionales:\n\nNuestra operación adhiere a las mejores prácticas internacionales de minería, incluyendo los Principios de Minería Responsable de Oro del World Gold Council y los estándares de la Iniciativa de Transparencia de las Industrias Extractivas (EITI).\n\nEl proyecto está estructurado como una sociedad anónima cerrada registrada en Perú, con entidades operativas subsidiarias que poseen activos y licencias específicos. Esta estructura proporciona protección legal óptima mientras asegura cumplimiento regulatorio y eficiencia fiscal.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cumplimiento Legal y Regulatorio",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Hemos implementado protocolos integrales de gestión de riesgos para proteger el capital del inversor y la continuidad operativa.\n\nSeguro de riesgo político a través de aseguradoras internacionales; operaciones en región políticamente estable de Perú con historia de apoyo a la industria minera.\n\nSistemas redundantes, seguro integral y equipo de gestión experimentado con más de 30 años de experiencia combinada en la industria de procesamiento de oro.\n\nEstrategias de cobertura (hedging) para fluctuaciones del precio del oro; acuerdos diversificados con compradores para garantizar estabilidad de ventas.\n\nServicios de seguridad profesional, protocolos de transporte seguro y cooperación estrecha con autoridades gubernamentales locales.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Mitigación de Riesgos",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un equipo multidisciplinario con más de 40 años de experiencia combinada en minería, finanzas corporativas y gestión de activos.\n\nMás de 15 años en crecimiento comercial y ejecución de proyectos mineros, especializado en exportación de metales preciosos y procesamiento de oro. Liderazgo estratégico con enfoque seguro, eficiente y orientado al valor.\n\nContador Público y Abogado Fiscalista con 22 años de experiencia en gestión contable y auditorías financieras para empresas industriales, mineras, farmacéuticas y comerciales en Lima.\n\nIngeniero Metalurgista con amplia experiencia en procesos de recuperación de oro y más de 22 años en la industria. Exsuperintendente en Barrick Gold Corp. en Santo Domingo y Director en Compañía Minera Comarsa.\n\nFirma consultora internacional encargada de la supervisión técnica, estandarización de procesos y aseguramiento de calidad operativa.",
+      "ctaHref": "https://www.linkedin.com/in/alejandro-malaga",
+      "ctaLabel": "",
+      "heading": "Nuestro Equipo Experto",
+      "image": "images/team.jpg",
+      "imageAlt": "Alejandro Malaga",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Estamos buscando un grupo selecto de inversores estratégicos para participar en esta oportunidad excepcional. Con un umbral mínimo de inversión de $500,000, esta oferta está diseñada para inversores serios que buscan retornos extraordinarios en la industria minera de oro peruana.\n\nComplete el formulario de contacto para expresar su interés\n\nPrograme una consulta privada con nuestro equipo ejecutivo\n\nReciba el paquete detallado de due diligence\n\nOportunidad de visita al sitio (opcional)\n\nFinalice los términos de inversión y documentación",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Asegura Tu Posición de Inversión",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Las nuevas políticas de formalización en Perú han creado un déficit crítico de capacidad de procesamiento. Buscamos socios estratégicos para capitalizar esta demanda insatisfecha mediante la expansión de nuestra planta a 150 TPD.\n\nBuscamos una inyección de capital de $4,197,945 destinada a:\n\nEsta inversión estratégica asegura una producción mensual constante estimada en 135 kg de oro.\n\nBasado en nuestro modelo financiero integral a 72 meses (6 años) que abarca las 3 fases de expansión (40 → 150 → 250 TPD):\n\nNuestro modelo de procesamiento permite rotar el inventario de oro cada 3-4 semanas. Esta alta velocidad de rotación permite reinvertir el capital de trabajo hasta 12 veces al año, maximizando el retorno sobre el capital invertido (ROIC) y reduciendo la exposición a la volatilidad del mercado.\n\n\"El sector de oro emergente de América Latina ofrece algunas de las oportunidades de inversión más prometedoras del mercado actual, con claridad regulatoria y ricos depósitos minerales creando condiciones ideales para retornos robustos.\"",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Capitalización y Expansión Estratégica",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un proceso claro y transparente para tomar la mejor decisión de inversión.\n\nExplora las proyecciones interactivas a 48 meses y los KPIs del proyecto.\n\nSimula con el precio actual del oro y tus propios supuestos de recuperación.\n\nRecibe el paquete completo de documentación legal, técnica y financiera.\n\nOpcional: visita presencial a la planta en Chaparra, Arequipa, Perú.\n\nFormaliza tu participación y asegura tu posición como inversor estratégico.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "5 Pasos para Invertir",
+      "image": "",
+      "imageAlt": "steps",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Factor de Riesgo",
+        "Minera Tradicional",
+        "Royalty Company",
+        "Nuestra Planta ✓",
+        "Exploración y Desarrollo",
+        "ALTO",
+        "BAJO",
+        "BAJO"
+      ],
+      "heading": "Un Modelo de Negocio de Bajo Riesgo",
+      "rows": [
+        [
+          "Exploración y Desarrollo",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Construcción de Mina",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Permisos Ambientales",
+          "ALTO",
+          "BAJO",
+          "BAJO"
+        ],
+        [
+          "Volatilidad Precio Oro",
+          "ALTO",
+          "MEDIO",
+          "BAJO (hedge natural)"
+        ],
+        [
+          "Tiempo a Flujo de Caja",
+          "5–10 años",
+          "2–3 años",
+          "25 días (1er ciclo)"
+        ],
+        [
+          "Vida Útil Limitada",
+          "SÍ",
+          "NO",
+          "NO (proveedores rotativos)"
+        ],
+        [
+          "Capex de Mantenimiento",
+          "ALTO",
+          "BAJO",
+          "MODERADO"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "body": "Un enfoque escalonado para maximizar la eficiencia y minimizar riesgos durante la expansión operativa.\n\nOperación existente con producción estable y sistemas probados.\n\nExpansión de capacidad de procesamiento post-inversión inicial.\n\nExpansión completa a 250 TPD con economías de escala y máxima generación de valor.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cronograma de Producción",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un ciclo eficiente de 6 pasos que garantiza transparencia, rapidez en la rotación de inventario y maximización del valor desde la entrega del mineral hasta la exportación.\n\nEl minero entrega el mineral directamente en nuestra planta de procesamiento para su admisión inicial.\n\nSe realizan pruebas sistemáticas y cuidadosas antes de la compra para determinar con precisión la ley y la recuperación.\n\nEl mineral se compra con un descuento sobre el precio spot y se acopia inmediatamente para su procesamiento.\n\nEl mineral es procesado mediante lixiviación. El inventario de oro rota aproximadamente cada 3 a 4 semanas.\n\nSe cosecha el carbón activado, se desorbe el concentrado y se funde para obtener barras de oro doré.\n\nEl oro doré producido es vendido y exportado a mercados internacionales (Europa/EE.UU.) para su refinación final.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "El Modelo de Procesamiento",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "Proyección financiera por períodos — 3 fases",
+      "headers": [
+        "Período",
+        "Ingresos Totales",
+        "Costos Operativos",
+        "Utilidad Neta",
+        "Retorno Inversor (80%)"
+      ],
+      "heading": "Análisis Financiero Detallado",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "body": "Nuestra Planta de Procesamiento de Oro es completamente legítima, con todos los permisos, licencias y aprobaciones necesarias obtenidas de las autoridades gubernamentales mineras peruanas correspondientes.\n\nMantenemos estricta adherencia a todas las regulaciones mineras locales, regionales e internacionales:\n\nNuestra operación adhiere a las mejores prácticas internacionales de minería, incluyendo los Principios de Minería Responsable de Oro del World Gold Council y los estándares de la Iniciativa de Transparencia de las Industrias Extractivas (EITI).\n\nEl proyecto está estructurado como una sociedad anónima cerrada registrada en Perú, con entidades operativas subsidiarias que poseen activos y licencias específicos. Esta estructura proporciona protección legal óptima mientras asegura cumplimiento regulatorio y eficiencia fiscal.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cumplimiento Legal y Regulatorio",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Hemos implementado protocolos integrales de gestión de riesgos para proteger el capital del inversor y la continuidad operativa.\n\nSeguro de riesgo político a través de aseguradoras internacionales; operaciones en región políticamente estable de Perú con historia de apoyo a la industria minera.\n\nSistemas redundantes, seguro integral y equipo de gestión experimentado con más de 30 años de experiencia combinada en la industria de procesamiento de oro.\n\nEstrategias de cobertura (hedging) para fluctuaciones del precio del oro; acuerdos diversificados con compradores para garantizar estabilidad de ventas.\n\nServicios de seguridad profesional, protocolos de transporte seguro y cooperación estrecha con autoridades gubernamentales locales.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Mitigación de Riesgos",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un equipo multidisciplinario con más de 40 años de experiencia combinada en minería, finanzas corporativas y gestión de activos.\n\nMás de 15 años en crecimiento comercial y ejecución de proyectos mineros, especializado en exportación de metales preciosos y procesamiento de oro. Liderazgo estratégico con enfoque seguro, eficiente y orientado al valor.\n\nContador Público y Abogado Fiscalista con 22 años de experiencia en gestión contable y auditorías financieras para empresas industriales, mineras, farmacéuticas y comerciales en Lima.\n\nIngeniero Metalurgista con amplia experiencia en procesos de recuperación de oro y más de 22 años en la industria. Exsuperintendente en Barrick Gold Corp. en Santo Domingo y Director en Compañía Minera Comarsa.\n\nFirma consultora internacional encargada de la supervisión técnica, estandarización de procesos y aseguramiento de calidad operativa.",
+      "ctaHref": "https://www.linkedin.com/in/alejandro-malaga",
+      "ctaLabel": "",
+      "heading": "Nuestro Equipo Experto",
+      "image": "images/team.jpg",
+      "imageAlt": "Alejandro Malaga",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Estamos buscando un grupo selecto de inversores estratégicos para participar en esta oportunidad excepcional. Con un umbral mínimo de inversión de $500,000, esta oferta está diseñada para inversores serios que buscan retornos extraordinarios en la industria minera de oro peruana.\n\nComplete el formulario de contacto para expresar su interés\n\nPrograme una consulta privada con nuestro equipo ejecutivo\n\nReciba el paquete detallado de due diligence\n\nOportunidad de visita al sitio (opcional)\n\nFinalice los términos de inversión y documentación",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Asegura Tu Posición de Inversión",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "bgImage": "/images/web/gold-biz/maxresdefault.jpg",
+      "ctaHref": "/contact/",
+      "ctaLabel": "Get Started",
+      "heading": "Your Headline Here",
+      "overlay": 0.45,
+      "subheading": "A compelling subtitle that supports your main message.",
+      "type": "hero"
+    },
+    {
+      "heading": "",
+      "rawHTML": "",
+      "type": "gdlr-wrapper",
+      "wrapperClass": "",
+      "wrapperId": ""
+    }
+  ],
+  "i18n": {
+    "de": {},
+    "en": {},
+    "es": {}
+  },
+  "seo": {}
+}

@@ -1,0 +1,95 @@
+/* ============================================================
+   DROPDOWN FIX for fixed navigation - NUCLEAR CSS
+   When navigation is fixed, we use JavaScript to clone submenus
+   This CSS supports the nuclear JavaScript approach
+   ============================================================ */
+
+/* Hide original submenus when header is fixed (JavaScript will handle display) */
+.pmi-header-main.pmi-header-scrolled .pmi-submenu {
+  display: none !important;
+}
+
+/* Style for nuclear (cloned) submenus */
+.pmi-submenu-nuclear {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(58, 80, 217, 0.12) !important;
+  border-top: 3px solid #3a50d9 !important;
+  border-radius: 0 0 6px 6px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+  transform: translateY(0) !important;
+  contain: none !important;
+  display: block !important;
+  /* opacity and visibility controlled by JavaScript */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* When nuclear submenu is visible */
+.pmi-submenu-nuclear.pmi-submenu-visible {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.pmi-submenu-nuclear li a {
+  display: block !important;
+  color: #2d3748 !important;
+  padding: 10px 18px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease, padding-left 0.2s ease, background 0.2s ease !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+.pmi-submenu-nuclear li:last-child a {
+  border-bottom: none !important;
+}
+
+.pmi-submenu-nuclear li a:hover {
+  color: #3a50d9 !important;
+  padding-left: 26px !important;
+  background: rgba(58, 80, 217, 0.07) !important;
+}
+
+/* Style the links inside */
+.pmi-header-main.pmi-header-scrolled .pmi-submenu li a {
+  all: unset !important;
+  display: block !important;
+  color: #2d3748 !important;
+  padding: 10px 18px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  transition: color 0.2s, padding-left 0.2s, background 0.2s !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+.pmi-header-main.pmi-header-scrolled .pmi-submenu li:last-child a {
+  border-bottom: none !important;
+}
+
+.pmi-header-main.pmi-header-scrolled .pmi-submenu li a:hover {
+  color: #3a50d9 !important;
+  padding-left: 26px !important;
+  background: rgba(58, 80, 217, 0.07) !important;
+}
+
+/* Fix for dropdown positioning when nav is fixed */
+.pmi-header-main.pmi-header-scrolled .pmi-nav-dropdown {
+  position: relative;
+}
+
+/* Ensure dropdown arrows rotate correctly */
+.pmi-header-main.pmi-header-scrolled .pmi-nav-dropdown:hover .pmi-dropdown-arrow {
+  transform: rotate(180deg) !important;
+}
+  transform: rotate(180deg) !important;
+}
+
+/* Make sure submenu items are clickable */
+.pmi-header-main.pmi-header-scrolled .pmi-submenu a {
+  pointer-events: auto !important;
+}

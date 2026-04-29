@@ -1,0 +1,60 @@
+{
+  "title": "Mining",
+  "eyebrow": {
+    "icon": "fa-location-dot",
+    "label": "Mining"
+  },
+  "intro": "Mining is the clearest vertical for showing how PMI supports structured growth conversations. This page frames the sector around project readiness, milestone discipline and the operating realities investors need to understand early.",
+  "description": "Mining sector focus for PMI Investment, framed around capital readiness, operating discipline and strategic execution.",
+  "glanceTitle": "Sector priorities",
+  "glance": [
+    "Project readiness and execution visibility matter as much as the capital request itself.",
+    "Growth decisions need tighter alignment between the operational path and the financing story.",
+    "Investability improves when milestones, documentation and risk framing are more disciplined."
+  ],
+  "actions": [
+    {
+      "href": "/sectors/",
+      "label": "Sectors",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "PMI Value by Sector",
+      "cards": [
+        {
+          "title": "Project positioning",
+          "icon": "fa-mountain",
+          "text": "Sharpen the framing of projects, operators and development pathways before wider investor engagement begins."
+        },
+        {
+          "title": "Execution awareness",
+          "icon": "fa-helmet-un",
+          "text": "Build a more grounded view of timing, dependencies and the operational factors that shape mining credibility."
+        },
+        {
+          "title": "Capital readiness",
+          "icon": "fa-signal",
+          "text": "Prepare stronger materials, planning logic and communication for lenders, investors and strategic partners."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Sector Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "Each sector page is built to show where PMI can improve decision quality, capital readiness and execution alignment in that vertical."
+  }
+}

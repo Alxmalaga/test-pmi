@@ -1,0 +1,80 @@
+{
+  "title": "Gold Services",
+  "eyebrow": {
+    "icon": "fa-medal",
+    "label": "Gold Services"
+  },
+  "intro": "Gold is the most hands-on tier in the public membership ladder. It is designed for companies that need recurring strategic support, stronger documentation and active movement toward financing or expansion decisions.",
+  "description": "Gold Services within the PMI membership model.",
+  "glanceTitle": "Best for",
+  "glance": [
+    "Companies preparing for serious capital conversations.",
+    "Management teams needing regular decision support.",
+    "Businesses that require more oversight and follow-through."
+  ],
+  "actions": [
+    {
+      "href": "/memberships/",
+      "label": "Memberships",
+      "secondary": false
+    },
+    {
+      "href": "/memberships/how-it-works/",
+      "label": "How It Works",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "What is included",
+      "cards": [
+        {
+          "title": "Readiness package",
+          "icon": "fa-folder-open",
+          "text": "Deeper support on reports, assumptions, presentation quality and external-facing preparation."
+        },
+        {
+          "title": "Strategic sessions",
+          "icon": "fa-users-gear",
+          "text": "Recurring review sessions for priorities, risks, market moves and financing decisions."
+        },
+        {
+          "title": "Execution checkpoints",
+          "icon": "fa-list-check",
+          "text": "Ongoing tracking of commitments so the support model stays operational, not merely advisory."
+        }
+      ]
+    },
+    {
+      "title": "Delivery profile",
+      "proofs": [
+        {
+          "label": "Support depth",
+          "text": "Built for companies that need a more active operating rhythm.",
+          "value": "High"
+        },
+        {
+          "label": "Engagement model",
+          "text": "Designed around continuity rather than one-off deliverables.",
+          "value": "Recurring"
+        },
+        {
+          "label": "Capital posture",
+          "text": "Strongest fit when financing or expansion is near-term.",
+          "value": "Ready"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Need Tier Guidance?",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "PMI can direct companies into the level of support that fits their maturity, urgency and capital-readiness needs."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "investors-agro",
+  "kind": "page",
+  "tags": [
+    "agro"
+  ],
+  "blocks": [],
+  "createdFrom": "investors-agro",
+  "dependencies": {
+    "images": [],
+    "css": [],
+    "fonts": []
+  },
+  "id": "investors-agro",
+  "createdAt": "2026-04-27T21:47:33.842Z",
+  "updatedAt": "2026-04-27T21:47:33.842Z",
+  "thumbHash": "fb4945b06db78c3c"
+}

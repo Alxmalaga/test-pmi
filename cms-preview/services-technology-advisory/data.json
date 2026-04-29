@@ -1,0 +1,164 @@
+{
+  "theme": "services",
+  "title": "Gold Processing Plant — KPI Dashboard",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "Peru",
+  "intro": "",
+  "description": "Technology Advisory para automatización, selección de herramientas y transformación digital con foco operativo.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "caption": "",
+      "headers": [
+        "Phase",
+        "TPD",
+        "Revenue",
+        "EBITDA",
+        "Net Profit",
+        "Margin",
+        "P0 · 40 TPD",
+        "40",
+        "$6.05M",
+        "$4.15M",
+        "$2.63M",
+        "43.4%"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "P0 · 40 TPD",
+          "40",
+          "$6.05M",
+          "$4.15M",
+          "$2.63M",
+          "43.4%"
+        ],
+        [
+          "P1 · 150 TPD",
+          "150",
+          "$45.4M",
+          "$34.2M",
+          "$22.5M",
+          "49.4%"
+        ],
+        [
+          "P2 · 250 TPD",
+          "250",
+          "$37.8M",
+          "$29.4M",
+          "$19.4M",
+          "51.3%"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "caption": "",
+      "headers": [
+        "Item",
+        "P0 (M1–12)",
+        "P1 (M13–36)",
+        "P2 (M37–48)"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "_id": "4edc81ab-35b5-4c2a-99a7-d0ee4208c160",
+      "bgImage": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Gold Processing Plant",
+      "overlay": 0.45,
+      "subheading": "",
+      "type": "hero"
+    },
+    {
+      "_id": "4e9c8c6d-6bd5-4163-8645-3cb77995aa73",
+      "caption": "",
+      "headers": [
+        "Phase",
+        "TPD",
+        "Revenue",
+        "EBITDA",
+        "Net Profit",
+        "Margin"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "_id": "c405d94e-c3f9-4d97-b32f-b4e0f59de711",
+      "caption": "",
+      "headers": [
+        "Multiple",
+        "Enterprise Value",
+        "Equity Value",
+        "Return on $3.85M",
+        "4×",
+        "$117.6M",
+        "$117.6M",
+        "30.5×"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "4×",
+          "$117.6M",
+          "$117.6M",
+          "30.5×"
+        ],
+        [
+          "5× ★ base",
+          "$147.0M",
+          "$147.0M",
+          "38.2×"
+        ],
+        [
+          "6×",
+          "$176.4M",
+          "$176.4M",
+          "45.8×"
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "_id": "1d7c67d4-cd4f-4287-aeb0-14d9e5fe6b69",
+      "caption": "",
+      "headers": [
+        "Phase",
+        "Oz/month (avg.)",
+        "Total Ounces",
+        "Total Revenue",
+        "Price (US$/oz)"
+      ],
+      "heading": "",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

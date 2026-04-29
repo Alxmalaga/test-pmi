@@ -1,0 +1,125 @@
+{
+  "theme": "chaparra",
+  "title": "About Our Team",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "Oro",
+  "intro": "chala",
+  "description": "A multidisciplinary operating model across finance, strategy, structuring and investor communication.",
+  "glance": [],
+  "sections": [
+    "pasos"
+  ],
+  "blocks": [
+    {
+      "body": "Las nuevas políticas de formalización en Perú han creado un déficit crítico de capacidad de procesamiento. Buscamos socios estratégicos para capitalizar esta demanda insatisfecha mediante la expansión de nuestra planta a 150 TPD.\n\nBuscamos una inyección de capital de $4,197,945 destinada a:\n\nEsta inversión estratégica asegura una producción mensual constante estimada en 135 kg de oro.\n\nBasado en nuestro modelo financiero a 48 meses con precio base de oro:\n\n\"El sector de oro emergente de América Latina ofrece algunas de las oportunidades de inversión más prometedoras del mercado actual, con claridad regulatoria y ricos depósitos minerales creando condiciones ideales para retornos robustos.\"",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Capitalización y Expansión Estratégica",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un proceso claro y transparente para tomar la mejor decisión de inversión.\n\nExplora las proyecciones interactivas a 48 meses y los KPIs del proyecto.\n\nSimula con el precio actual del oro y tus propios supuestos de recuperación.\n\nRecibe el paquete completo de documentación legal, técnica y financiera.\n\nOpcional: visita presencial a la planta en Chaparra, Arequipa, Perú.\n\nFormaliza tu participación y asegura tu posición como inversor estratégico.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "5 Pasos para Invertir",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Un Modelo de Negocio de Bajo Riesgo",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un enfoque escalonado para maximizar la eficiencia y minimizar riesgos durante la expansión operativa.\n\nOperación existente con producción estable y sistemas probados.\n\nExpansión de capacidad de procesamiento post-inversión inicial.\n\nExpansión completa a 250 TPD con economías de escala y máxima generación de valor.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cronograma de Producción",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Implementaremos un circuito de procesamiento de última generación basado en la lixiviación en pilas (Heap Leach), optimizado para la máxima eficiencia y un mínimo impacto ambiental.\n\nEl mineral se tritura y aglomera para preparar una lixiviación óptima.\n\nEl material se apila en patios impermeabilizados con geomembrana para una recuperación segura de la solución de oro.\n\nTecnología avanzada para tratar y reutilizar el agua del proceso, demostrando compromiso con la sostenibilidad.\n\nEl oro se adsorbe en carbón activado y se procesa en nuestra sala de fundición para producir lingotes de oro dore.\n\nManejo seguro y neutralización del cianuro conforme al Código Internacional de Gestión del Cianuro (ICMC) y normativa ambiental vigente.\n\nAnálisis de laboratorio en tiempo real para verificar la ley del oro y optimizar continuamente la tasa de recuperación del proceso.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Tecnología de Punta",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "caption": "Proyección financiera por períodos — 3 fases",
+      "headers": [
+        "Período",
+        "Ingresos Totales",
+        "Costos Operativos",
+        "Utilidad Neta",
+        "Retorno Inversor (80%)"
+      ],
+      "heading": "Análisis Financiero Detallado",
+      "rows": [
+        [
+          "",
+          "",
+          ""
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "body": "Nuestra Planta de Procesamiento de Oro es completamente legítima, con todos los permisos, licencias y aprobaciones necesarias obtenidas de las autoridades gubernamentales mineras peruanas correspondientes.\n\nMantenemos estricta adherencia a todas las regulaciones mineras locales, regionales e internacionales:\n\nNuestra operación adhiere a las mejores prácticas internacionales de minería, incluyendo los Principios de Minería Responsable de Oro del World Gold Council y los estándares de la Iniciativa de Transparencia de las Industrias Extractivas (EITI).\n\nEl proyecto está estructurado como una sociedad anónima cerrada registrada en Perú, con entidades operativas subsidiarias que poseen activos y licencias específicos. Esta estructura proporciona protección legal óptima mientras asegura cumplimiento regulatorio y eficiencia fiscal.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Cumplimiento Legal y Regulatorio",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Hemos implementado protocolos integrales de gestión de riesgos para proteger el capital del inversor y la continuidad operativa.\n\nSeguro de riesgo político a través de aseguradoras internacionales; operaciones en región políticamente estable de Perú con historia de apoyo a la industria minera.\n\nSistemas redundantes, seguro integral y equipo de gestión experimentado con más de 30 años de experiencia combinada en la industria de procesamiento de oro.\n\nEstrategias de cobertura (hedging) para fluctuaciones del precio del oro; acuerdos diversificados con compradores para garantizar estabilidad de ventas.\n\nServicios de seguridad profesional, protocolos de transporte seguro y cooperación estrecha con autoridades gubernamentales locales.",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Mitigación de Riesgos",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Un equipo multidisciplinario con más de 40 años de experiencia combinada en minería, finanzas corporativas y gestión de activos.\n\n15+ años en Private Equity. Ha liderado la estructuración y financiamiento de proyectos mineros en Perú y LatAm por más de $100M.\n\nEspecialista en optimización financiera, gestión de flujo de caja y cumplimiento normativo en sectores altamente regulados.\n\nEx-Banca de Inversión Global. 15 años de experiencia estructurando deuda corporativa y gestionando relaciones con inversores institucionales.\n\nFirma consultora internacional encargada de la supervisión técnica, estandarización de procesos y aseguramiento de calidad operativa.",
+      "ctaHref": "https://www.linkedin.com/in/alejandro-malaga",
+      "ctaLabel": "",
+      "heading": "Nuestro Equipo Experto",
+      "image": "https://picsum.photos/seed/alejandro/200/200",
+      "imageAlt": "Alejandro Malaga",
+      "imagePosition": "right",
+      "type": "textImage"
+    },
+    {
+      "body": "Estamos buscando un grupo selecto de inversores estratégicos para participar en esta oportunidad excepcional. Con un umbral mínimo de inversión de $500,000, esta oferta está diseñada para inversores serios que buscan retornos extraordinarios en la industria minera de oro peruana.\n\nComplete el formulario de contacto para expresar su interés\n\nPrograme una consulta privada con nuestro equipo ejecutivo\n\nReciba el paquete detallado de due diligence\n\nOportunidad de visita al sitio (opcional)\n\nFinalice los términos de inversión y documentación",
+      "ctaHref": "",
+      "ctaLabel": "",
+      "heading": "Asegura Tu Posición de Inversión",
+      "image": "",
+      "imageAlt": "",
+      "imagePosition": "right",
+      "type": "textImage"
+    }
+  ],
+  "i18n": {},
+  "seo": {}
+}

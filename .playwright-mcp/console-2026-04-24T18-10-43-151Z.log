@@ -1,0 +1,199 @@
+[     136ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/:301
+[     350ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2215
+[     350ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2216
+[     350ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2217
+[     351ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2218
+[     351ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2082
+[     351ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2090
+[     351ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2109
+[     351ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2129
+[     351ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2220
+[     351ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2135
+[     351ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2148
+[     352ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2164
+[     352ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2170
+[     352ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2176
+[     352ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2178
+[     352ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2184
+[     352ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2222
+[     352ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2187
+[     352ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2193
+[     353ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2212
+[     353ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2224
+[     353ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2225
+[     353ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2226
+[     353ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[     353ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[     353ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[     396ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2215
+[     399ms] [LOG] [PMI Home] initHomePage() - INICIANDO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2216
+[     400ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2217
+[     400ms] [LOG] [PMI Home] Configurando estadísticas... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2218
+[     400ms] [LOG] [PMI Home] setupHomeStats() - Inicializando animación de contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2082
+[     401ms] [LOG] [PMI Home] Encontrados 4 contadores @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2090
+[     401ms] [LOG] [PMI Home] Sección de estadísticas encontrada, configurando IntersectionObserver @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2109
+[     401ms] [LOG] [PMI Home] Observer configurado para sección de estadísticas @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2129
+[     401ms] [LOG] [PMI Home] Configurando carrusel de testimonios... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2220
+[     402ms] [LOG] [PMI Home] setupHomeTestimonialSlider() - Inicializando carrusel @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2135
+[     402ms] [LOG] [PMI Home] Carrusel encontrado: 2 slides, 2 dots @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2148
+[     402ms] [LOG] [PMI Home] Botón anterior configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2164
+[     403ms] [LOG] [PMI Home] Botón siguiente configurado @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2170
+[     403ms] [LOG] [PMI Home] Dots configurados @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2176
+[     403ms] [LOG] [PMI Home] Autoplay activado (5000ms) @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2178
+[     403ms] [LOG] [PMI Home] Carrusel configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2184
+[     404ms] [LOG] [PMI Home] Configurando formulario de contacto... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2222
+[     404ms] [LOG] [PMI Home] setupHomeContactForm() - Configurando formulario @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2187
+[     404ms] [LOG] [PMI Home] Formulario encontrado, configurando evento submit @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2193
+[     404ms] [LOG] [PMI Home] Formulario configurado exitosamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2212
+[     409ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2224
+[     410ms] [LOG] [PMI Home] initHomePage() - COMPLETADO @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2225
+[     410ms] [LOG] [PMI Home] ======================================== @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2226
+[     437ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2115
+[     437ms] [LOG] [PMI Home] IntersectionObserver: isIntersecting = false @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2115
+[     461ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[    5357ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[    5358ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[    5406ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[    5407ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   10357ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   10357ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   10407ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   10407ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   15355ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   15356ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   15405ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   15405ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   20359ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   20359ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   20406ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   20406ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   25362ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   25362ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   25419ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   25420ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   30358ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   30359ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   30411ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   30411ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   35356ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   35356ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   35408ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   35408ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   40356ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   40358ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   40407ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   40408ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   45356ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   45357ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   45407ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   45408ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   50359ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   50359ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   50408ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   50409ms] [LOG] [PMI Home] showSlide(0) - Cambiando a slide 1 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   55358ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   55359ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   55406ms] [LOG] [PMI Home] Autoplay: Cambiando slide automáticamente @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2180
+[   55407ms] [LOG] [PMI Home] showSlide(1) - Cambiando a slide 2 @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2152
+[   59675ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/profile/:30
+[   59768ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   59768ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   59768ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   59881ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   64490ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/:32
+[   64518ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   64524ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   64524ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   64643ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   68067ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/:30
+[   68095ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   68095ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   68095ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   68199ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   70637ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/how-it-works/:30
+[   70654ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   70654ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   70654ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   70765ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   77452ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/gold/:30
+[   77608ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   77608ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   77608ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   77711ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   81289ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/silver/:30
+[   81350ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   81350ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   81351ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   81453ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   84801ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/memberships/copper/:30
+[   84830ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   84830ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   84830ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   84943ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   89009ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/investors/information/:30
+[   89039ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   89040ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   89041ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   89146ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   95570ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/sectors/:31
+[   95577ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   95577ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   95578ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   95690ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[   98034ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/sectors/mining/:31
+[   98072ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[   98072ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[   98073ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[   98174ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  104730ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  104731ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  106745ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  106745ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147
+[  133554ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/pages/portfolio/:30
+[  133642ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  133643ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  133643ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  133743ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  135927ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  135928ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  136920ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[  136921ms] [LOG] [Dropdown Nuclear] Cloned dropdown created and positioned @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:279
+[  136941ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[  136941ms] [LOG] [Dropdown Nuclear] Cloned dropdown created and positioned @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:279
+[  137290ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[  137291ms] [LOG] [Dropdown Nuclear] Cloned dropdown created and positioned @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:279
+[  137522ms] [LOG] [Dropdown Nuclear] Showing nuclear dropdown @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:190
+[  138506ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/team/:30
+[  138541ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  138541ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  138541ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  138657ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  142997ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/profile/:30
+[  143016ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  143016ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  143017ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  143118ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  145455ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/company/mission-vision/:30
+[  145519ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  145519ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  145519ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  145624ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  151910ms] [LOG] [Dropdown Nuclear] Header fixed state changed: false -> true @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  151910ms] [LOG] [Dropdown Nuclear] Preparing nuclear dropdowns for fixed header @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:138
+[  153511ms] [LOG] [Dropdown Nuclear] Header fixed state changed: true -> false @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:125
+[  153512ms] [LOG] [Dropdown Nuclear] Cleaning up nuclear dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:147
+[  155100ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/investors/:30
+[  155158ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  155159ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  155159ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  155281ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  157098ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/sectors/:31
+[  157194ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  157194ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  157195ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  157312ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85
+[  158997ms] [LOG] Live reload enabled. @ http://127.0.0.1:8080/events/:30
+[  159014ms] [LOG] [Dropdown Nuclear] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:64
+[  159014ms] [LOG] [Sticky Nav] Initializing... @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:7
+[  159014ms] [LOG] PMI Static Prototype - Inicializando... @ http://127.0.0.1:8080/assets/main-Dl5LKzL3.js:2926
+[  159119ms] [LOG] [Dropdown Nuclear] Found 7 dropdowns @ http://127.0.0.1:8080/assets/dropdown-nuclear.js:85

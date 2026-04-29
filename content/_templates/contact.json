@@ -1,0 +1,16 @@
+{
+  "name": "contact",
+  "kind": "page",
+  "tags": [],
+  "blocks": [],
+  "createdFrom": "contact",
+  "dependencies": {
+    "images": [],
+    "css": [],
+    "fonts": []
+  },
+  "id": "contact",
+  "createdAt": "2026-04-27T17:44:15.957Z",
+  "updatedAt": "2026-04-27T17:44:15.957Z",
+  "thumbHash": "5acfc0e5763bad4b"
+}

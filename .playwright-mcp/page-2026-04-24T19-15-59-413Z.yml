@@ -1,0 +1,35 @@
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - generic [ref=e3]: PMI CMS
+    - navigation [ref=e4]:
+      - link " Dashboard" [ref=e5] [cursor=pointer]:
+        - /url: "#/"
+        - generic [ref=e6]: 
+        - text: Dashboard
+      - link " Pages" [ref=e7] [cursor=pointer]:
+        - /url: "#/pages"
+        - generic [ref=e8]: 
+        - text: Pages
+      - link " Images" [ref=e9] [cursor=pointer]:
+        - /url: "#/images"
+        - generic [ref=e10]: 
+        - text: Images
+      - link " Navigation" [ref=e11] [cursor=pointer]:
+        - /url: "#/nav"
+        - generic [ref=e12]: 
+        - text: Navigation
+      - link " New page" [ref=e13] [cursor=pointer]:
+        - /url: "#/new"
+        - generic [ref=e14]: 
+        - text: New page
+      - link " Publish" [ref=e15] [cursor=pointer]:
+        - /url: "#/publish"
+        - generic [ref=e16]: 
+        - text: Publish
+    - link " View site" [ref=e18] [cursor=pointer]:
+      - /url: http://127.0.0.1:8080/
+      - generic [ref=e19]: 
+      - text: View site
+  - main [ref=e20]:
+    - generic [ref=e21]: "Error: Failed to fetch TypeError: Failed to fetch at request (http://127.0.0.1:8080/admin/api.js:5:21) at Object.listPages (http://127.0.0.1:8080/admin/api.js:21:20) at Module.render (http://127.0.0.1:8080/admin/views/dashboard.js:17:50) at route (http://127.0.0.1:8080/admin/app.js:18:61) at http://127.0.0.1:8080/admin/app.js:49:1"
+  - generic [ref=e22]: Failed to fetch

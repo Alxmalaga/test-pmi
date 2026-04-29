@@ -1,0 +1,134 @@
+Analiza el módulo Create New Page de un CMS considerando tres estados de UI/UX observados en las imágenes (imagen 1, imagen 2, imagen 3) y propone una mejora integral a nivel frontend (JS/HTML/CSS), específicamente en new-page.js.
+
+Contexto basado en imágenes
+Imagen 1 (estado actual base)
+Se muestra la pantalla Create new page
+Existe un bloque “Clone from existing page” con un <select> que lista páginas internas
+Hay un botón Preview, pero su comportamiento aún no es óptimo
+No existe opción para importar contenido externo
+Imagen 2 (problema actual)
+El botón Preview abre un modal flotante
+El preview:
+Interrumpe el flujo de edición
+No permite trabajo en paralelo (edición + visualización)
+Tiene limitaciones para inspección y escalabilidad
+Imagen 3 (estado objetivo deseado)
+El preview está integrado en un panel lateral derecho
+Layout tipo split view (editor + preview)
+Preview persistente y en tiempo real
+Mejora clara en UX y productividad
+Objetivo
+
+Rediseñar y extender el flujo tomando como base la imagen 1, corrigiendo el problema de la imagen 2, y alineando el resultado final con la arquitectura de la imagen 3.
+
+1. Extensión del bloque “Clone from existing page” (imagen 1)
+
+Partiendo del bloque actual, implementar una nueva funcionalidad para importar páginas externas.
+
+Requerimientos:
+Mantener el <select> existente
+Agregar:
+input type="file" para archivos .html
+(Opcional) soporte para múltiples archivos o carpeta
+Comportamiento:
+Al seleccionar un archivo .html:
+Parsear el DOM
+Detectar:
+<link rel="stylesheet">
+<script src="">
+<img src="">
+Resolver rutas relativas
+Generar estructura compatible con el CMS:
+{
+  title: string,
+  slug: string,
+  sections: [],
+  assets: {
+    css: [],
+    js: [],
+    images: []
+  }
+}
+2. Rediseño del Preview (imagen 2 → imagen 3)
+Problema (imagen 2):
+Preview en modal flotante
+UX deficiente
+Solución (imagen 3):
+Eliminar completamente el modal
+Implementar layout persistente tipo split
+Layout esperado:
+Izquierda: formulario
+Derecha: preview
+.cms-editor {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+}
+<div class="cms-editor">
+  <div class="form-panel"></div>
+  <div class="preview-panel">
+    <iframe id="preview-frame"></iframe>
+  </div>
+</div>
+3. Renderizado del Preview (alineado con imagen 3)
+El preview debe ser reactivo y en tiempo real
+Cada cambio en el formulario:
+Serializa estado
+Genera HTML
+Lo inyecta en el iframe
+<iframe 
+  id="preview-frame"
+  sandbox="allow-scripts allow-same-origin">
+</iframe>
+4. Manejo de dependencias externas (caso importación)
+
+Cuando se importa HTML externo:
+
+Problemas:
+CSS global conflictivo
+Scripts incompatibles
+Rutas relativas rotas
+Estrategia:
+MVP: aislar completamente usando iframe
+Avanzado:
+Descargar assets
+Reescribir rutas
+Registrar en el CMS
+5. Mejoras UX adicionales (basadas en imagen 3)
+Indicador:
+“Preview — pending changes not saved”
+Botón Preview:
+habilitado dinámicamente
+Controles:
+Desktop / Tablet / Mobile
+Acción:
+“Open in new tab”
+6. Refactor de new-page.js
+
+Separar responsabilidades en módulos:
+
+parseHTML(file)
+resolveAssets(dom)
+buildPreview(state)
+Resultado esperado
+Se parte de la estructura de la imagen 1
+Se elimina el enfoque incorrecto de la imagen 2
+Se implementa el modelo eficiente de la imagen 3
+
+El usuario podrá:
+
+Clonar páginas existentes
+Importar HTML externo con dependencias
+Visualizar cambios en tiempo real sin romper el flujo
+
+El sistema garantizará:
+
+Aislamiento de estilos/scripts
+Consistencia estructural
+Escalabilidad del CMS
+
+Entrega esperada:
+
+Propuesta técnica clara
+Arquitectura de componentes
+Código clave (no solo teoría)
+Justificación de decisiones (iframe, parsing, assets, etc.)

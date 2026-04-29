@@ -1,0 +1,21 @@
+{
+  "theme": "port",
+  "title": "Portafolio de Casos | PMI I",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "",
+  "intro": "",
+  "description": "Casos seleccionados de PMI Investment: startup funding, family asset management y accounting advisory.",
+  "glance": [],
+  "sections": [],
+  "blocks": [
+    {
+      "bgImage": "/images/web/header/exploracion-mienra%20(1).jpeg",
+      "ctaHref": "/contact/",
+      "ctaLabel": "Get Started",
+      "heading": "Your Headline Here",
+      "overlay": 0.45,
+      "subheading": "A compelling subtitle that supports your main message.",
+      "type": "hero"
+    }
+  ]
+}

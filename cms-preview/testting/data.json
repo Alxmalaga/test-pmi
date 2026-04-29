@@ -1,0 +1,129 @@
+{
+  "theme": "testting",
+  "title": "Strategy Development ",
+  "heroBg": "/images/web/header/exploracion-mienra%20(1).jpeg",
+  "eyebrow": "Peru carajo",
+  "intro": "Peru",
+  "description": "Strategy Development para crecimiento, expansión comercial y priorización de iniciativas con criterio financiero.",
+  "glanceTitle": "What defines PMI",
+  "glance": [
+    "Institutional positioning built around growth advisory and capital readiness.",
+    "A practical mix of financial structuring, market opening and execution discipline.",
+    "A public-facing company narrative separated from private pitch material."
+  ],
+  "spotlight": {
+    "title": "A cleaner public face before deeper diligence begins",
+    "badge": "Institutional Lens",
+    "text": "The company hub is now framed as a credible operating platform with distinct routes into services, partnerships and investor-facing conversations.",
+    "tiles": [
+      {
+        "icon": "fa-landmark",
+        "label": "Strategic platform",
+        "value": "Advisory"
+      },
+      {
+        "icon": "fa-chart-line",
+        "label": "Structuring logic",
+        "value": "Capital"
+      },
+      {
+        "icon": "fa-diagram-project",
+        "label": "Follow-through layer",
+        "value": "Execution"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Company Pages",
+      "body": "Instead of exposing presentation logic directly on the site, PMI now has a clearer institutional section. This makes the company easier to understand for external audiences and creates a better base for future growth, team and credibility content.",
+      "cards": [
+        {
+          "title": "Company Profile",
+          "href": "/company/profile/",
+          "linkLabel": "Explore",
+          "text": "A concise institutional view of who PMI serves, how it structures work and where it creates value."
+        },
+        {
+          "title": "Mission and Vision",
+          "href": "/company/mission-vision/",
+          "linkLabel": "Explore",
+          "text": "A dedicated page for the company purpose behind disciplined growth and capital access."
+        },
+        {
+          "title": "Value Proposition",
+          "href": "/company/value-proposition/",
+          "linkLabel": "Explore",
+          "text": "A sharper explanation of how PMI differentiates itself in strategy, structuring and follow-through."
+        },
+        {
+          "title": "About Our Team",
+          "href": "/company/team/",
+          "linkLabel": "Explore",
+          "text": "A capability-led page that gives credibility now and can later absorb named profiles."
+        }
+      ]
+    },
+    {
+      "title": "Why It Works",
+      "proofs": [
+        {
+          "label": "Core layers",
+          "text": "Advisory, capital access and follow-through are separated clearly instead of being buried across slides.",
+          "value": "3"
+        },
+        {
+          "label": "Subpages",
+          "text": "The company section is now ready to support both navigation and future content expansion.",
+          "value": "4"
+        },
+        {
+          "label": "Source narrative",
+          "text": "The deck remains the content source, but the website gets cleaner public positioning.",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "conversion": {
+    "title": "Start Here",
+    "form": {
+      "title": "Start a company conversation",
+      "buttonLabel": "Send Inquiry",
+      "text": "Share the kind of conversation you want to have and PMI can route you to the right next step.",
+      "type": "Company inquiry"
+    },
+    "signals": [
+      {
+        "title": "Institutional inquiries",
+        "icon": "fa-landmark",
+        "text": "For partnership, corporate profile or strategic positioning conversations."
+      },
+      {
+        "title": "Management introductions",
+        "icon": "fa-user-tie",
+        "text": "For teams that want to understand capability fit before deeper discussions."
+      },
+      {
+        "title": "Navigation guidance",
+        "icon": "fa-diagram-project",
+        "text": "For visitors who need to be directed into the most relevant service or track."
+      }
+    ],
+    "text": "If you are evaluating PMI as a strategic partner, investor interface or growth advisory platform, this is the place to open the right type of conversation."
+  },
+  "cta": {
+    "title": "Build Institutional Presence",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This company section gives PMI a cleaner public face for clients, investors and partners without diluting confidential business-development material."
+  },
+  "blocks": [],
+  "i18n": {},
+  "seo": {}
+}

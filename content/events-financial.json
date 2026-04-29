@@ -1,0 +1,60 @@
+{
+  "title": "Financial",
+  "eyebrow": {
+    "icon": "fa-bullhorn",
+    "label": "Financial"
+  },
+  "intro": "Financial events give PMI a place to organize webinars, briefings and workshops around capital structure, readiness and investor communication for issuers and partners that need education before action.",
+  "description": "Financial event track for PMI Investment, designed to support briefing, education and structured follow-up.",
+  "glanceTitle": "What these sessions cover",
+  "glance": [
+    "Capital-readiness workshops.",
+    "Funding structure explainers.",
+    "Finance sessions for growth-stage operators."
+  ],
+  "actions": [
+    {
+      "href": "/events/",
+      "label": "Events",
+      "secondary": false
+    },
+    {
+      "href": "/contact/",
+      "label": "Contact",
+      "secondary": true
+    }
+  ],
+  "sections": [
+    {
+      "title": "Event Formats",
+      "cards": [
+        {
+          "title": "Capital sessions",
+          "icon": "fa-chart-line",
+          "text": "Focused explainers on how to prepare for debt, equity or blended funding conversations with more credibility."
+        },
+        {
+          "title": "Readiness workshops",
+          "icon": "fa-file-circle-question",
+          "text": "Practical sessions on reporting, documentation and the financing gaps that most often delay investor confidence."
+        },
+        {
+          "title": "Q&A formats",
+          "icon": "fa-comments",
+          "text": "A route to host recurring briefings and turn recurring questions into reusable guidance content later."
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "title": "Start Event Program",
+    "actions": [
+      {
+        "href": "/contact/",
+        "label": "Contact",
+        "secondary": false
+      }
+    ],
+    "text": "This route is structured to support future event publishing, registration and recap content without needing a redesign."
+  }
+}
